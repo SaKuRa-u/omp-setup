@@ -1,6 +1,0 @@
-[
-{"component":"node","from":"24.22.3","to":"24.23.0","source":"nodejs.org MSI (host-dl)","backup":"backups/omp-audit-20261202/host/node-v24.22.3-x64.msi","verification":{"command":"node -v","observed":"v24.23.0"},"status":"applied","notes":"Recorded from earlier host slice."},
-{"component":"bun","from":"1.4.4","to":"1.4.5","source":"host-dl","backup":"backups/omp-audit-20261202/host/bun-1.4.4.exe","verification":{"command":"bun --version","observed":"1.4.5"},"status":"applied","notes":""},
-{"component":"gh","from":"2.104.0","to":"2.106.0","source":"host-dl","backup":"backups/omp-audit-20261202/host/gh_2.104.0_windows_amd64.msi","verification":{"command":"gh --version","observed":"gh version 2.106.0 (2026-11-25)"},"status":"applied","notes":""},
-{"component":"git","from":"2.56.1.windows.1","to":"2.56.1.windows.1","source":"user reinstall","backup":"backups/omp-audit-20261202/host/Git-2.56.1-64-bit.exe","verification":{"command":"git --version","observed":"git version 2.56.1.windows.1"},"status":"skipped","notes":"Upgrade to .2 skipped; user reinstalled Git, left as is."}
-]

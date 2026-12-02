@@ -10,10 +10,6 @@ paths = [
   '''home/\.omp/agent/ecosystem/sources/(academic-research-skills|ars)-[0-9a-f]+/''',
   # encapsulateKey code samples in client-side-encryption docs
   '''home/\.omp/agent/ecosystem/runtime/modern-web-guidance/[0-9.]+/''',
-  # module filenames in an install record
-  '''home/\.omp/agent/ecosystem/measurements/diagram-skills-20261111/installation\.json''',
-  # YOUR_API_KEY placeholder in SEO reference
-  '''home/\.omp/agent/ecosystem/measurements/environment-apply-20261117/skills/.*/cwv-thresholds\.md''',
   # public PostHog ingest key and public OAuth client id in upstream HyperFrames
   '''home/\.omp/agent/ecosystem/sources/skills-expansion-20261110/heygen-com-hyperframes-[0-9a-f]+/''',
 ]

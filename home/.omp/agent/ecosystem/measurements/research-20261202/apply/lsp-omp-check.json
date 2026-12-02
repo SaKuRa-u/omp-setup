@@ -1,1 +1,0 @@
-{"check":"terraform-ls via OMP (headless omp -p, fresh User+Machine PATH, temp dir with main.tf)","date":"2026-12-03","observed":"lsp status listed terraformls + yamlls configured; diagnostics main.tf -> 6:3 [error] [Terraform] Unexpected attribute bogus_arg","result":"verified: .cmd shim resolves and spawns"}

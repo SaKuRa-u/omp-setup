@@ -22,7 +22,6 @@ const ROOTS = [
   { dir: `${A}/agents` }, { dir: `${A}/commands` }, { dir: `${A}/rules` }, { dir: `${A}/extensions` },
   { dir: E, only: /\.(?:md|json)$/, shallow: true },
   { dir: `${E}/taste-pack` },
-  { dir: `${E}/measurements/research-20261202` },
   { dir: `${R}/bin` },
   { dir: `${R}/rea-project-mcp.json` },
   { dir: `${R}/downloads`, only: /(?:SHA256SUMS|checksums\.txt)$/i },
@@ -38,11 +37,10 @@ const ROOTS = [
 // A skill directory that is not in the manifest yet is taken whole.
 const SKILL_ROOTS = [`${A}/skills`, '.agents/skills'];
 
-// Repo-authored files with no host source; kept byte-for-byte.
-const AUTHORED = [
-  `home/${E}/measurements/model-routing-20261121/PUBLIC-RESULTS.md`,
-  `home/${E}/measurements/repository-snapshot-20261113/REPORT.md`,
-];
+// Dated evidence stays on the host; only the baseline post-update-check.mjs compares against is published.
+const MEASUREMENTS = `home/${E}/measurements/`;
+const KEEP_MEASUREMENT = `${MEASUREMENTS}post-update-baseline.json`;
+const published = dest => !dest.startsWith(MEASUREMENTS) || dest === KEEP_MEASUREMENT;
 
 const REDACTIONS = [{
   match: /\/runtime\/semgrep\/[^/]+\/(?:binary-resolution|installed-artifacts)\.json$/,
@@ -97,7 +95,7 @@ async function select(src, prev) {
   const add = async (rel, abs) => {
     const dest = `home/${rel}`;
     if (!ok(dest)) return;
-    sel.set(dest, abs);
+    if (published(dest)) sel.set(dest, abs);
   };
   const addTree = async (rel, only, shallow) => {
     const abs = `${src}/${rel}`;
@@ -115,10 +113,10 @@ async function select(src, prev) {
   for (const dest of prev.keys()) {
     const abs = `${src}/${dest.slice(5)}`;
     const s = await stat(abs);
-    if (s?.isFile() && ok(dest)) sel.set(dest, abs);
+    if (s?.isFile() && ok(dest) && published(dest)) sel.set(dest, abs);
   }
-  for (const dest of AUTHORED) if (prev.has(dest)) sel.set(dest, join(root, ...dest.split('/')));
   for (const r of ROOTS) await addTree(r.dir, r.only, r.shallow);
+  await addTree(KEEP_MEASUREMENT.slice(5));
   const known = [...prev.keys()];
   for (const sr of SKILL_ROOTS) {
     const abs = `${src}/${sr}`;

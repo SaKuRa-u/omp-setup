@@ -1,4 +1,0 @@
-$env:Path=[Environment]::GetEnvironmentVariable('Path','Machine')+';'+[Environment]::GetEnvironmentVariable('Path','User')
-$env:CHECKPOINT_DISABLE=[Environment]::GetEnvironmentVariable('CHECKPOINT_DISABLE','User')
-foreach($c in 'trivy --version','osv-scanner --version','gitleaks version','zizmor --version','skillspector --version','terraform version','terraform-ls version','typescript-language-server --version','tsc --version','tailwindcss-language-server --version','astro-ls --version','yaml-language-server --version','docker-langserver --version','gopls version'){ "== $c"; cmd /c "$c 2>&1" | select -first 3 }
-foreach($c in 'trivy','osv-scanner','gitleaks','zizmor','skillspector','terraform','terraform-ls','typescript-language-server','tailwindcss-language-server','astro-ls','yaml-language-server','docker-langserver','gopls'){ "$c -> " + (Get-Command $c -ea 0).Source }

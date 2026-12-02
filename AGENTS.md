@@ -42,5 +42,5 @@ Run on the source host after the environment changed (new skill, MCP, pin, confi
 - This repo is public. Secrets, tokens, OAuth state, DPAPI blobs, sessions, databases, personal project data and memory content stay out; the snapshot script and verifier enforce the path rules, you enforce the content.
 - Pinned versions only: no `@latest`, no `curl | sh`, no `iwr | iex`, no `npx skills add -g -y`. Every download in `components.json` carries a sha256.
 - Edit the environment on the host first, then sync; files under `home/` are generated output of `snapshot.mjs` (the hand-written exceptions are recorded in the manifest `redactions`).
-- `ecosystem/measurements/` and `ecosystem/sources/` are dated evidence and pinned vendor text: keep them byte-identical.
+- `ecosystem/sources/` is pinned vendor text: keep it byte-identical. `ecosystem/measurements/` (dated install/audit evidence) stays on the host and is not published, except `post-update-baseline.json`; older evidence lives in git history (commit `5507f09`).
 - `git push` and any login/OAuth needs the user's go-ahead in the current conversation.
