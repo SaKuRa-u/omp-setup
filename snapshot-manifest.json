@@ -8175,6 +8175,18 @@
       "sourceSha256": "39fed17c9c30d6f5b6cc525009193538027eaa66041f3e34cc9259c8377a78bb"
     },
     {
+      "path": "home/.omp/agent/ecosystem/runtime/publish-or-perish/1.0.0/scopus.mjs",
+      "bytes": 6663,
+      "sha256": "4d60e7711d6746f4dac0333ae908808311264aea3ad35e67a3534f15cd130447",
+      "sourceSha256": "4d60e7711d6746f4dac0333ae908808311264aea3ad35e67a3534f15cd130447"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/publish-or-perish/1.0.0/scopus.test.mjs",
+      "bytes": 4880,
+      "sha256": "c0479020d3b4461e503e19d9671e83681bfecc8613652e5393c675afaf2f5e3c",
+      "sourceSha256": "c0479020d3b4461e503e19d9671e83681bfecc8613652e5393c675afaf2f5e3c"
+    },
+    {
       "path": "home/.omp/agent/ecosystem/runtime/publish-or-perish/1.0.0/server.mjs",
       "bytes": 4503,
       "sha256": "c3ff7d9f2dda8485dc403b08156025d693a3c645770aa9012e10651314bb4be4",
@@ -79754,7 +79766,7 @@
     "terraform": "1.17.3",
     "terraform-ls": "0.39.1."
   },
-  "updatedAt": "2026-12-02T18:46:16.076Z",
+  "updatedAt": "2026-12-02T19:27:00.639Z",
   "credentialScan": {
     "status": "Historical screening retained; latest screening covers only the changed text payload and README.",
     "rules": [
@@ -79789,7 +79801,7 @@
     "latestScoped": {
       "date": "2026-12-02",
       "scope": "All selected text files by scripts/snapshot.mjs before writing; run fails on any unreviewed match. No raw values printed.",
-      "filesScanned": 13283,
+      "filesScanned": 13285,
       "rules": [
         "github-token",
         "provider-key",
@@ -81453,8 +81465,8 @@
   },
   "snapshotUpdate": {
     "date": "2026-12-02",
-    "added": 0,
-    "updated": 1,
+    "added": 2,
+    "updated": 0,
     "removed": 0,
     "generator": "scripts/snapshot.mjs",
     "hostVersions": {
@@ -81499,7 +81511,7 @@
     },
     "credentialsCaptured": false,
     "credentialScan": {
-      "filesScanned": 13283,
+      "filesScanned": 13285,
       "rules": [
         "github-token",
         "provider-key",
@@ -81849,6 +81861,73 @@
       "credentialsCaptured": false,
       "credentialScan": {
         "filesScanned": 13283,
+        "rules": [
+          "github-token",
+          "provider-key",
+          "aws-access-key",
+          "private-key",
+          "jwt",
+          "url-credential",
+          "bearer-token"
+        ],
+        "unclassifiedMatches": 0,
+        "reviewedFalsePositives": 8
+      },
+      "verification": {
+        "snapshot": "node scripts/verify-snapshot.mjs --self-test && node scripts/verify-snapshot.mjs",
+        "idempotent": "node scripts/snapshot.mjs --dry-run reports 0 changes",
+        "cleanMachineRestore": "not-tested"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "added": 2,
+      "updated": 0,
+      "removed": 0,
+      "generator": "scripts/snapshot.mjs",
+      "hostVersions": {
+        "omp": "19.4.1",
+        "node": "24.23.0",
+        "bun": "1.4.5",
+        "git": "2.56.1.windows.1",
+        "gh": "2.106.0",
+        "python": "3.14.10",
+        "rea-agents": "7.0.0",
+        "context7": "4.9.2",
+        "semgrep": "1.187.0",
+        "rtk": "1.3.0",
+        "ponytail": "5.3.3",
+        "supermemory-sdk": "5.1.2",
+        "hyperframes": "0.10.7",
+        "last30days": "4.8.1",
+        "graphify": "0.9.124",
+        "spec-kit": "1.4.6",
+        "modern-web-guidance": "1.0.3",
+        "ars": "3.24.5",
+        "impeccable-skill": "4.13.0",
+        "humanizer-id-skill": "2.6.0",
+        "humanizer-skill": "4.0.0",
+        "stack-diagram-skill": "0.8.0",
+        "antislop-skill": "4.0.1",
+        "seo-skills": "2.7.1",
+        "marketing-skills": "2.14.25",
+        "e2e": "0.26.0",
+        "e2e-web": "0.17.1",
+        "figcraft": "0.18.1",
+        "chrome-devtools-mcp": "1.15.0",
+        "shadcn": "4.23.1",
+        "terraform-mcp-server": "1.4.1",
+        "mcp-grafana": "2.4.0",
+        "publish-or-perish": "1.0.0",
+        "trivy": "0.77.0",
+        "osv-scanner": "2.7.1",
+        "gitleaks": "8.30.1",
+        "terraform": "1.17.3",
+        "terraform-ls": "0.39.1."
+      },
+      "credentialsCaptured": false,
+      "credentialScan": {
+        "filesScanned": 13285,
         "rules": [
           "github-token",
           "provider-key",

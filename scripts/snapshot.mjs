@@ -23,6 +23,8 @@ const ROOTS = [
   { dir: E, only: /\.(?:md|json)$/, shallow: true },
   { dir: `${E}/taste-pack` },
   { dir: `${R}/bin` },
+  // MCP server sources (node_modules/vendor/state are excluded by the shared rules).
+  { dir: `${R}/publish-or-perish/1.0.0`, only: /^[^/]+\.(?:mjs|json)$/, shallow: true },
   { dir: `${R}/rea-project-mcp.json` },
   { dir: `${R}/downloads`, only: /(?:SHA256SUMS|checksums\.txt)$/i },
   ...['chrome-devtools-mcp', 'shadcn'].map(n => ({ dir: `${R}/${n}`, only: /^[^/]+\/package(?:-lock)?\.json$/ })),
