@@ -45,6 +45,10 @@ const published = dest => !dest.startsWith(MEASUREMENTS) || dest === KEEP_MEASUR
 const REDACTIONS = [{
   match: /\/runtime\/semgrep\/[^/]+\/(?:binary-resolution|installed-artifacts)\.json$/,
   apply: text => text.replace(/eyJ[A-Za-z0-9_-]{5,}\.[A-Za-z0-9_-]{5,}\.[A-Za-z0-9_-]{5,}/g, '[REDACTED_SIGNED_DOWNLOAD_TOKEN]'),
+}, {
+  // Measurements are not published; point routing-doc links at the last commit that carried them.
+  match: /\/ecosystem\/SKILL-ROUTING\.md$/,
+  apply: text => text.replace(/\]\(measurements\//g, '](https://github.com/SaKuRa-u/omp-setup/blob/5507f09/home/.omp/agent/ecosystem/measurements/'),
 }];
 
 const RULES = {

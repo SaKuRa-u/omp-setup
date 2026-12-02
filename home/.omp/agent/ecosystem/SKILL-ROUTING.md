@@ -2,7 +2,7 @@
 
 ## Pipeline proyek — 3 Desember 2026 (berlaku untuk proyek app/full stack)
 
-Disetujui pengguna (ACC 2 Desember, riset [REPORT.md](measurements/research-20261202/REPORT.md) §2). Menggantikan alur lama "5 file .md global → Figma → prototipe HTML → FE → BE → integrasi → e2e". Setiap fase punya exit gate yang bisa gagal; fase tidak dianggap selesai tanpa bukti gate. Proyek kecil boleh menggabung fase, bukan melewati gate.
+Disetujui pengguna (ACC 2 Desember, riset [REPORT.md](https://github.com/SaKuRa-u/omp-setup/blob/5507f09/home/.omp/agent/ecosystem/measurements/research-20261202/REPORT.md) §2). Menggantikan alur lama "5 file .md global → Figma → prototipe HTML → FE → BE → integrasi → e2e". Setiap fase punya exit gate yang bisa gagal; fase tidak dianggap selesai tanpa bukti gate. Proyek kecil boleh menggabung fase, bukan melewati gate.
 
 | Fase | Artefak | Lead → support | Exit gate |
 |---|---|---|---|
@@ -38,7 +38,7 @@ Aturan tambahan: prototipe HTML/CSS/JS terpisah tidak dipakai lagi (prototipe di
 
 ## Tim skill — 2 Desember 2026 (berlaku, menang atas bagian lama di bawah)
 
-Hasil audit mandiri 199 skill: [laporan per skill](measurements/omp-audit-20261202/SKILL-AUDIT.md), [proposal yang disetujui](measurements/omp-audit-20261202/PROPOSAL-FINAL.md). Satu lead per tahap memutuskan; support menyumbang lensa. Konflik: brief pengguna → konvensi proyek → permission gate → lead → support. Semua skill otomatis menurut scope; pengguna tidak memanggil skill manual.
+Hasil audit mandiri 199 skill: [laporan per skill](https://github.com/SaKuRa-u/omp-setup/blob/5507f09/home/.omp/agent/ecosystem/measurements/omp-audit-20261202/SKILL-AUDIT.md), [proposal yang disetujui](https://github.com/SaKuRa-u/omp-setup/blob/5507f09/home/.omp/agent/ecosystem/measurements/omp-audit-20261202/PROPOSAL-FINAL.md). Satu lead per tahap memutuskan; support menyumbang lensa. Konflik: brief pengguna → konvensi proyek → permission gate → lead → support. Semua skill otomatis menurut scope; pengguna tidak memanggil skill manual.
 
 ### Lead dan support per tahap
 
@@ -101,7 +101,7 @@ Bagian di bawah ini adalah katalog dan near-miss historis; aturan izin/batasnya 
 
 ## Kandidat global dan CLI-first hybrid — 13 November 2026
 
-[Panduan wajib, trigger/near-miss dan launcher](measurements/candidate-skills-20261113/USAGE.md), [13 skill dan integritas vendor](measurements/candidate-skills-20261113/installation.json), [keputusan/bukti/batas](measurements/candidate-skills-20261113/REPORT.md). Berlaku lintas proyek OMP default-profile; semua incumbent dan flag explicit-only dipertahankan.
+[Panduan wajib, trigger/near-miss dan launcher](https://github.com/SaKuRa-u/omp-setup/blob/5507f09/home/.omp/agent/ecosystem/measurements/candidate-skills-20261113/USAGE.md), [13 skill dan integritas vendor](https://github.com/SaKuRa-u/omp-setup/blob/5507f09/home/.omp/agent/ecosystem/measurements/candidate-skills-20261113/installation.json), [keputusan/bukti/batas](https://github.com/SaKuRa-u/omp-setup/blob/5507f09/home/.omp/agent/ecosystem/measurements/candidate-skills-20261113/REPORT.md). Berlaku lintas proyek OMP default-profile; semua incumbent dan flag explicit-only dipertahankan.
 
 Anthropic: `playground` menambah explorer HTML; `build-mcp-server`, `build-mcp-app`, `build-mcpb` menambah discovery/deployment Claude, widget MCP dan packaging sesuai host target, bukan menggantikan `mcp-builder` untuk OMP generik. Chrome: `modern-web-guidance` mendukung primitive platform/compatibility dan `chrome-extensions` mendukung Manifest V3; bukan desainer kedua. OpenAI: `check-skills` mendukung review keamanan bundle lokal dari workspace trusted sebelum install. HKUDS: `cli-anything` membangun/refine harness; `cli-hub-meta-skill` menemukan CLI aplikasi. Addy: `api-and-interface-design`, `performance-optimization`, `context-engineering`, `ci-cd-and-automation` mendukung kontrak, bottleneck terukur, masalah context/handoff nyata dan wiring CI, bukan owner lifecycle baru.
 
@@ -110,7 +110,7 @@ Pengguna menyetujui CLI-first **tanpa whitelist command baru**: agent dapat mene
 
 ## Diagram tambahan — 11 November 2026
 
-Pilih format eksplisit dahulu, lalu tujuan; generic "arsitektur" tidak otomatis berarti diagram stack. [Penggunaan, batas dan contoh](measurements/diagram-skills-20261111/USAGE.md), [pin/integritas](measurements/diagram-skills-20261111/installation.json), [observasi native](measurements/diagram-skills-20261111/routing-verification.json).
+Pilih format eksplisit dahulu, lalu tujuan; generic "arsitektur" tidak otomatis berarti diagram stack. [Penggunaan, batas dan contoh](https://github.com/SaKuRa-u/omp-setup/blob/5507f09/home/.omp/agent/ecosystem/measurements/diagram-skills-20261111/USAGE.md), [pin/integritas](https://github.com/SaKuRa-u/omp-setup/blob/5507f09/home/.omp/agent/ecosystem/measurements/diagram-skills-20261111/installation.json), [observasi native](https://github.com/SaKuRa-u/omp-setup/blob/5507f09/home/.omp/agent/ecosystem/measurements/diagram-skills-20261111/routing-verification.json).
 
 | Kebutuhan | Lead | Near-miss / batas |
 |---|---|---|
@@ -124,7 +124,7 @@ Tidak ada library/renderer/desktop/MCP baru atau publikasi galeri otomatis. Help
 
 ## Humanizer ID tambahan — 10 November 2026
 
-`humanizer-id` original 1.5.1 dipasang global OMP default-profile sebagai pendukung penyuntingan bahasa Indonesia. [Seleksi](measurements/humanizer-id-20261110/selection.json), [batas wajib sebelum menerapkan](measurements/humanizer-id-20261110/EDITORIAL-BOUNDARIES.md), [bukti dan rollback](measurements/humanizer-id-20261110/REPORT.md). Python CLI/jurnal/installer tidak diaktifkan; humanizer existing dan ARS tetap utuh.
+`humanizer-id` original 1.5.1 dipasang global OMP default-profile sebagai pendukung penyuntingan bahasa Indonesia. [Seleksi](https://github.com/SaKuRa-u/omp-setup/blob/5507f09/home/.omp/agent/ecosystem/measurements/humanizer-id-20261110/selection.json), [batas wajib sebelum menerapkan](https://github.com/SaKuRa-u/omp-setup/blob/5507f09/home/.omp/agent/ecosystem/measurements/humanizer-id-20261110/EDITORIAL-BOUNDARIES.md), [bukti dan rollback](https://github.com/SaKuRa-u/omp-setup/blob/5507f09/home/.omp/agent/ecosystem/measurements/humanizer-id-20261110/REPORT.md). Python CLI/jurnal/installer tidak diaktifkan; humanizer existing dan ARS tetap utuh.
 
 | Sesuai | Near-miss / pemilik lain |
 |---|---|
@@ -135,7 +135,7 @@ Tidak ada library/renderer/desktop/MCP baru atau publikasi galeri otomatis. Help
 
 ## Tambahan terpilih 10 November 2026
 
-Panduan operasi dan batas helper: [USAGE.md](measurements/skills-expansion-20261110/USAGE.md). Seluruh 23 entrypoint asli dipasang pada root native `~/.omp/agent/skills/`; source/pin/checksum lengkap disimpan terpisah. `customDirectories` lama dipertahankan, bukan ditambah direct-SKILL roots yang tidak ditemukan loader.
+Panduan operasi dan batas helper: [USAGE.md](https://github.com/SaKuRa-u/omp-setup/blob/5507f09/home/.omp/agent/ecosystem/measurements/skills-expansion-20261110/USAGE.md). Seluruh 23 entrypoint asli dipasang pada root native `~/.omp/agent/skills/`; source/pin/checksum lengkap disimpan terpisah. `customDirectories` lama dipertahankan, bukan ditambah direct-SKILL roots yang tidak ditemukan loader.
 
 | Skill | Aktivasi / pemilik tahap | Positif | Near-miss |
 |---|---|---|---|

@@ -1504,8 +1504,8 @@
     },
     {
       "path": "home/.omp/agent/ecosystem/SKILL-ROUTING.md",
-      "bytes": 44699,
-      "sha256": "42676655d15888c611e845f4e75e23bb55148f570fca4ebac81c60d5b5635669",
+      "bytes": 45700,
+      "sha256": "f609d9e6a7030c8dd2726eaccb5be573813a3c69004706f2f07b2795cd998214",
       "sourceSha256": "42676655d15888c611e845f4e75e23bb55148f570fca4ebac81c60d5b5635669"
     },
     {
@@ -79754,7 +79754,7 @@
     "terraform": "1.17.3",
     "terraform-ls": "0.39.1."
   },
-  "updatedAt": "2026-12-02T18:38:13.827Z",
+  "updatedAt": "2026-12-02T18:46:16.076Z",
   "credentialScan": {
     "status": "Historical screening retained; latest screening covers only the changed text payload and README.",
     "rules": [
@@ -81454,8 +81454,8 @@
   "snapshotUpdate": {
     "date": "2026-12-02",
     "added": 0,
-    "updated": 0,
-    "removed": 560,
+    "updated": 1,
+    "removed": 0,
     "generator": "scripts/snapshot.mjs",
     "hostVersions": {
       "omp": "19.4.1",
@@ -81738,6 +81738,73 @@
       "added": 0,
       "updated": 0,
       "removed": 560,
+      "generator": "scripts/snapshot.mjs",
+      "hostVersions": {
+        "omp": "19.4.1",
+        "node": "24.23.0",
+        "bun": "1.4.5",
+        "git": "2.56.1.windows.1",
+        "gh": "2.106.0",
+        "python": "3.14.10",
+        "rea-agents": "7.0.0",
+        "context7": "4.9.2",
+        "semgrep": "1.187.0",
+        "rtk": "1.3.0",
+        "ponytail": "5.3.3",
+        "supermemory-sdk": "5.1.2",
+        "hyperframes": "0.10.7",
+        "last30days": "4.8.1",
+        "graphify": "0.9.124",
+        "spec-kit": "1.4.6",
+        "modern-web-guidance": "1.0.3",
+        "ars": "3.24.5",
+        "impeccable-skill": "4.13.0",
+        "humanizer-id-skill": "2.6.0",
+        "humanizer-skill": "4.0.0",
+        "stack-diagram-skill": "0.8.0",
+        "antislop-skill": "4.0.1",
+        "seo-skills": "2.7.1",
+        "marketing-skills": "2.14.25",
+        "e2e": "0.26.0",
+        "e2e-web": "0.17.1",
+        "figcraft": "0.18.1",
+        "chrome-devtools-mcp": "1.15.0",
+        "shadcn": "4.23.1",
+        "terraform-mcp-server": "1.4.1",
+        "mcp-grafana": "2.4.0",
+        "publish-or-perish": "1.0.0",
+        "trivy": "0.77.0",
+        "osv-scanner": "2.7.1",
+        "gitleaks": "8.30.1",
+        "terraform": "1.17.3",
+        "terraform-ls": "0.39.1."
+      },
+      "credentialsCaptured": false,
+      "credentialScan": {
+        "filesScanned": 13283,
+        "rules": [
+          "github-token",
+          "provider-key",
+          "aws-access-key",
+          "private-key",
+          "jwt",
+          "url-credential",
+          "bearer-token"
+        ],
+        "unclassifiedMatches": 0,
+        "reviewedFalsePositives": 8
+      },
+      "verification": {
+        "snapshot": "node scripts/verify-snapshot.mjs --self-test && node scripts/verify-snapshot.mjs",
+        "idempotent": "node scripts/snapshot.mjs --dry-run reports 0 changes",
+        "cleanMachineRestore": "not-tested"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "added": 0,
+      "updated": 1,
+      "removed": 0,
       "generator": "scripts/snapshot.mjs",
       "hostVersions": {
         "omp": "19.4.1",
