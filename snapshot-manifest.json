@@ -1402,9 +1402,21 @@
     },
     {
       "path": "home/.omp/agent/AGENTS.md",
-      "bytes": 5598,
-      "sha256": "ae23180013b1bbb998b72c1a8665e2e0fc150b7e58d1fdec4b683fefe4d72090",
-      "sourceSha256": "ae23180013b1bbb998b72c1a8665e2e0fc150b7e58d1fdec4b683fefe4d72090"
+      "bytes": 5875,
+      "sha256": "c0be46c3be4495fd8b847750ac56666d2c300a5d41c4f2f679fb06fab4788e79",
+      "sourceSha256": "c0be46c3be4495fd8b847750ac56666d2c300a5d41c4f2f679fb06fab4788e79"
+    },
+    {
+      "path": "home/.omp/agent/RULES.md",
+      "bytes": 477,
+      "sha256": "c9ba7b8185eaf50c5cc7474a179c769f1446dda9997cfaedb495ac368c5ff354",
+      "sourceSha256": "c9ba7b8185eaf50c5cc7474a179c769f1446dda9997cfaedb495ac368c5ff354"
+    },
+    {
+      "path": "home/.omp/agent/WATCHDOG.yml",
+      "bytes": 1049,
+      "sha256": "978bbf0c97e4699d7324712b67af8fc08b2d2a23e017fcba5ea5305466f81790",
+      "sourceSha256": "978bbf0c97e4699d7324712b67af8fc08b2d2a23e017fcba5ea5305466f81790"
     },
     {
       "path": "home/.omp/agent/agents/deep-analyst.md",
@@ -1413,16 +1425,52 @@
       "sourceSha256": "ace65c2c9d320ad4bb28d047aed96a1f9186004b0f6672fd80781d2c12f6bca3"
     },
     {
+      "path": "home/.omp/agent/agents/design-critic.md",
+      "bytes": 1311,
+      "sha256": "e9119268e6ac661494a1e37697cf3e9f150714b2e53539783c7628d0bffcab24",
+      "sourceSha256": "e9119268e6ac661494a1e37697cf3e9f150714b2e53539783c7628d0bffcab24"
+    },
+    {
+      "path": "home/.omp/agent/agents/researcher.md",
+      "bytes": 1256,
+      "sha256": "ca447de096e2110d227b18c13beb39dca4aa16ad6b5fa226c0836aebcd6e2fdd",
+      "sourceSha256": "ca447de096e2110d227b18c13beb39dca4aa16ad6b5fa226c0836aebcd6e2fdd"
+    },
+    {
+      "path": "home/.omp/agent/commands/cv-review.md",
+      "bytes": 789,
+      "sha256": "7243e4d42b12367dd40118311503d32aab6ef55838e01fda06ecc5766d89cbec",
+      "sourceSha256": "7243e4d42b12367dd40118311503d32aab6ef55838e01fda06ecc5766d89cbec"
+    },
+    {
+      "path": "home/.omp/agent/commands/infra-plan.md",
+      "bytes": 1055,
+      "sha256": "448746abff4195177d72461fc74bcd97c526d257f565ae24c0d7fd6dea053989",
+      "sourceSha256": "448746abff4195177d72461fc74bcd97c526d257f565ae24c0d7fd6dea053989"
+    },
+    {
+      "path": "home/.omp/agent/commands/thesis-check.md",
+      "bytes": 1159,
+      "sha256": "a04dcd6ff29606fb8aba9249beede0d7432961ac82da59e880c81af9b8ba3b41",
+      "sourceSha256": "a04dcd6ff29606fb8aba9249beede0d7432961ac82da59e880c81af9b8ba3b41"
+    },
+    {
+      "path": "home/.omp/agent/commands/ui-audit.md",
+      "bytes": 1106,
+      "sha256": "e161ad0b4453fe90b88fae50a008cc1cbb08cec2df8d224c720d4241e592a335",
+      "sourceSha256": "e161ad0b4453fe90b88fae50a008cc1cbb08cec2df8d224c720d4241e592a335"
+    },
+    {
       "path": "home/.omp/agent/config.yml",
-      "bytes": 2719,
-      "sha256": "5486ff09faf5be6462965cd03c46c197708e5f542d52b4da20119352dab6964c",
-      "sourceSha256": "5486ff09faf5be6462965cd03c46c197708e5f542d52b4da20119352dab6964c"
+      "bytes": 3395,
+      "sha256": "df71f1d15efd3e0a14cefcdbf1f1636f3dc17e1f815e819a98941217352eae8f",
+      "sourceSha256": "df71f1d15efd3e0a14cefcdbf1f1636f3dc17e1f815e819a98941217352eae8f"
     },
     {
       "path": "home/.omp/agent/ecosystem/ACTIVE.md",
-      "bytes": 2548,
-      "sha256": "2e86f4f90483ce3353752ca897bc1ba8d67554b5b8c94569ae5bd05434ff0467",
-      "sourceSha256": "2e86f4f90483ce3353752ca897bc1ba8d67554b5b8c94569ae5bd05434ff0467"
+      "bytes": 5237,
+      "sha256": "634dc68672507aebd6005f2f0c32c15eaa6e8671e631cacb4d9a0c1d27872284",
+      "sourceSha256": "634dc68672507aebd6005f2f0c32c15eaa6e8671e631cacb4d9a0c1d27872284"
     },
     {
       "path": "home/.omp/agent/ecosystem/AGENCY-AGENTS-PROPOSAL.md",
@@ -1456,9 +1504,9 @@
     },
     {
       "path": "home/.omp/agent/ecosystem/SKILL-ROUTING.md",
-      "bytes": 38096,
-      "sha256": "a85eda6d011512a0ca4f17ac8e757c6eedcf3bd2b9227985a70374f5d14098ce",
-      "sourceSha256": "a85eda6d011512a0ca4f17ac8e757c6eedcf3bd2b9227985a70374f5d14098ce"
+      "bytes": 44699,
+      "sha256": "42676655d15888c611e845f4e75e23bb55148f570fca4ebac81c60d5b5635669",
+      "sourceSha256": "42676655d15888c611e845f4e75e23bb55148f570fca4ebac81c60d5b5635669"
     },
     {
       "path": "home/.omp/agent/ecosystem/WAVE1.md",
@@ -5896,9 +5944,9 @@
     },
     {
       "path": "home/.omp/agent/ecosystem/measurements/post-update-baseline.json",
-      "bytes": 5387,
-      "sha256": "82a10649a8b02f871bbe76d05b71cae048f04c3129459ba65bfebc774db24d37",
-      "sourceSha256": "82a10649a8b02f871bbe76d05b71cae048f04c3129459ba65bfebc774db24d37"
+      "bytes": 6699,
+      "sha256": "e6ea0cd2b421f2baaf9d76082fb92d44053e440df1c27d93710156ab7ebe88f3",
+      "sourceSha256": "e6ea0cd2b421f2baaf9d76082fb92d44053e440df1c27d93710156ab7ebe88f3"
     },
     {
       "path": "home/.omp/agent/ecosystem/measurements/publish-or-perish-20261021.json",
@@ -5947,6 +5995,162 @@
       "bytes": 4001,
       "sha256": "ad225ad07271bfa66c5b58d467ca5feeede5fac363b65ba4222963d6a753ef28",
       "sourceSha256": "ad225ad07271bfa66c5b58d467ca5feeede5fac363b65ba4222963d6a753ef28"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/REPORT.md",
+      "bytes": 18956,
+      "sha256": "49e737eeb351bb129a0acd3e066568252f8e26e508436087d76c0d0d8cfdb47e",
+      "sourceSha256": "49e737eeb351bb129a0acd3e066568252f8e26e508436087d76c0d0d8cfdb47e"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/cli-lsp-sha256.txt",
+      "bytes": 496,
+      "sha256": "55ac8e67d7019c17231e3c785ad5644e9784d3723640c1c59e241358ca7a1c29",
+      "sourceSha256": "55ac8e67d7019c17231e3c785ad5644e9784d3723640c1c59e241358ca7a1c29"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/cli-lsp-verify.ps1",
+      "bytes": 883,
+      "sha256": "7bc78519574cbb2febc34bf43f82019c935b5593d56961f5129a3702d588751c",
+      "sourceSha256": "7bc78519574cbb2febc34bf43f82019c935b5593d56961f5129a3702d588751c"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/cli-lsp.json",
+      "bytes": 3557,
+      "sha256": "89839bc87c36ab0a6a15285aeadf2f8302ff0bc5da2758e80c590e3471516b23",
+      "sourceSha256": "89839bc87c36ab0a6a15285aeadf2f8302ff0bc5da2758e80c590e3471516b23"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/design-skills.json",
+      "bytes": 2024,
+      "sha256": "ce65eb5b9b194d5388e9f3e48ca8c5e99a003ca269ebacf0833c6aa3de7c942c",
+      "sourceSha256": "ce65eb5b9b194d5388e9f3e48ca8c5e99a003ca269ebacf0833c6aa3de7c942c"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/lsp-omp-check.json",
+      "bytes": 312,
+      "sha256": "0d0d1820308b9ea09070908ca55051eb96a1b1af3ec83bdab6a4f245b212b109",
+      "sourceSha256": "0d0d1820308b9ea09070908ca55051eb96a1b1af3ec83bdab6a4f245b212b109"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/mcp.json",
+      "bytes": 3744,
+      "sha256": "0cd0f15371c792e968d57fdfbed3df19a459bf0f5e6f00b1354e35ebbb31ddd2",
+      "sourceSha256": "0cd0f15371c792e968d57fdfbed3df19a459bf0f5e6f00b1354e35ebbb31ddd2"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/omp-config.json",
+      "bytes": 2848,
+      "sha256": "85be82cd542b4bf67e04f15f301f6e8a05605dfea692a935478bd0b875c74133",
+      "sourceSha256": "85be82cd542b4bf67e04f15f301f6e8a05605dfea692a935478bd0b875c74133"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/post-update-check.json",
+      "bytes": 1219,
+      "sha256": "13c8590e04514a3263707f2283a59303c9576bb9eb52fa8b61c388040295e6c5",
+      "sourceSha256": "13c8590e04514a3263707f2283a59303c9576bb9eb52fa8b61c388040295e6c5"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skills-nondesign.json",
+      "bytes": 7779,
+      "sha256": "3bd1a439b44261805062db7912d74a9a8cc5e203607113a6f0160d87ddf7bb1e",
+      "sourceSha256": "3bd1a439b44261805062db7912d74a9a8cc5e203607113a6f0160d87ddf7bb1e"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/VERDICT.md",
+      "bytes": 1984,
+      "sha256": "a73bf4e430ea271b94486f14ac1dfbf1319c1bbc3fc08bc36efc306d8c8a6d1d",
+      "sourceSha256": "a73bf4e430ea271b94486f14ac1dfbf1319c1bbc3fc08bc36efc306d8c8a6d1d"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/ai-research-reproduction.txt",
+      "bytes": 16302,
+      "sha256": "3e35f08016e9ca28a728245fe9b252e9de396ffeb5239cf9094eeaa81a440e33",
+      "sourceSha256": "3e35f08016e9ca28a728245fe9b252e9de396ffeb5239cf9094eeaa81a440e33"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/apple-design.txt",
+      "bytes": 4714,
+      "sha256": "6dd90046639eaaa16f9971f8dc69afcc1fb7626fed734f9963f25a2d46bbaa3c",
+      "sourceSha256": "6dd90046639eaaa16f9971f8dc69afcc1fb7626fed734f9963f25a2d46bbaa3c"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/better-auth-best-practices.txt",
+      "bytes": 7583,
+      "sha256": "360951a91b50c3fdf6c1ee08aba7470132be48fa6fac0144fae7f9e659333e8e",
+      "sourceSha256": "360951a91b50c3fdf6c1ee08aba7470132be48fa6fac0144fae7f9e659333e8e"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/better-auth-security-best-practices.txt",
+      "bytes": 4789,
+      "sha256": "f6abff1895d0d8fd4764f2e6736b5d75d184ab5adc3f236828935e0232d7c76b",
+      "sourceSha256": "f6abff1895d0d8fd4764f2e6736b5d75d184ab5adc3f236828935e0232d7c76b"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/create-auth.txt",
+      "bytes": 8157,
+      "sha256": "1ecf78ee33b734caf2dea92595767593a607bd486c75ac04dbedb75985231640",
+      "sourceSha256": "1ecf78ee33b734caf2dea92595767593a607bd486c75ac04dbedb75985231640"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/email-and-password-best-practices.txt",
+      "bytes": 4503,
+      "sha256": "5a9aceaff1f8657d41d42aa11e0dc266426b9dec4d7db3ee05a85729693dc18a",
+      "sourceSha256": "5a9aceaff1f8657d41d42aa11e0dc266426b9dec4d7db3ee05a85729693dc18a"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/fix-layout-shift.txt",
+      "bytes": 6460,
+      "sha256": "8116d82ea9604cb820fe69222bc871536e7e9df6c982a18fbd52b5ffbf5e4d7e",
+      "sourceSha256": "8116d82ea9604cb820fe69222bc871536e7e9df6c982a18fbd52b5ffbf5e4d7e"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/learn-taste.txt",
+      "bytes": 4067,
+      "sha256": "e42a15b862bf662191f37aef9aac0c85d3ee74026fd0d1dd282149707d04c93c",
+      "sourceSha256": "e42a15b862bf662191f37aef9aac0c85d3ee74026fd0d1dd282149707d04c93c"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/organization-best-practices.txt",
+      "bytes": 4485,
+      "sha256": "e4ba4bed6dd717594422fa71e05da62e462f17077956b3fda674e80053b7c85a",
+      "sourceSha256": "e4ba4bed6dd717594422fa71e05da62e462f17077956b3fda674e80053b7c85a"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/pick-ui-library.txt",
+      "bytes": 3816,
+      "sha256": "d360e53a5ca4ff38be06b8e43de905afc04c32964c418aed6082eb27dd5db664",
+      "sourceSha256": "d360e53a5ca4ff38be06b8e43de905afc04c32964c418aed6082eb27dd5db664"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/prototype.txt",
+      "bytes": 3884,
+      "sha256": "1f5f51d997e87f70d56853e41756a19b435ecc3f462e9c6f467b204b0e10091c",
+      "sourceSha256": "1f5f51d997e87f70d56853e41756a19b435ecc3f462e9c6f467b204b0e10091c"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/socratic-tutor.txt",
+      "bytes": 3851,
+      "sha256": "63ecc81cfd87d7b065d842938b70598e7b7e604af8c0415e6ab966871f4ccb0e",
+      "sourceSha256": "63ecc81cfd87d7b065d842938b70598e7b7e604af8c0415e6ab966871f4ccb0e"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/supabase-postgres-best-practices.txt",
+      "bytes": 5256,
+      "sha256": "56ef6ac3f0ef7a47c013643e8c0bc0df871115d45c086502808c752a5ffcdf61",
+      "sourceSha256": "56ef6ac3f0ef7a47c013643e8c0bc0df871115d45c086502808c752a5ffcdf61"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/supabase.txt",
+      "bytes": 8406,
+      "sha256": "2d86a5d356a823d4810ab49ed860376707355b574123f2f9b4dc2041e6f1ca12",
+      "sourceSha256": "2d86a5d356a823d4810ab49ed860376707355b574123f2f9b4dc2041e6f1ca12"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/measurements/research-20261202/apply/skillspector/two-factor-authentication-best-practices.txt",
+      "bytes": 4323,
+      "sha256": "6818647a729ceebb8033d00f449b280d22ac29fc3fafe75b2816b103a9d875ce",
+      "sourceSha256": "6818647a729ceebb8033d00f449b280d22ac29fc3fafe75b2816b103a9d875ce"
     },
     {
       "path": "home/.omp/agent/ecosystem/measurements/research-e2e-20261021.json",
@@ -6267,6 +6471,36 @@
       "sourceSha256": "4f112478eea3d77b96f4644534e33c1e55195a948467cc860edafb33f63e6c1a"
     },
     {
+      "path": "home/.omp/agent/ecosystem/runtime/bin/gitleaks.cmd",
+      "bytes": 54,
+      "sha256": "e471e0b8915e74384758b1598f5df0d28078f58fbf6a092bad4f06fbd20b09da",
+      "sourceSha256": "e471e0b8915e74384758b1598f5df0d28078f58fbf6a092bad4f06fbd20b09da"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/bin/osv-scanner.cmd",
+      "bytes": 59,
+      "sha256": "a27932779170a78b04ae17c88b2cf0a3455deb693f0161abcf27e09a1fa76b7f",
+      "sourceSha256": "a27932779170a78b04ae17c88b2cf0a3455deb693f0161abcf27e09a1fa76b7f"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/bin/terraform-ls.cmd",
+      "bytes": 62,
+      "sha256": "697cc77c942d6a28765fbb27667c5210dbbb981633cb805ae272e9f39ae176d3",
+      "sourceSha256": "697cc77c942d6a28765fbb27667c5210dbbb981633cb805ae272e9f39ae176d3"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/bin/terraform.cmd",
+      "bytes": 56,
+      "sha256": "1295fac127895e1683af4bc2248325698959f6a2bbd581e52f3b8630ed9fa9d4",
+      "sourceSha256": "1295fac127895e1683af4bc2248325698959f6a2bbd581e52f3b8630ed9fa9d4"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/bin/trivy.cmd",
+      "bytes": 48,
+      "sha256": "2c8f4a9b3827008cf28b6c85de8be3e618b79988224802396a5bc5fccb0851a6",
+      "sourceSha256": "2c8f4a9b3827008cf28b6c85de8be3e618b79988224802396a5bc5fccb0851a6"
+    },
+    {
       "path": "home/.omp/agent/ecosystem/runtime/check-skill-routing-selection.mjs",
       "bytes": 5157,
       "sha256": "8d99fe2ba6198d50718bb46ae5756654ced616520266ba4dfe0ddc2e186ed243",
@@ -6277,6 +6511,18 @@
       "bytes": 5201,
       "sha256": "1ab9546d5d2dcd659e82f1d11a1b647c21b395a9513954384a06158a95cfa1c3",
       "sourceSha256": "1ab9546d5d2dcd659e82f1d11a1b647c21b395a9513954384a06158a95cfa1c3"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/chrome-devtools-mcp/1.15.0/package-lock.json",
+      "bytes": 1056,
+      "sha256": "7de53b37605aff7d8b9e8c73fb40d5401e3c3cca2f6d3d4304e1f76166aa8da1",
+      "sourceSha256": "7de53b37605aff7d8b9e8c73fb40d5401e3c3cca2f6d3d4304e1f76166aa8da1"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/chrome-devtools-mcp/1.15.0/package.json",
+      "bytes": 65,
+      "sha256": "19a905412c8eb7e1845570a55ca96d1c36893c84d13439b5e64160e8a8273cb0",
+      "sourceSha256": "19a905412c8eb7e1845570a55ca96d1c36893c84d13439b5e64160e8a8273cb0"
     },
     {
       "path": "home/.omp/agent/ecosystem/runtime/cli-anything-hub/0.4.1/cli-hub.cmd",
@@ -6369,6 +6615,36 @@
       "sourceSha256": "3f72952981c4566ab4afaf51c4c990ccd8ee4089cc93f89c70b43a2ffce5fd57"
     },
     {
+      "path": "home/.omp/agent/ecosystem/runtime/downloads/gitleaks_8.30.1_checksums.txt",
+      "bytes": 999,
+      "sha256": "061476c21adaf5441516f96f185c1a4706a83cd6329b9b38762271b3d4a52fae",
+      "sourceSha256": "061476c21adaf5441516f96f185c1a4706a83cd6329b9b38762271b3d4a52fae"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/downloads/osv-scanner_SHA256SUMS",
+      "bytes": 554,
+      "sha256": "f7d6b86d974ad856e2e944e3556d58033d76b7bb7126c76731129f1f1a12fd89",
+      "sourceSha256": "f7d6b86d974ad856e2e944e3556d58033d76b7bb7126c76731129f1f1a12fd89"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/downloads/terraform-ls_0.39.1_SHA256SUMS",
+      "bytes": 1538,
+      "sha256": "c2253a83e94c6f459b5e9200d19261986f8a2a4dfd97e62f248fdd6a2ce037cb",
+      "sourceSha256": "c2253a83e94c6f459b5e9200d19261986f8a2a4dfd97e62f248fdd6a2ce037cb"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/downloads/terraform_1.17.3_SHA256SUMS",
+      "bytes": 1592,
+      "sha256": "92ec4765278c56e0bdb4c2bfca371ecae68893987fc9d84df69d272e2732896b",
+      "sourceSha256": "92ec4765278c56e0bdb4c2bfca371ecae68893987fc9d84df69d272e2732896b"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/downloads/trivy_0.77.0_checksums.txt",
+      "bytes": 2121,
+      "sha256": "8bae635124385ea8e63dfbf5308ea30df8de6326a01be38368360b67de65977a",
+      "sourceSha256": "8bae635124385ea8e63dfbf5308ea30df8de6326a01be38368360b67de65977a"
+    },
+    {
       "path": "home/.omp/agent/ecosystem/runtime/figcraft/0.18.1/figcraft-0.18.1-windows-x64-portable/LICENSE-APACHE",
       "bytes": 10351,
       "sha256": "eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549",
@@ -6385,6 +6661,12 @@
       "bytes": 4008,
       "sha256": "73247f41d0f05c73c9c20ad2d64f3924e4ae9ba1ca6130469a6ebe910de1d25c",
       "sourceSha256": "73247f41d0f05c73c9c20ad2d64f3924e4ae9ba1ca6130469a6ebe910de1d25c"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/gitleaks/8.30.1/LICENSE",
+      "bytes": 1069,
+      "sha256": "e3884b252b3bfc045e55be43a34d1e80da070bc6f804ac95bf4660e97d62ebc6",
+      "sourceSha256": "e3884b252b3bfc045e55be43a34d1e80da070bc6f804ac95bf4660e97d62ebc6"
     },
     {
       "path": "home/.omp/agent/ecosystem/runtime/graphify/0.9.103/requirements.lock",
@@ -6523,6 +6805,12 @@
       "bytes": 973,
       "sha256": "9f81a3eeb3c586988b7bc0bd8ddc0924e2ce5a5b0d5ca26b9732e5bf56e42e97",
       "sourceSha256": "9f81a3eeb3c586988b7bc0bd8ddc0924e2ce5a5b0d5ca26b9732e5bf56e42e97"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/mcp-grafana/2.4.0/LICENSE",
+      "bytes": 11342,
+      "sha256": "6ec12926d6478d895ccec681c3739c170a88773d6c54d0a57e46682ae6f0adc0",
+      "sourceSha256": "6ec12926d6478d895ccec681c3739c170a88773d6c54d0a57e46682ae6f0adc0"
     },
     {
       "path": "home/.omp/agent/ecosystem/runtime/measure-foundation.mjs",
@@ -11224,9 +11512,9 @@
     },
     {
       "path": "home/.omp/agent/ecosystem/runtime/post-update-check.mjs",
-      "bytes": 4015,
-      "sha256": "e02863e7e0d23ad6a08df3bc74b1f42d5bb0a85e20c8a988e3f5af39ce745abc",
-      "sourceSha256": "e02863e7e0d23ad6a08df3bc74b1f42d5bb0a85e20c8a988e3f5af39ce745abc"
+      "bytes": 5297,
+      "sha256": "67117e8286c2900b1588b4939de5279139877aae4f3dd0ad61b0940750a46236",
+      "sourceSha256": "67117e8286c2900b1588b4939de5279139877aae4f3dd0ad61b0940750a46236"
     },
     {
       "path": "home/.omp/agent/ecosystem/runtime/publish-or-perish/1.0.0/package-lock.json",
@@ -11263,6 +11551,12 @@
       "bytes": 3010,
       "sha256": "55fe8f8f5f4c07ef02d7d35c65aa97fcd1efeb4340deae0a5c32b615100421fc",
       "sourceSha256": "55fe8f8f5f4c07ef02d7d35c65aa97fcd1efeb4340deae0a5c32b615100421fc"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/rea-project-mcp.json",
+      "bytes": 442,
+      "sha256": "7384e467628b588b4368332d5eb7d385094f38049c5b1d5b9121df623a531757",
+      "sourceSha256": "7384e467628b588b4368332d5eb7d385094f38049c5b1d5b9121df623a531757"
     },
     {
       "path": "home/.omp/agent/ecosystem/runtime/rtk/1.0.1/LICENSE",
@@ -12237,6 +12531,18 @@
       "sourceSha256": "f3d37f6a59a628e1cbe9964fd3c7f65f24d7b22374d80d9e00366437aee46c00"
     },
     {
+      "path": "home/.omp/agent/ecosystem/runtime/shadcn/4.23.1/package-lock.json",
+      "bytes": 104499,
+      "sha256": "8638c734a8d70abd6378fe8b2e09fddbd867709ab8c58251558cc7421739bc99",
+      "sourceSha256": "8638c734a8d70abd6378fe8b2e09fddbd867709ab8c58251558cc7421739bc99"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/shadcn/4.23.1/package.json",
+      "bytes": 52,
+      "sha256": "83517c5532d15a858f6066f285a48328868efbad02eac21460b7e65859e7935d",
+      "sourceSha256": "83517c5532d15a858f6066f285a48328868efbad02eac21460b7e65859e7935d"
+    },
+    {
       "path": "home/.omp/agent/ecosystem/runtime/skill-routing-cases.json",
       "bytes": 44117,
       "sha256": "d524a6db16136cd9ea17fe7736d1af8572f300271f246eec88fa74db1abafbf8",
@@ -12271,6 +12577,36 @@
       "bytes": 4294,
       "sha256": "667de5a47dfb9d7b74fcde9e3fe425f50fe13483c015df9854672fc08aabff62",
       "sourceSha256": "667de5a47dfb9d7b74fcde9e3fe425f50fe13483c015df9854672fc08aabff62"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/terraform-ls/0.39.1/LICENSE.txt",
+      "bytes": 16009,
+      "sha256": "aff4e69bd67075d771127826ddf1ffa929c064f48bdd7ed6f8c946598399f523",
+      "sourceSha256": "aff4e69bd67075d771127826ddf1ffa929c064f48bdd7ed6f8c946598399f523"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/terraform-mcp-server/1.4.1/LICENSE.txt",
+      "bytes": 16761,
+      "sha256": "1f134ad24145f7d9f3ae1fd45fe10f4fa91f040cf7cb65879efca02fda63b029",
+      "sourceSha256": "1f134ad24145f7d9f3ae1fd45fe10f4fa91f040cf7cb65879efca02fda63b029"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/terraform-mcp-server/1.4.1/terraform-mcp-server_1.4.1_SHA256SUMS",
+      "bytes": 1203,
+      "sha256": "b4616cdd61a7e29cf75843dab18bc9d3e7b2d12e1c4ade4f3960724628e212ca",
+      "sourceSha256": "b4616cdd61a7e29cf75843dab18bc9d3e7b2d12e1c4ade4f3960724628e212ca"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/terraform/1.17.3/LICENSE.txt",
+      "bytes": 4950,
+      "sha256": "dc4cb9f6140970b69110d82e8f25545135965ae50f6761ddfd6cd7cf9452bfa9",
+      "sourceSha256": "dc4cb9f6140970b69110d82e8f25545135965ae50f6761ddfd6cd7cf9452bfa9"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/trivy/0.77.0/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "sourceSha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
     },
     {
       "path": "home/.omp/agent/ecosystem/sources/academic-research-skills-4c544901/.claude-plugin/marketplace.json",
@@ -52947,6 +53283,72 @@
       "sourceSha256": "bb2778edb8b5f438df2757d59b97c5e36fa1078ff215aa86db7da2ddf13b6cd5"
     },
     {
+      "path": "home/.omp/agent/ecosystem/sources/better-auth-skills-20c9e88/.claude-plugin/marketplace.json",
+      "bytes": 522,
+      "sha256": "addbeee50a78ea5ecccd35cb8b88e8cc5b8e86c6410fac53e90e16f4705a5403",
+      "sourceSha256": "addbeee50a78ea5ecccd35cb8b88e8cc5b8e86c6410fac53e90e16f4705a5403"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/better-auth-skills-20c9e88/.gitignore",
+      "bytes": 2198,
+      "sha256": "76af0363c8990bff9801df656f327eca2eef2649858d34454d31f66eb14c37e4",
+      "sourceSha256": "76af0363c8990bff9801df656f327eca2eef2649858d34454d31f66eb14c37e4"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/better-auth-skills-20c9e88/better-auth/.claude-plugin/plugin.json",
+      "bytes": 142,
+      "sha256": "c86916852f539bb812e6512d5625892602bb82dfabe71f38a4012213b547a11f",
+      "sourceSha256": "c86916852f539bb812e6512d5625892602bb82dfabe71f38a4012213b547a11f"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/better-auth-skills-20c9e88/better-auth/best-practices/SKILL.md",
+      "bytes": 8423,
+      "sha256": "e2ce334c4c3275dea7e91b2af1325679e3abe09000452a54d7d62f2c27c19c89",
+      "sourceSha256": "e2ce334c4c3275dea7e91b2af1325679e3abe09000452a54d7d62f2c27c19c89"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/better-auth-skills-20c9e88/better-auth/commands/explain-error.md",
+      "bytes": 865,
+      "sha256": "1415d2d853a2180345ee3cef6f6102661d7544c8ab33ec12c1bbeee54284f438",
+      "sourceSha256": "1415d2d853a2180345ee3cef6f6102661d7544c8ab33ec12c1bbeee54284f438"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/better-auth-skills-20c9e88/better-auth/commands/providers.md",
+      "bytes": 1085,
+      "sha256": "d6348636966fffbcbdd951967c7f282676fbbb29b272f2b5b7ec0bab505bbf3f",
+      "sourceSha256": "d6348636966fffbcbdd951967c7f282676fbbb29b272f2b5b7ec0bab505bbf3f"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/better-auth-skills-20c9e88/better-auth/create-auth/SKILL.md",
+      "bytes": 14758,
+      "sha256": "b3d9d92d667c13d7ffbf2212d60499de9440f842f5862ffb1205f7f014104424",
+      "sourceSha256": "b3d9d92d667c13d7ffbf2212d60499de9440f842f5862ffb1205f7f014104424"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/better-auth-skills-20c9e88/better-auth/emailAndPassword/SKILL.md",
+      "bytes": 6239,
+      "sha256": "773293603f05f11f536eeed6f391b74bd0f58850694be60c72cb5998c9cf7b60",
+      "sourceSha256": "773293603f05f11f536eeed6f391b74bd0f58850694be60c72cb5998c9cf7b60"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/better-auth-skills-20c9e88/better-auth/organization/SKILL.md",
+      "bytes": 11539,
+      "sha256": "e07abe0afb614b51607c86aa70c0a109b5365f8d4dba112fc5c79a1a29b24ed6",
+      "sourceSha256": "e07abe0afb614b51607c86aa70c0a109b5365f8d4dba112fc5c79a1a29b24ed6"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/better-auth-skills-20c9e88/better-auth/twoFactor/SKILL.md",
+      "bytes": 7962,
+      "sha256": "8db0e3334b980a2154b5a0df6612f111d4966a7b66b7150cfe71518e28c2fec7",
+      "sourceSha256": "8db0e3334b980a2154b5a0df6612f111d4966a7b66b7150cfe71518e28c2fec7"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/better-auth-skills-20c9e88/security/SKILL.md",
+      "bytes": 11036,
+      "sha256": "c9d0bc218cf000abc05edf906786924d5545073da3e7152e7c6d07be2788fe71",
+      "sourceSha256": "c9d0bc218cf000abc05edf906786924d5545073da3e7152e7c6d07be2788fe71"
+    },
+    {
       "path": "home/.omp/agent/ecosystem/sources/caveman/LICENSE",
       "bytes": 11358,
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
@@ -53241,6 +53643,258 @@
       "sourceSha256": "f1fe71e291193a7d4963799eef91ee8596e6a53099ccd85e33d3221ffea67f47"
     },
     {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/.claude-plugin/marketplace.json",
+      "bytes": 406,
+      "sha256": "70843353d15fe67bf880ee6f72c0469a33cbcd4b3c715ac69d866375112ad4c8",
+      "sourceSha256": "70843353d15fe67bf880ee6f72c0469a33cbcd4b3c715ac69d866375112ad4c8"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/.claude-plugin/plugin.json",
+      "bytes": 510,
+      "sha256": "a2d7790106cf46a3c09f4b4e20e7df9c7d96319480dbf8b9c9b3809c8ea60635",
+      "sourceSha256": "a2d7790106cf46a3c09f4b4e20e7df9c7d96319480dbf8b9c9b3809c8ea60635"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/.gitattributes",
+      "bytes": 68,
+      "sha256": "c7b91a8020b8144953c7e7096631324706c9b85a6bb04ba7aede9431f8105916",
+      "sourceSha256": "c7b91a8020b8144953c7e7096631324706c9b85a6bb04ba7aede9431f8105916"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/.gitignore",
+      "bytes": 10,
+      "sha256": "cf237c7aff44efbe6e502e645c3e06da03a69d7bdeb43392108ef3348143417e",
+      "sourceSha256": "cf237c7aff44efbe6e502e645c3e06da03a69d7bdeb43392108ef3348143417e"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/.pl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sourceSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/LICENSE",
+      "bytes": 1070,
+      "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+      "sourceSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/README.md",
+      "bytes": 6447,
+      "sha256": "85f5f3e1f259ddb1c70b285e19d37f5d484dcc97c14881b07772bdc8dcf16abc",
+      "sourceSha256": "85f5f3e1f259ddb1c70b285e19d37f5d484dcc97c14881b07772bdc8dcf16abc"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/performance-cheatsheet.md",
+      "bytes": 932,
+      "sha256": "814de0807d55bb2f21944eb5be33fafbc776817e4c1bed5503ab5243f0bc6cc0",
+      "sourceSha256": "814de0807d55bb2f21944eb5be33fafbc776817e4c1bed5503ab5243f0bc6cc0"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/animate-expo/RECIPES.md",
+      "bytes": 16954,
+      "sha256": "31373774c7eef1d3d9f366b638fa2b722f9c730a98e292cda1aa7df2c2b39a56",
+      "sourceSha256": "31373774c7eef1d3d9f366b638fa2b722f9c730a98e292cda1aa7df2c2b39a56"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/animate-expo/SKILL.md",
+      "bytes": 18046,
+      "sha256": "67e5d2ebe23b3edf52ce9d399532f2ead2bd7eff127919dd1c3bbe489b04dd4d",
+      "sourceSha256": "67e5d2ebe23b3edf52ce9d399532f2ead2bd7eff127919dd1c3bbe489b04dd4d"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/animate/RECIPES.md",
+      "bytes": 8060,
+      "sha256": "129cddcba35dedacd307ef2de7f2c71e6d23efd9c1756dde44168241207581f9",
+      "sourceSha256": "129cddcba35dedacd307ef2de7f2c71e6d23efd9c1756dde44168241207581f9"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/animate/SKILL.md",
+      "bytes": 12122,
+      "sha256": "4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585",
+      "sourceSha256": "4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/animation-performance/SKILL.md",
+      "bytes": 14002,
+      "sha256": "6481e7a611b54c0d1d229ac3ac516c05648e63aa79de88c0a1bdc5ae2666ab80",
+      "sourceSha256": "6481e7a611b54c0d1d229ac3ac516c05648e63aa79de88c0a1bdc5ae2666ab80"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/animation-vocabulary/SKILL.md",
+      "bytes": 13363,
+      "sha256": "42df33f1583483cc441fcd76693b3399148602705d2e9b8a26665d6b1951cd0b",
+      "sourceSha256": "42df33f1583483cc441fcd76693b3399148602705d2e9b8a26665d6b1951cd0b"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/apple-design/SKILL.md",
+      "bytes": 22852,
+      "sha256": "7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946",
+      "sourceSha256": "7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/ask-emil/SKILL.md",
+      "bytes": 5256,
+      "sha256": "28d6d7977c5c493d2ff4ac0f8d3f99eff49e3f40ccef9ee7fa053b8bf1e6df9c",
+      "sourceSha256": "28d6d7977c5c493d2ff4ac0f8d3f99eff49e3f40ccef9ee7fa053b8bf1e6df9c"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/ask-sonner/API.md",
+      "bytes": 4663,
+      "sha256": "0e0c44a4a28c5f2ceaefc5fb215bf75febe29166066dd502fc7a47ef390c0593",
+      "sourceSha256": "0e0c44a4a28c5f2ceaefc5fb215bf75febe29166066dd502fc7a47ef390c0593"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/ask-sonner/SKILL.md",
+      "bytes": 7326,
+      "sha256": "4350ebfef0437875de80cc989059900b21ad621ea09f4709cc2917e7dee82d46",
+      "sourceSha256": "4350ebfef0437875de80cc989059900b21ad621ea09f4709cc2917e7dee82d46"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/break-ui/CATALOG.md",
+      "bytes": 8215,
+      "sha256": "80522dcc81039bf317bce5adcb7b499e9d9da3c98952abb4dfb34ba6c1c32360",
+      "sourceSha256": "80522dcc81039bf317bce5adcb7b499e9d9da3c98952abb4dfb34ba6c1c32360"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/break-ui/SKILL.md",
+      "bytes": 14660,
+      "sha256": "fb126d176f3b6bf7dfe71f2ae6620ab3dd81e6282c672a1801720055addfce18",
+      "sourceSha256": "fb126d176f3b6bf7dfe71f2ae6620ab3dd81e6282c672a1801720055addfce18"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/choreograph/RECIPES.md",
+      "bytes": 10079,
+      "sha256": "c256ff760f42d905b19f97becd2c0caaf40a95b41b49770c973281374c9600cf",
+      "sourceSha256": "c256ff760f42d905b19f97becd2c0caaf40a95b41b49770c973281374c9600cf"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/choreograph/SKILL.md",
+      "bytes": 15666,
+      "sha256": "0a6802bb2fd5a3993842d48332b8ab56ae5bab369ffa8700f85f6fcff56b8478",
+      "sourceSha256": "0a6802bb2fd5a3993842d48332b8ab56ae5bab369ffa8700f85f6fcff56b8478"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/emil-design-eng/SKILL.md",
+      "bytes": 28257,
+      "sha256": "cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6",
+      "sourceSha256": "cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/find-animation-opportunities/SKILL.md",
+      "bytes": 9884,
+      "sha256": "331479e0d867f90d637ef3ef1bdbbd38498d144ab493442afdfbc138abc751b4",
+      "sourceSha256": "331479e0d867f90d637ef3ef1bdbbd38498d144ab493442afdfbc138abc751b4"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/fix-layout-shift/CATALOG.md",
+      "bytes": 14865,
+      "sha256": "f283431a0660940023155c79b1d09257567083a3ad64cc8be68e98d2972ffd05",
+      "sourceSha256": "f283431a0660940023155c79b1d09257567083a3ad64cc8be68e98d2972ffd05"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/fix-layout-shift/SKILL.md",
+      "bytes": 11957,
+      "sha256": "939dfd9f3e2d125a86b4f299f645efd1440354c9dc589eaa48d98e898ceb24ad",
+      "sourceSha256": "939dfd9f3e2d125a86b4f299f645efd1440354c9dc589eaa48d98e898ceb24ad"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/fix-layout-shift/Untitled",
+      "bytes": 46,
+      "sha256": "3bd7fd80e776ddeffda3bac5d13e5ccb5299903160db170d194fd1f91b334bbb",
+      "sourceSha256": "3bd7fd80e776ddeffda3bac5d13e5ccb5299903160db170d194fd1f91b334bbb"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/fix-layout-shift/scripts/shifts.cjs",
+      "bytes": 13029,
+      "sha256": "f5a383124a130185b79d686b4bb478921a7a60e1b443696b23fa836ec488d187",
+      "sourceSha256": "f5a383124a130185b79d686b4bb478921a7a60e1b443696b23fa836ec488d187"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/gestures/SKILL.md",
+      "bytes": 9469,
+      "sha256": "a5eed4d371a44e9e1f530dd266d8ba047dafb6f1a5a4b17b1e4bd842a6c5ed9f",
+      "sourceSha256": "a5eed4d371a44e9e1f530dd266d8ba047dafb6f1a5a4b17b1e4bd842a6c5ed9f"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/improve-animations/AUDIT.md",
+      "bytes": 8062,
+      "sha256": "90312d201cd8ce7dc8add4147570cd47cdb6c901e9980951d9f7b4851b738524",
+      "sourceSha256": "90312d201cd8ce7dc8add4147570cd47cdb6c901e9980951d9f7b4851b738524"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/improve-animations/PLAN-TEMPLATE.md",
+      "bytes": 2915,
+      "sha256": "e25250c49937e183cca5bc42a057d9f5407a0cacd30d0aad1a4b6d59d7b2a844",
+      "sourceSha256": "e25250c49937e183cca5bc42a057d9f5407a0cacd30d0aad1a4b6d59d7b2a844"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/improve-animations/SKILL.md",
+      "bytes": 8666,
+      "sha256": "632be90e04261192112571b05abd5708fbb846808a4a7780717ee206daa6c6f6",
+      "sourceSha256": "632be90e04261192112571b05abd5708fbb846808a4a7780717ee206daa6c6f6"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/learn-taste/SKILL.md",
+      "bytes": 9251,
+      "sha256": "d624b8cd475eec24c5dc3f49b0380b56c8dab8399df11b92d7c9685aa8d4d33e",
+      "sourceSha256": "d624b8cd475eec24c5dc3f49b0380b56c8dab8399df11b92d7c9685aa8d4d33e"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/mobile-native/SKILL.md",
+      "bytes": 16904,
+      "sha256": "705e267bc47ea61e4c6f94d121efeebdb994055f482673b8a72f4a0dd62f1968",
+      "sourceSha256": "705e267bc47ea61e4c6f94d121efeebdb994055f482673b8a72f4a0dd62f1968"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/pick-ui-library/SKILL.md",
+      "bytes": 4726,
+      "sha256": "23dbdc242132eda133f2fc960267010b326de32351f2b571b8d7de98e396a60d",
+      "sourceSha256": "23dbdc242132eda133f2fc960267010b326de32351f2b571b8d7de98e396a60d"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/prototype/PICKER.md",
+      "bytes": 7705,
+      "sha256": "6c1d7a8d1f34dbc83a2e2068cd49f42107f1d02fb4e80369bb4e978d1e026b8d",
+      "sourceSha256": "6c1d7a8d1f34dbc83a2e2068cd49f42107f1d02fb4e80369bb4e978d1e026b8d"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/prototype/SKILL.md",
+      "bytes": 8095,
+      "sha256": "30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0",
+      "sourceSha256": "30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/remove-animations/SKILL.md",
+      "bytes": 11555,
+      "sha256": "228d98a3d05637f2ff8fc2d1c2bd88c14783c8c901105cac39a7ae24a4d3e408",
+      "sourceSha256": "228d98a3d05637f2ff8fc2d1c2bd88c14783c8c901105cac39a7ae24a4d3e408"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/review-animations/SKILL.md",
+      "bytes": 8309,
+      "sha256": "9ceb5072ce5d5e51b07efa60817c66d06fc6492b7900b44dff5ff0f8f7bcf188",
+      "sourceSha256": "9ceb5072ce5d5e51b07efa60817c66d06fc6492b7900b44dff5ff0f8f7bcf188"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/review-animations/STANDARDS.md",
+      "bytes": 10347,
+      "sha256": "2d2c28e9fe98dd55a879bafa1684827c812eb31f6b63fe578141d3978ddc664e",
+      "sourceSha256": "2d2c28e9fe98dd55a879bafa1684827c812eb31f6b63fe578141d3978ddc664e"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/skills/write-swift/SKILL.md",
+      "bytes": 42776,
+      "sha256": "ad8f3af70b627c165ecd73ecdba49449e35301dd845c397cf813f06582bbdac2",
+      "sourceSha256": "ad8f3af70b627c165ecd73ecdba49449e35301dd845c397cf813f06582bbdac2"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/emilkowalski-skills-f2a50de0df80919bea4a498af1c7d2b38bce5ebf/ui-cheatsheet.md",
+      "bytes": 1344,
+      "sha256": "d5a23c3fa6e5f8b0ab5a44df406780112b8bd494b45c47e82ad72855a4d6b004",
+      "sourceSha256": "d5a23c3fa6e5f8b0ab5a44df406780112b8bd494b45c47e82ad72855a4d6b004"
+    },
+    {
       "path": "home/.omp/agent/ecosystem/sources/gsap-skills-aed9cfd3/LICENSE",
       "bytes": 1066,
       "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90",
@@ -53275,6 +53929,42 @@
       "bytes": 10766,
       "sha256": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812",
       "sourceSha256": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/janestreet-agent_skills-45a7e47/.gitignore",
+      "bytes": 38,
+      "sha256": "190580be5b08e10c7b8be0329f25259222dde7967480db13336df81fad60860c",
+      "sourceSha256": "190580be5b08e10c7b8be0329f25259222dde7967480db13336df81fad60860c"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/janestreet-agent_skills-45a7e47/.ocamlformat",
+      "bytes": 20,
+      "sha256": "45e522868fb5818f36aa5787ea319d6b337a15836a6ab975524a9a91092006ab",
+      "sourceSha256": "45e522868fb5818f36aa5787ea319d6b337a15836a6ab975524a9a91092006ab"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/janestreet-agent_skills-45a7e47/CONTRIBUTING.md",
+      "bytes": 362,
+      "sha256": "6f7cfc4d8f7cf451d8cfc8d0ac99b3a38eb3846aefb2e96827567c361b4b035e",
+      "sourceSha256": "6f7cfc4d8f7cf451d8cfc8d0ac99b3a38eb3846aefb2e96827567c361b4b035e"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/janestreet-agent_skills-45a7e47/LICENSE.md",
+      "bytes": 1141,
+      "sha256": "7440c1337c5ccbae0625eb0cc96e441bd5d4cacbc29e6ab1542dea467e716393",
+      "sourceSha256": "7440c1337c5ccbae0625eb0cc96e441bd5d4cacbc29e6ab1542dea467e716393"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/janestreet-agent_skills-45a7e47/README.md",
+      "bytes": 1643,
+      "sha256": "1b169ac40303a06608e6f30561810ca4e0ad43553a27c4e5a54b9b3b7a612b2e",
+      "sourceSha256": "1b169ac40303a06608e6f30561810ca4e0ad43553a27c4e5a54b9b3b7a612b2e"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/janestreet-agent_skills-45a7e47/socratic-tutor/SKILL.md",
+      "bytes": 5345,
+      "sha256": "d3b4d2a0d971e7f77b505c7023e74b0d21150479c7cce1aa536f64a923009828",
+      "sourceSha256": "d3b4d2a0d971e7f77b505c7023e74b0d21150479c7cce1aa536f64a923009828"
     },
     {
       "path": "home/.omp/agent/ecosystem/sources/pocock/LICENSE",
@@ -55281,6 +55971,18 @@
       "sourceSha256": "629e93fd158a55cbf6e75da7d998990c9fa6951f967246b97110931f9077993e"
     },
     {
+      "path": "home/.omp/agent/ecosystem/sources/rigorpilot-skills-4703664/LICENSE",
+      "bytes": 1090,
+      "sha256": "39c1e3ec736b50c2e53a07bc9e118ea784feb77428579829d5dd56e23960d7fd",
+      "sourceSha256": "39c1e3ec736b50c2e53a07bc9e118ea784feb77428579829d5dd56e23960d7fd"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/rigorpilot-skills-4703664/README.md",
+      "bytes": 17271,
+      "sha256": "35b04e1e465fc515e76c881379d87e9c194efd02a16ce2b8dddbfe8685e5da31",
+      "sourceSha256": "35b04e1e465fc515e76c881379d87e9c194efd02a16ce2b8dddbfe8685e5da31"
+    },
+    {
       "path": "home/.omp/agent/ecosystem/sources/rtk-4ef8730c/LICENSE",
       "bytes": 10756,
       "sha256": "33f694a31d9f9df3e292a9413a3cdb0113fa72698e2c719f657ff6b53165dcc4",
@@ -57141,6 +57843,360 @@
       "sourceSha256": "36573cfa9455e6850af147fa58c7bf3de5d8da00e5003983253f9cc7bcb1d2cc"
     },
     {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/.claude-plugin/marketplace.json",
+      "bytes": 1188,
+      "sha256": "0f2e2b348108b205ea6297507c9fa3a5eff8bd635ea5e251c45b49867a66a24a",
+      "sourceSha256": "0f2e2b348108b205ea6297507c9fa3a5eff8bd635ea5e251c45b49867a66a24a"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/.github/ISSUE_TEMPLATE/user-feedback.md",
+      "bytes": 637,
+      "sha256": "a6c3112cb94c98f681156d98ca9b166e44270ba9f8b120fbdfcdb7c3e1d09c40",
+      "sourceSha256": "a6c3112cb94c98f681156d98ca9b166e44270ba9f8b120fbdfcdb7c3e1d09c40"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/.github/workflows/ci.yml",
+      "bytes": 590,
+      "sha256": "0c2d04d0606cd0654bbe2d8f4a5b7e6e4690451da564851a9c280fc5ad1eed82",
+      "sourceSha256": "0c2d04d0606cd0654bbe2d8f4a5b7e6e4690451da564851a9c280fc5ad1eed82"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/.github/workflows/release.yml",
+      "bytes": 2485,
+      "sha256": "e9695c8886e7331358edaab49fe9b319fb58b23e373917097937dd530d7fc6e8",
+      "sourceSha256": "e9695c8886e7331358edaab49fe9b319fb58b23e373917097937dd530d7fc6e8"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/.gitignore",
+      "bytes": 272,
+      "sha256": "12484410797d44d156ad13cd83898eb00040688cb2a54892050fba7c912e759e",
+      "sourceSha256": "12484410797d44d156ad13cd83898eb00040688cb2a54892050fba7c912e759e"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/.mcp.json",
+      "bytes": 126,
+      "sha256": "e65e093dceecac14835666f0ba5476803ac5be6ccf30dd99aa52bfb158ddb46c",
+      "sourceSha256": "e65e093dceecac14835666f0ba5476803ac5be6ccf30dd99aa52bfb158ddb46c"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/.node-version",
+      "bytes": 4,
+      "sha256": "12d3a4efa6646b3ece4782f70033b9785bf0d167b553c43e22579b031cea5c4d",
+      "sourceSha256": "12d3a4efa6646b3ece4782f70033b9785bf0d167b553c43e22579b031cea5c4d"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/.release-please-manifest.json",
+      "bytes": 108,
+      "sha256": "224fdc374015411f57e4667712aef064890fa00898819d93eedf9cfc2951807e",
+      "sourceSha256": "224fdc374015411f57e4667712aef064890fa00898819d93eedf9cfc2951807e"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/AGENTS.md",
+      "bytes": 7091,
+      "sha256": "f0bcd78a38f9814a5d8ab47a24007364bd56f6f2c4353c1b5063ad897e93ebd8",
+      "sourceSha256": "f0bcd78a38f9814a5d8ab47a24007364bd56f6f2c4353c1b5063ad897e93ebd8"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/CHANGELOG.md",
+      "bytes": 5179,
+      "sha256": "b66132167d4ea371bd8046da3d20fba8b0c884108d968ca434a7580cbfe5c01f",
+      "sourceSha256": "b66132167d4ea371bd8046da3d20fba8b0c884108d968ca434a7580cbfe5c01f"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/CONTRIBUTING.md",
+      "bytes": 5779,
+      "sha256": "15cd457a2b4c3b75e0a679024616ce826a49c93531b3aa2bcdccb1ee125c1f96",
+      "sourceSha256": "15cd457a2b4c3b75e0a679024616ce826a49c93531b3aa2bcdccb1ee125c1f96"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/LICENSE",
+      "bytes": 1086,
+      "sha256": "d5f32eb9349125b311fd66f435a13eff089a7166b1e78e31b12e361edfb2466a",
+      "sourceSha256": "d5f32eb9349125b311fd66f435a13eff089a7166b1e78e31b12e361edfb2466a"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/README.md",
+      "bytes": 4648,
+      "sha256": "d97e1dd5ebace480057bab60c18cda0f3265cc7da6bd80f3c1009b5a9a1af2cd",
+      "sourceSha256": "d97e1dd5ebace480057bab60c18cda0f3265cc7da6bd80f3c1009b5a9a1af2cd"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/package.json",
+      "bytes": 537,
+      "sha256": "28b5270c8e1effdef4b632178926977933ec4ad2235876590758a321f5d47913",
+      "sourceSha256": "28b5270c8e1effdef4b632178926977933ec4ad2235876590758a321f5d47913"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/pnpm-lock.yaml",
+      "bytes": 34993,
+      "sha256": "1254b29ddf874c02a858c463ec8ef005c7738fae568c8de0df05728009ec7b75",
+      "sourceSha256": "1254b29ddf874c02a858c463ec8ef005c7738fae568c8de0df05728009ec7b75"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/release-please-config.json",
+      "bytes": 1167,
+      "sha256": "fa8cc44266d846c3fc64b4b2f67c5e69d393e8193a09bf8be48476a4ebd1bd3e",
+      "sourceSha256": "fa8cc44266d846c3fc64b4b2f67c5e69d393e8193a09bf8be48476a4ebd1bd3e"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/scripts/build-release.ts",
+      "bytes": 2858,
+      "sha256": "7b48ff0a37e143f3db45eae646f1a1d1d69c31c809707a6425e6eab82bee8533",
+      "sourceSha256": "7b48ff0a37e143f3db45eae646f1a1d1d69c31c809707a6425e6eab82bee8533"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/CHANGELOG.md",
+      "bytes": 5757,
+      "sha256": "849d982843672c2c7796cf3488b20c29538cdd304c1d64a60aec2500138059e9",
+      "sourceSha256": "849d982843672c2c7796cf3488b20c29538cdd304c1d64a60aec2500138059e9"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/SKILL.md",
+      "bytes": 3295,
+      "sha256": "4d7d1bd60f2ad7fd0d510269279519059dcc630d832f4c241d90735244c70525",
+      "sourceSha256": "4d7d1bd60f2ad7fd0d510269279519059dcc630d832f4c241d90735244c70525"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/_contributing.md",
+      "bytes": 4283,
+      "sha256": "b851de03355ea919862b637fdc14fefab648149cf1013b0194a17108b2d8af4c",
+      "sourceSha256": "b851de03355ea919862b637fdc14fefab648149cf1013b0194a17108b2d8af4c"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/_sections.md",
+      "bytes": 1721,
+      "sha256": "ad2d6f6b0938ff844f7f8971153ab6d08a03ef6511b02fb9cee9336c7b209e93",
+      "sourceSha256": "ad2d6f6b0938ff844f7f8971153ab6d08a03ef6511b02fb9cee9336c7b209e93"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/_template.md",
+      "bytes": 1074,
+      "sha256": "39e9fce3c6ae1af110f689e018d4417f3547ed0417a7b6198b207285e60bf9b8",
+      "sourceSha256": "39e9fce3c6ae1af110f689e018d4417f3547ed0417a7b6198b207285e60bf9b8"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/advanced-full-text-search.md",
+      "bytes": 1523,
+      "sha256": "0682b713263c5b6b9638a31f810bad07aa179bc4f79bbb787b92ed287e00fe76",
+      "sourceSha256": "0682b713263c5b6b9638a31f810bad07aa179bc4f79bbb787b92ed287e00fe76"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/advanced-jsonb-indexing.md",
+      "bytes": 1493,
+      "sha256": "9bcbf7da33f6fe6fa9525680ca26d4e3412b534104cffb5f8529596d76631e4f",
+      "sourceSha256": "9bcbf7da33f6fe6fa9525680ca26d4e3412b534104cffb5f8529596d76631e4f"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/conn-idle-timeout.md",
+      "bytes": 1328,
+      "sha256": "cd4386d0b5a2bd6d0148975f0f379016b47c7cf139b9483c4f24619c6a89f5e3",
+      "sourceSha256": "cd4386d0b5a2bd6d0148975f0f379016b47c7cf139b9483c4f24619c6a89f5e3"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/conn-limits.md",
+      "bytes": 1369,
+      "sha256": "9ed6e5e3a45458a52f2863a60324a05d80da1d9f3e23bcb83b06f464f6a3cee7",
+      "sourceSha256": "9ed6e5e3a45458a52f2863a60324a05d80da1d9f3e23bcb83b06f464f6a3cee7"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/conn-pooling.md",
+      "bytes": 1423,
+      "sha256": "60cd5f7942c44bdf6d8622a49a2e9f0f7fd01daf8e62bd1bd66b195cd6942975",
+      "sourceSha256": "60cd5f7942c44bdf6d8622a49a2e9f0f7fd01daf8e62bd1bd66b195cd6942975"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/conn-prepared-statements.md",
+      "bytes": 1575,
+      "sha256": "5ce48ff1e426c9b90c75c5733817fc2dd8feea9e4db3298ec9373b9cd0cf3bf8",
+      "sourceSha256": "5ce48ff1e426c9b90c75c5733817fc2dd8feea9e4db3298ec9373b9cd0cf3bf8"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/data-batch-inserts.md",
+      "bytes": 1341,
+      "sha256": "98251b608bb6cfefd28828c9e5fffc705a155f1212fa0cb82904c5bc2e417572",
+      "sourceSha256": "98251b608bb6cfefd28828c9e5fffc705a155f1212fa0cb82904c5bc2e417572"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/data-n-plus-one.md",
+      "bytes": 1414,
+      "sha256": "f5c60f85f208161cd7567bb7cff0f559618814216a4426bb1351b51f75ec334d",
+      "sourceSha256": "f5c60f85f208161cd7567bb7cff0f559618814216a4426bb1351b51f75ec334d"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/data-pagination.md",
+      "bytes": 1408,
+      "sha256": "c0bffeb6880c1f5b961e7c2ff36fd16686ebb09e5e49ed17499654beabea3e60",
+      "sourceSha256": "c0bffeb6880c1f5b961e7c2ff36fd16686ebb09e5e49ed17499654beabea3e60"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/data-upsert.md",
+      "bytes": 1440,
+      "sha256": "b366aa7da1e7929fba3011f99d949b2593967920d0c3c8572e07c0407c367054",
+      "sourceSha256": "b366aa7da1e7929fba3011f99d949b2593967920d0c3c8572e07c0407c367054"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/lock-advisory.md",
+      "bytes": 1587,
+      "sha256": "6d6b50c5ec9f85eb7aebbb1466e642e427c1732efa558488a9cae7ef9903febd",
+      "sourceSha256": "6d6b50c5ec9f85eb7aebbb1466e642e427c1732efa558488a9cae7ef9903febd"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/lock-deadlock-prevention.md",
+      "bytes": 1923,
+      "sha256": "55f2074581d4db4996fc3ea1d3c120295209a70115f773e2c54f6b312405b293",
+      "sourceSha256": "55f2074581d4db4996fc3ea1d3c120295209a70115f773e2c54f6b312405b293"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/lock-short-transactions.md",
+      "bytes": 1400,
+      "sha256": "2538a22231c0dfde9967812b6bd5fb347287b671f72806495f89d0d0764e5fe6",
+      "sourceSha256": "2538a22231c0dfde9967812b6bd5fb347287b671f72806495f89d0d0764e5fe6"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/lock-skip-locked.md",
+      "bytes": 1407,
+      "sha256": "42c7492ba7f5d2c8ede9a5af072ea63deacf71e5695e022cae15b46b1ce4df13",
+      "sourceSha256": "42c7492ba7f5d2c8ede9a5af072ea63deacf71e5695e022cae15b46b1ce4df13"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/monitor-explain-analyze.md",
+      "bytes": 1486,
+      "sha256": "94881b47194cb164b1d2a004e79f181370af44ec830b9263e990e2710bd02b76",
+      "sourceSha256": "94881b47194cb164b1d2a004e79f181370af44ec830b9263e990e2710bd02b76"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/monitor-pg-stat-statements.md",
+      "bytes": 1473,
+      "sha256": "812bf181876bacac5a2f914e7ffcf2a0a215b6d18dda752e65e75d926cbbcef4",
+      "sourceSha256": "812bf181876bacac5a2f914e7ffcf2a0a215b6d18dda752e65e75d926cbbcef4"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/monitor-vacuum-analyze.md",
+      "bytes": 1561,
+      "sha256": "8d35221e676f13b122865d5df947a008c41367bd180010e52fde3c429e8552a9",
+      "sourceSha256": "8d35221e676f13b122865d5df947a008c41367bd180010e52fde3c429e8552a9"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/query-composite-indexes.md",
+      "bytes": 1498,
+      "sha256": "7e75d1b4d4431cb874ecc28710e95b7d2d7364511daa5d2c8e9d7de7ce1d0054",
+      "sourceSha256": "7e75d1b4d4431cb874ecc28710e95b7d2d7364511daa5d2c8e9d7de7ce1d0054"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/query-covering-indexes.md",
+      "bytes": 1327,
+      "sha256": "028770393de8c0be6dcc7b9fb017f8209761d1854ebf433f036367e602f2d04d",
+      "sourceSha256": "028770393de8c0be6dcc7b9fb017f8209761d1854ebf433f036367e602f2d04d"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/query-index-types.md",
+      "bytes": 1569,
+      "sha256": "5f054ce4f835091bb5ff89875deb5f8ade9e447e2ea62d1ca07382d104af0f2d",
+      "sourceSha256": "5f054ce4f835091bb5ff89875deb5f8ade9e447e2ea62d1ca07382d104af0f2d"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/query-missing-indexes.md",
+      "bytes": 1261,
+      "sha256": "15ddf120c86020612d2713225c850e0e4f022b38021f40f45e5bbe58f245dcc3",
+      "sourceSha256": "15ddf120c86020612d2713225c850e0e4f022b38021f40f45e5bbe58f245dcc3"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/query-partial-indexes.md",
+      "bytes": 1392,
+      "sha256": "106e2b88ff64115efa0a6b5f448d31788681493eeec05ad373f7c2ce6c8e0381",
+      "sourceSha256": "106e2b88ff64115efa0a6b5f448d31788681493eeec05ad373f7c2ce6c8e0381"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/schema-constraints.md",
+      "bytes": 1960,
+      "sha256": "d6e16d565c9832b70f8b1d472f7dc86dafa1351a44e8da72c88b48d337f73d7f",
+      "sourceSha256": "d6e16d565c9832b70f8b1d472f7dc86dafa1351a44e8da72c88b48d337f73d7f"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/schema-data-types.md",
+      "bytes": 1499,
+      "sha256": "df3197b3393f37b065396c2d3d2035d870d5d572ceaf6562e7c85559dcd11871",
+      "sourceSha256": "df3197b3393f37b065396c2d3d2035d870d5d572ceaf6562e7c85559dcd11871"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/schema-foreign-key-indexes.md",
+      "bytes": 1738,
+      "sha256": "b49a4e74ded6dd2a2bcf82d21fd22470c403b54cc526dc387f95c001c005c5d2",
+      "sourceSha256": "b49a4e74ded6dd2a2bcf82d21fd22470c403b54cc526dc387f95c001c005c5d2"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/schema-lowercase-identifiers.md",
+      "bytes": 1783,
+      "sha256": "e7e3e073df2fd787cc4e58dbfe1b7eb1f80439326042c5e73a69ae8a3b1dd734",
+      "sourceSha256": "e7e3e073df2fd787cc4e58dbfe1b7eb1f80439326042c5e73a69ae8a3b1dd734"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/schema-partitioning.md",
+      "bytes": 1603,
+      "sha256": "d940ee09551e970f97c629e816502989c37f7dcea1df94b4b52f79f6eefc9971",
+      "sourceSha256": "d940ee09551e970f97c629e816502989c37f7dcea1df94b4b52f79f6eefc9971"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/schema-primary-keys.md",
+      "bytes": 1882,
+      "sha256": "8e4350d0c4b0034fa843ef74716978729329543ff57fe9fad1d22e31a86ae0c5",
+      "sourceSha256": "8e4350d0c4b0034fa843ef74716978729329543ff57fe9fad1d22e31a86ae0c5"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/security-privileges.md",
+      "bytes": 1620,
+      "sha256": "079b20aba6ce8dbea81678fafdd95b4f9785440e91d07eb96029104597cb9693",
+      "sourceSha256": "079b20aba6ce8dbea81678fafdd95b4f9785440e91d07eb96029104597cb9693"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/security-rls-basics.md",
+      "bytes": 1422,
+      "sha256": "e1b419ae752d06f6180a0dd61fa21cfdc2b19e34902495bd2827d3e6e350dfe3",
+      "sourceSha256": "e1b419ae752d06f6180a0dd61fa21cfdc2b19e34902495bd2827d3e6e350dfe3"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase-postgres-best-practices/references/security-rls-performance.md",
+      "bytes": 2166,
+      "sha256": "b9defa5e5815a5dadf792b7c9ad7941eeaa1034082b3b06c9cd56083184022ad",
+      "sourceSha256": "b9defa5e5815a5dadf792b7c9ad7941eeaa1034082b3b06c9cd56083184022ad"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase/CHANGELOG.md",
+      "bytes": 8442,
+      "sha256": "653a274669ff4d84eb3004ad379050cb73dbf75740df82ccb9768f29f0422190",
+      "sourceSha256": "653a274669ff4d84eb3004ad379050cb73dbf75740df82ccb9768f29f0422190"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase/SKILL.md",
+      "bytes": 14462,
+      "sha256": "44f4cfefb57751abf9288fb2920de621c748964de1301db627dea725e187bccf",
+      "sourceSha256": "44f4cfefb57751abf9288fb2920de621c748964de1301db627dea725e187bccf"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase/assets/feedback-issue-template.md",
+      "bytes": 476,
+      "sha256": "74b5dfa3a8f7d6584af059a12bae4cd6bb66d1f3205dc306bf31d4f4ae2a13b1",
+      "sourceSha256": "74b5dfa3a8f7d6584af059a12bae4cd6bb66d1f3205dc306bf31d4f4ae2a13b1"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/skills/supabase/references/skill-feedback.md",
+      "bytes": 1052,
+      "sha256": "85e688b56623f9250d23b60ea950dee740fd537980fc72178fe185eab76742b7",
+      "sourceSha256": "85e688b56623f9250d23b60ea950dee740fd537980fc72178fe185eab76742b7"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/test/sanity.test.ts",
+      "bytes": 4574,
+      "sha256": "e5f52771a8ea7ec5fea0ac1c67397c8654fdee3c236fc5201f3e4fa098373f83",
+      "sourceSha256": "e5f52771a8ea7ec5fea0ac1c67397c8654fdee3c236fc5201f3e4fa098373f83"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-c9be0e9/vitest.config.ts",
+      "bytes": 185,
+      "sha256": "b4f50617d56015c390a1630eba8f6c8235f63b54e32004ed456c36ce3269b3b8",
+      "sourceSha256": "b4f50617d56015c390a1630eba8f6c8235f63b54e32004ed456c36ce3269b3b8"
+    },
+    {
       "path": "home/.omp/agent/ecosystem/sources/supabase-agent-skills-fullstack-20261018/LICENSE",
       "bytes": 1086,
       "sha256": "d5f32eb9349125b311fd66f435a13eff089a7166b1e78e31b12e361edfb2466a",
@@ -57267,6 +58323,66 @@
       "sourceSha256": "eed963ac0e10248cbff544df5cc73ceb8d0624b53b0d5c0ea6a771a3b8cc1b8a"
     },
     {
+      "path": "home/.omp/agent/ecosystem/taste-pack/README.md",
+      "bytes": 1509,
+      "sha256": "600737c7860c2642eec63e9495b850d8bd9f681c8690c6aab8dc7b08101d70cc",
+      "sourceSha256": "600737c7860c2642eec63e9495b850d8bd9f681c8690c6aab8dc7b08101d70cc"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/taste-pack/anti-patterns.md",
+      "bytes": 1991,
+      "sha256": "efe2725c610870f8496922104aec7c0efac3d6fa52982c0a5753e2aaabb114a1",
+      "sourceSha256": "efe2725c610870f8496922104aec7c0efac3d6fa52982c0a5753e2aaabb114a1"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/taste-pack/corrections.md",
+      "bytes": 437,
+      "sha256": "c6db2c0826de65d7d98132ea8a63268682af60b6c153caf37f165a9c573ea935",
+      "sourceSha256": "c6db2c0826de65d7d98132ea8a63268682af60b6c153caf37f165a9c573ea935"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/taste-pack/gates.md",
+      "bytes": 2088,
+      "sha256": "f3111dcb24d1c82f76d4bf1fb85f22b99c09ae2a6ffadf7dda511ba944b92f9c",
+      "sourceSha256": "f3111dcb24d1c82f76d4bf1fb85f22b99c09ae2a6ffadf7dda511ba944b92f9c"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/taste-pack/libraries.md",
+      "bytes": 2294,
+      "sha256": "7cf8f8fc586bc40ed36b70bdaa1545fe9bfe1513c38384adb39772b883e5b002",
+      "sourceSha256": "7cf8f8fc586bc40ed36b70bdaa1545fe9bfe1513c38384adb39772b883e5b002"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/taste-pack/principles.md",
+      "bytes": 4378,
+      "sha256": "ca48a93e142271e8e1322f845d415a9ee429244571ac1ad917b7aa5d2ffe9642",
+      "sourceSha256": "ca48a93e142271e8e1322f845d415a9ee429244571ac1ad917b7aa5d2ffe9642"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/taste-pack/refs/components/README.md",
+      "bytes": 478,
+      "sha256": "61de1474e22cf45fb9a4975cdefb2fdf631211e65e48e6fb02a3b22a652b6fdf",
+      "sourceSha256": "61de1474e22cf45fb9a4975cdefb2fdf631211e65e48e6fb02a3b22a652b6fdf"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/taste-pack/refs/heroes/README.md",
+      "bytes": 493,
+      "sha256": "02345a2e5067f3e3a58c1830ac499b48f687fec6ab747907bb1f97d3f21a310b",
+      "sourceSha256": "02345a2e5067f3e3a58c1830ac499b48f687fec6ab747907bb1f97d3f21a310b"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/taste-pack/refs/motion/README.md",
+      "bytes": 469,
+      "sha256": "7a1f718dbb58d17184e0c504fe817a6bc4f4639553c81752563103310b4f94d4",
+      "sourceSha256": "7a1f718dbb58d17184e0c504fe817a6bc4f4639553c81752563103310b4f94d4"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/taste-pack/sources.md",
+      "bytes": 1538,
+      "sha256": "dffd23f26664afd4b8e52a6f892b207f2549eb705daabb71e50bec697ae10f4c",
+      "sourceSha256": "dffd23f26664afd4b8e52a6f892b207f2549eb705daabb71e50bec697ae10f4c"
+    },
+    {
       "path": "home/.omp/agent/extensions/orca-agent-status.ts",
       "bytes": 42898,
       "sha256": "46767112e52ee85e1186da21b2d820f246ae7a08fa1d01dc4a0c064bc5aa3ed6",
@@ -57298,15 +58414,27 @@
     },
     {
       "path": "home/.omp/agent/mcp.json",
-      "bytes": 2701,
-      "sha256": "63a624ca643bc4329be780a20cf9e6044706700558c097e97ef9a1d7a4932f09",
-      "sourceSha256": "63a624ca643bc4329be780a20cf9e6044706700558c097e97ef9a1d7a4932f09"
+      "bytes": 5478,
+      "sha256": "866f53a9db1abf16c5039f723d88c4194e6ee8a89b8ce9ad368ec32fa32c3d58",
+      "sourceSha256": "866f53a9db1abf16c5039f723d88c4194e6ee8a89b8ce9ad368ec32fa32c3d58"
     },
     {
       "path": "home/.omp/agent/models.yml",
       "bytes": 349,
       "sha256": "7ae0d30f8decc12a4236842e1fa67c1376537997fe393a289825310bccffbc96",
       "sourceSha256": "7ae0d30f8decc12a4236842e1fa67c1376537997fe393a289825310bccffbc96"
+    },
+    {
+      "path": "home/.omp/agent/rules/ui-slop.md",
+      "bytes": 1093,
+      "sha256": "ecd8466a86f62198444a227ef0d8a22759223b86ea5af409a2487413888816da",
+      "sourceSha256": "ecd8466a86f62198444a227ef0d8a22759223b86ea5af409a2487413888816da"
+    },
+    {
+      "path": "home/.omp/agent/rules/vendor-cmds.md",
+      "bytes": 468,
+      "sha256": "3128cc67816b16fb7799a6a5e75fb0afec345e036332211c4b9c8f630cb96bfc",
+      "sourceSha256": "3128cc67816b16fb7799a6a5e75fb0afec345e036332211c4b9c8f630cb96bfc"
     },
     {
       "path": "home/.omp/agent/skills/agency-accessibility-auditor/LICENSE",
@@ -57385,18 +58513,6 @@
       "bytes": 12874,
       "sha256": "0bdec2d3fdba5c10b0ca2382c8df9052c4f54acb054d4ab1f8ffc837d6fd8f62",
       "sourceSha256": "0bdec2d3fdba5c10b0ca2382c8df9052c4f54acb054d4ab1f8ffc837d6fd8f62"
-    },
-    {
-      "path": "home/.omp/agent/skills/agency-document-generator/LICENSE",
-      "bytes": 1079,
-      "sha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f",
-      "sourceSha256": "9a45258434d5cedf0af73c9ad4771373701225038d246c49219026c33677f66f"
-    },
-    {
-      "path": "home/.omp/agent/skills/agency-document-generator/SKILL.md",
-      "bytes": 2340,
-      "sha256": "b739ac3de64d11b7fdc7e38e4df401963f61b259871fcbd70581a4fc0976bc58",
-      "sourceSha256": "b739ac3de64d11b7fdc7e38e4df401963f61b259871fcbd70581a4fc0976bc58"
     },
     {
       "path": "home/.omp/agent/skills/agency-identity-access-engineer/LICENSE",
@@ -57523,6 +58639,300 @@
       "bytes": 12946,
       "sha256": "dccee3fb3ca79ac8e011b6c8c1de3bbd7e74ede7d27cfd6ecac6d46bc776d966",
       "sourceSha256": "dccee3fb3ca79ac8e011b6c8c1de3bbd7e74ede7d27cfd6ecac6d46bc776d966"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/LICENSE",
+      "bytes": 1090,
+      "sha256": "39c1e3ec736b50c2e53a07bc9e118ea784feb77428579829d5dd56e23960d7fd",
+      "sourceSha256": "39c1e3ec736b50c2e53a07bc9e118ea784feb77428579829d5dd56e23960d7fd"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/SKILL.md",
+      "bytes": 7230,
+      "sha256": "18f7fe2686735c42512d07d2c4a5f40c858bd2bb2812387a6f81730f3fa4283f",
+      "sourceSha256": "18f7fe2686735c42512d07d2c4a5f40c858bd2bb2812387a6f81730f3fa4283f"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/MANIFEST.json",
+      "bytes": 5519,
+      "sha256": "3c3ce77aca41d89aaaf2177ea6fc83d57069c9c3c4740a026a8a40eb7647f185",
+      "sourceSha256": "3c3ce77aca41d89aaaf2177ea6fc83d57069c9c3c4740a026a8a40eb7647f185"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/shared/scripts/agent_provider.py",
+      "bytes": 6403,
+      "sha256": "6fea5e576da40d1cab997ffba190f6948020f58a8a194502152c1897ce5f1f33",
+      "sourceSha256": "6fea5e576da40d1cab997ffba190f6948020f58a8a194502152c1897ce5f1f33"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/shared/scripts/command_utils.py",
+      "bytes": 3175,
+      "sha256": "628e1d6c936ee9624fbb0584cf33c75c482d2f48be0f64df9bad7cdb28e35363",
+      "sourceSha256": "628e1d6c936ee9624fbb0584cf33c75c482d2f48be0f64df9bad7cdb28e35363"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/shared/scripts/lessons_store.py",
+      "bytes": 8865,
+      "sha256": "8922ad2958f2a4035a15f5ac443bc7ab8b81e050a439fc9a0eb378e1e1af784e",
+      "sourceSha256": "8922ad2958f2a4035a15f5ac443bc7ab8b81e050a439fc9a0eb378e1e1af784e"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/shared/scripts/model_adapter.py",
+      "bytes": 6638,
+      "sha256": "a920826bcd49972ba8fcfae311f72123b99aa0c6d4ce116dac0e1fa2986af6f9",
+      "sourceSha256": "a920826bcd49972ba8fcfae311f72123b99aa0c6d4ce116dac0e1fa2986af6f9"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/shared/scripts/resource_monitor.py",
+      "bytes": 8378,
+      "sha256": "35f92f4732ebc520b759a1c073ebce3549570ff5ca33dd318939e1c9394fe96d",
+      "sourceSha256": "35f92f4732ebc520b759a1c073ebce3549570ff5ca33dd318939e1c9394fe96d"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/shared/scripts/runtime_runner.py",
+      "bytes": 29913,
+      "sha256": "c9a114bf0a52621db280700953cbff3e6f13c8b4145aa8a57e0f2d4467c18e2d",
+      "sourceSha256": "c9a114bf0a52621db280700953cbff3e6f13c8b4145aa8a57e0f2d4467c18e2d"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/shared/scripts/task_queue.py",
+      "bytes": 31649,
+      "sha256": "c9a2ed11c0c1ce35754256748fd94bc8e3fe0fab4462d420a4eb495a62f750ec",
+      "sourceSha256": "c9a2ed11c0c1ce35754256748fd94bc8e3fe0fab4462d420a4eb495a62f750ec"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/shared/scripts/write_explore_bundle.py",
+      "bytes": 34188,
+      "sha256": "e8e14b4111d4d8e53e49e6c7dcac6f4291bf32b7742b88057db9c74ce23b9fb0",
+      "sourceSha256": "e8e14b4111d4d8e53e49e6c7dcac6f4291bf32b7742b88057db9c74ce23b9fb0"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/shared/scripts/write_run_bundle.py",
+      "bytes": 32513,
+      "sha256": "9bd2b76c661ed70919b9d41a72cacf8846017fcc952df917ca534ca33c42d2cf",
+      "sourceSha256": "9bd2b76c661ed70919b9d41a72cacf8846017fcc952df917ca534ca33c42d2cf"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/skills/analyze-project/scripts/analyze_project.py",
+      "bytes": 26612,
+      "sha256": "dc88483b94f3d4298ea4b7d07b58125cc0cf7c030643ba377d235c110570a575",
+      "sourceSha256": "dc88483b94f3d4298ea4b7d07b58125cc0cf7c030643ba377d235c110570a575"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/skills/env-and-assets-bootstrap/scripts/plan_setup.py",
+      "bytes": 4926,
+      "sha256": "b5451f54856dfb82a79855f276408d55983ec21faac595f4095c69087148c4f2",
+      "sourceSha256": "b5451f54856dfb82a79855f276408d55983ec21faac595f4095c69087148c4f2"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/skills/env-and-assets-bootstrap/scripts/prepare_assets.py",
+      "bytes": 4408,
+      "sha256": "8301ef94a616beeec5397cfc10d3eda88e1427f850f78d4a2590ebbaf835e1ff",
+      "sourceSha256": "8301ef94a616beeec5397cfc10d3eda88e1427f850f78d4a2590ebbaf835e1ff"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/skills/minimal-run-and-audit/scripts/write_outputs.py",
+      "bytes": 1202,
+      "sha256": "5c7a933aa9fc26c699c435dde921b449ba9d9215728aec80eb317af2ede0c78a",
+      "sourceSha256": "5c7a933aa9fc26c699c435dde921b449ba9d9215728aec80eb317af2ede0c78a"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/skills/repo-intake-and-plan/scripts/extract_commands.py",
+      "bytes": 13635,
+      "sha256": "3980a05b12d79e60f9956b0f8e3b1f4f19645fb4e4849a751a1993938fb292e4",
+      "sourceSha256": "3980a05b12d79e60f9956b0f8e3b1f4f19645fb4e4849a751a1993938fb292e4"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/skills/repo-intake-and-plan/scripts/scan_repo.py",
+      "bytes": 3033,
+      "sha256": "c777028b4e7390875e6f6770642dc11d170e82f61f5d0e7af40d598d849aab26",
+      "sourceSha256": "c777028b4e7390875e6f6770642dc11d170e82f61f5d0e7af40d598d849aab26"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/skills/run-train/scripts/run_training.py",
+      "bytes": 20363,
+      "sha256": "56f449e262b235696550a1737ae1b7f40bc611c0e2533497a1d6d9d8bbec1a42",
+      "sourceSha256": "56f449e262b235696550a1737ae1b7f40bc611c0e2533497a1d6d9d8bbec1a42"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/_bundled/skills/run-train/scripts/write_outputs.py",
+      "bytes": 1204,
+      "sha256": "cefdebe158dbb9fcd9a4af95e68918d61b2119d84e5f96cd7535f69c965f321d",
+      "sourceSha256": "cefdebe158dbb9fcd9a4af95e68918d61b2119d84e5f96cd7535f69c965f321d"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/agents/openai.yaml",
+      "bytes": 392,
+      "sha256": "52e97ac7790c50947368e0171e16ccb2cf263dfa02f2bd1fe03357e0a607cc20",
+      "sourceSha256": "52e97ac7790c50947368e0171e16ccb2cf263dfa02f2bd1fe03357e0a607cc20"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/assets/COMMANDS.template.md",
+      "bytes": 381,
+      "sha256": "e1105b3f2f2e292c776d11328068539e04eed2b8c16420f739f5c6877bd3b9f0",
+      "sourceSha256": "e1105b3f2f2e292c776d11328068539e04eed2b8c16420f739f5c6877bd3b9f0"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/assets/LOG.template.md",
+      "bytes": 715,
+      "sha256": "dbf0ad5009b069daf32cbf0af6b210879f975fd5636b26d1e0d6153f0fafc27a",
+      "sourceSha256": "dbf0ad5009b069daf32cbf0af6b210879f975fd5636b26d1e0d6153f0fafc27a"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/assets/PATCHES.template.md",
+      "bytes": 553,
+      "sha256": "01e299cd97af01d0bef279c59fca0ab28137037bf94c949d2382a40c8df34f1b",
+      "sourceSha256": "01e299cd97af01d0bef279c59fca0ab28137037bf94c949d2382a40c8df34f1b"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/assets/SUMMARY.template.md",
+      "bytes": 647,
+      "sha256": "70e4af13cbba03d9e55ea54113d2efded7a73cbad1d2b24ca397e73494102a21",
+      "sourceSha256": "70e4af13cbba03d9e55ea54113d2efded7a73cbad1d2b24ca397e73494102a21"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/assets/model_profile.template.json",
+      "bytes": 190,
+      "sha256": "369cc0770b33fceab8a94e8bc6469bbc034882cc6230002354d31ee9d4116778",
+      "sourceSha256": "369cc0770b33fceab8a94e8bc6469bbc034882cc6230002354d31ee9d4116778"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/assets/readme_annotations.template.json",
+      "bytes": 1137,
+      "sha256": "6224bd875a70a007b951ab83be1161bcce22e115e15ac53ac953bc41ee9729af",
+      "sourceSha256": "6224bd875a70a007b951ab83be1161bcce22e115e15ac53ac953bc41ee9729af"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/assets/status.template.json",
+      "bytes": 1205,
+      "sha256": "4dc22e358fe4fa7c9ec6bae5c6871b50319f480a33170efd235a806e1fa4c456",
+      "sourceSha256": "4dc22e358fe4fa7c9ec6bae5c6871b50319f480a33170efd235a806e1fa4c456"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/agent-job.md",
+      "bytes": 5747,
+      "sha256": "68016652a6527cc7671429da9572ce927695304501b7b83a3b95131687890a1c",
+      "sourceSha256": "68016652a6527cc7671429da9572ce927695304501b7b83a3b95131687890a1c"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/agent-operating-principles.md",
+      "bytes": 2826,
+      "sha256": "3b7ec0b6abe42a4dd5e832fca79c4bd50108ce0289c0383667b6daaf3dd42ac8",
+      "sourceSha256": "3b7ec0b6abe42a4dd5e832fca79c4bd50108ce0289c0383667b6daaf3dd42ac8"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/agent-runner.md",
+      "bytes": 10628,
+      "sha256": "97731d690d451be7f3c9a5062173545a4087e35d05519d878a8dd187682fb136",
+      "sourceSha256": "97731d690d451be7f3c9a5062173545a4087e35d05519d878a8dd187682fb136"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/architecture.md",
+      "bytes": 1375,
+      "sha256": "18c71e4da5ec7a519bddcb46ff0b92dc4c66cd66059132c5cea6ffb37493daed",
+      "sourceSha256": "18c71e4da5ec7a519bddcb46ff0b92dc4c66cd66059132c5cea6ffb37493daed"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/continuous-learning-policy.md",
+      "bytes": 3898,
+      "sha256": "da0ac3c03ec2218970e01752d1dea47997ce334458feea648d6a846e3c22a4cb",
+      "sourceSha256": "da0ac3c03ec2218970e01752d1dea47997ce334458feea648d6a846e3c22a4cb"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/deep-learning-experiment-principles.md",
+      "bytes": 2116,
+      "sha256": "62298246498483650785d3fd60002c3a06e663e6de384806156606cb2eacde74",
+      "sourceSha256": "62298246498483650785d3fd60002c3a06e663e6de384806156606cb2eacde74"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/explore-variant-spec.md",
+      "bytes": 4371,
+      "sha256": "6f882f9852c44f37be7ffb12ce755c51133b03035d9ff57be3902ba8dde96678",
+      "sourceSha256": "6f882f9852c44f37be7ffb12ce755c51133b03035d9ff57be3902ba8dde96678"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/language-policy.md",
+      "bytes": 823,
+      "sha256": "8597a427daa02ea1bc6c37b74373ca44e21f691df593cb07db597b4d7ff70291",
+      "sourceSha256": "8597a427daa02ea1bc6c37b74373ca44e21f691df593cb07db597b4d7ff70291"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/output-spec.md",
+      "bytes": 9486,
+      "sha256": "6afafb81e6ae634b105e96bb6a53a3a8e3f2b61b01398c1da5bd72ddeadc9491",
+      "sourceSha256": "6afafb81e6ae634b105e96bb6a53a3a8e3f2b61b01398c1da5bd72ddeadc9491"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/patch-policy.md",
+      "bytes": 1749,
+      "sha256": "03bd1f2eeedf6da5793cfed5c395070d67305a1bc66a7ff9058544d1d890cc1a",
+      "sourceSha256": "03bd1f2eeedf6da5793cfed5c395070d67305a1bc66a7ff9058544d1d890cc1a"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/readme-annotation-policy.md",
+      "bytes": 4497,
+      "sha256": "1c25841c0dce2c94758126051d3eeec58ffc8f050b73a76a47f0ce7c97d2cea2",
+      "sourceSha256": "1c25841c0dce2c94758126051d3eeec58ffc8f050b73a76a47f0ce7c97d2cea2"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/research-pitfall-checklist.md",
+      "bytes": 1708,
+      "sha256": "003360fae26346b4d7ec193c7c07a0162d686ffd29ae4287d18f7669ff370b7f",
+      "sourceSha256": "003360fae26346b4d7ec193c7c07a0162d686ffd29ae4287d18f7669ff370b7f"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/research-rigor-principles.md",
+      "bytes": 3805,
+      "sha256": "fbfc34879ee7acd2b8bcd71acaac6fa24937501db8f2afa760e5596b84166e8b",
+      "sourceSha256": "fbfc34879ee7acd2b8bcd71acaac6fa24937501db8f2afa760e5596b84166e8b"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/research-safety-principles.md",
+      "bytes": 1981,
+      "sha256": "3df3198dbc97203de2d8a581c9b11537eef210a22885737ede2fd68816591917",
+      "sourceSha256": "3df3198dbc97203de2d8a581c9b11537eef210a22885737ede2fd68816591917"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/research-thinking-loop.md",
+      "bytes": 4266,
+      "sha256": "1b0252681072ad054fd063f5eb96b09d2973c4e9ffe9032674d4757a67f4248a",
+      "sourceSha256": "1b0252681072ad054fd063f5eb96b09d2973c4e9ffe9032674d4757a67f4248a"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/references/runtime-and-model-adapter.md",
+      "bytes": 5584,
+      "sha256": "a9e33f24f1e70437809828529bb6f1ee96c55fd84d1b2b23ff43d6bc10d784e5",
+      "sourceSha256": "a9e33f24f1e70437809828529bb6f1ee96c55fd84d1b2b23ff43d6bc10d784e5"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/scripts/annotate_readme.py",
+      "bytes": 37590,
+      "sha256": "63f0a488227117f2fa12d25c1efa0c6da114925b0073133442efd3e3890c0898",
+      "sourceSha256": "63f0a488227117f2fa12d25c1efa0c6da114925b0073133442efd3e3890c0898"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/scripts/doctor.py",
+      "bytes": 3692,
+      "sha256": "2f2c36e2570ac3292d50c84f4bd598e3233a7e5d1c54ab37db447a96b0590acf",
+      "sourceSha256": "2f2c36e2570ac3292d50c84f4bd598e3233a7e5d1c54ab37db447a96b0590acf"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/scripts/orchestrate_repro.py",
+      "bytes": 120622,
+      "sha256": "d713ef0e2ce3783702f171e3d7c2699a5aec49ff628a7eb4c5ccfd1c3ea26568",
+      "sourceSha256": "d713ef0e2ce3783702f171e3d7c2699a5aec49ff628a7eb4c5ccfd1c3ea26568"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/scripts/repro_job.py",
+      "bytes": 20187,
+      "sha256": "475f51d66a2825a5e391dd8a35e6c2c4945077359d1f7dcdc5632065760012ec",
+      "sourceSha256": "475f51d66a2825a5e391dd8a35e6c2c4945077359d1f7dcdc5632065760012ec"
+    },
+    {
+      "path": "home/.omp/agent/skills/ai-research-reproduction/scripts/run_agent.py",
+      "bytes": 39902,
+      "sha256": "0f969a198b409dddb0283ef9571aa6f74c5ad92f3604eea64ee6c4ac721809cb",
+      "sourceSha256": "0f969a198b409dddb0283ef9571aa6f74c5ad92f3604eea64ee6c4ac721809cb"
     },
     {
       "path": "home/.omp/agent/skills/anatomy/CHANGELOG.md",
@@ -58545,6 +59955,18 @@
       "sourceSha256": "cd6321af37482f49efc326524a9fcd7fc86902a48da8d4bbd3dc718d290c3fea"
     },
     {
+      "path": "home/.omp/agent/skills/apple-design/LICENSE",
+      "bytes": 1070,
+      "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+      "sourceSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b"
+    },
+    {
+      "path": "home/.omp/agent/skills/apple-design/SKILL.md",
+      "bytes": 22852,
+      "sha256": "7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946",
+      "sourceSha256": "7fbacf928637e136da6d475358d0639667a3637ba772f03f8e815bb4c0b86946"
+    },
+    {
       "path": "home/.omp/agent/skills/better-accessibility/LICENSE",
       "bytes": 1069,
       "sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
@@ -58609,6 +60031,18 @@
       "bytes": 4459,
       "sha256": "edc6db0f08296af3e3e282932a89c83b397a89e03f43c48ecc579bc8ce3ece88",
       "sourceSha256": "edc6db0f08296af3e3e282932a89c83b397a89e03f43c48ecc579bc8ce3ece88"
+    },
+    {
+      "path": "home/.omp/agent/skills/better-auth-best-practices/SKILL.md",
+      "bytes": 8423,
+      "sha256": "e2ce334c4c3275dea7e91b2af1325679e3abe09000452a54d7d62f2c27c19c89",
+      "sourceSha256": "e2ce334c4c3275dea7e91b2af1325679e3abe09000452a54d7d62f2c27c19c89"
+    },
+    {
+      "path": "home/.omp/agent/skills/better-auth-security-best-practices/SKILL.md",
+      "bytes": 11036,
+      "sha256": "c9d0bc218cf000abc05edf906786924d5545073da3e7152e7c6d07be2788fe71",
+      "sourceSha256": "c9d0bc218cf000abc05edf906786924d5545073da3e7152e7c6d07be2788fe71"
     },
     {
       "path": "home/.omp/agent/skills/better-colors/LICENSE",
@@ -59617,6 +61051,12 @@
       "bytes": 5561,
       "sha256": "9bd61b0de5be2c4de4ce130c68236b4f290b12737823827a458bb2b4c8584683",
       "sourceSha256": "9bd61b0de5be2c4de4ce130c68236b4f290b12737823827a458bb2b4c8584683"
+    },
+    {
+      "path": "home/.omp/agent/skills/create-auth/SKILL.md",
+      "bytes": 14758,
+      "sha256": "b3d9d92d667c13d7ffbf2212d60499de9440f842f5862ffb1205f7f014104424",
+      "sourceSha256": "b3d9d92d667c13d7ffbf2212d60499de9440f842f5862ffb1205f7f014104424"
     },
     {
       "path": "home/.omp/agent/skills/design-taste-frontend/LICENSE",
@@ -71337,6 +72777,12 @@
       "sourceSha256": "73b85458d48dfac20bb91ee465d975ccd92d8eb747ed7b77fec012da39167054"
     },
     {
+      "path": "home/.omp/agent/skills/email-and-password-best-practices/SKILL.md",
+      "bytes": 6239,
+      "sha256": "773293603f05f11f536eeed6f391b74bd0f58850694be60c72cb5998c9cf7b60",
+      "sourceSha256": "773293603f05f11f536eeed6f391b74bd0f58850694be60c72cb5998c9cf7b60"
+    },
+    {
       "path": "home/.omp/agent/skills/emails/LICENSE",
       "bytes": 1069,
       "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
@@ -71443,6 +72889,36 @@
       "bytes": 9884,
       "sha256": "331479e0d867f90d637ef3ef1bdbbd38498d144ab493442afdfbc138abc751b4",
       "sourceSha256": "331479e0d867f90d637ef3ef1bdbbd38498d144ab493442afdfbc138abc751b4"
+    },
+    {
+      "path": "home/.omp/agent/skills/fix-layout-shift/CATALOG.md",
+      "bytes": 14865,
+      "sha256": "f283431a0660940023155c79b1d09257567083a3ad64cc8be68e98d2972ffd05",
+      "sourceSha256": "f283431a0660940023155c79b1d09257567083a3ad64cc8be68e98d2972ffd05"
+    },
+    {
+      "path": "home/.omp/agent/skills/fix-layout-shift/LICENSE",
+      "bytes": 1070,
+      "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+      "sourceSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b"
+    },
+    {
+      "path": "home/.omp/agent/skills/fix-layout-shift/SKILL.md",
+      "bytes": 11957,
+      "sha256": "939dfd9f3e2d125a86b4f299f645efd1440354c9dc589eaa48d98e898ceb24ad",
+      "sourceSha256": "939dfd9f3e2d125a86b4f299f645efd1440354c9dc589eaa48d98e898ceb24ad"
+    },
+    {
+      "path": "home/.omp/agent/skills/fix-layout-shift/Untitled",
+      "bytes": 46,
+      "sha256": "3bd7fd80e776ddeffda3bac5d13e5ccb5299903160db170d194fd1f91b334bbb",
+      "sourceSha256": "3bd7fd80e776ddeffda3bac5d13e5ccb5299903160db170d194fd1f91b334bbb"
+    },
+    {
+      "path": "home/.omp/agent/skills/fix-layout-shift/scripts/shifts.cjs",
+      "bytes": 13029,
+      "sha256": "f5a383124a130185b79d686b4bb478921a7a60e1b443696b23fa836ec488d187",
+      "sourceSha256": "f5a383124a130185b79d686b4bb478921a7a60e1b443696b23fa836ec488d187"
     },
     {
       "path": "home/.omp/agent/skills/fixing-accessibility/LICENSE",
@@ -76761,6 +78237,18 @@
       "sourceSha256": "84c67104874856ebe0faa063345d4c3f042fd4ba17e8b76b15f18680ce2d1767"
     },
     {
+      "path": "home/.omp/agent/skills/learn-taste/LICENSE",
+      "bytes": 1070,
+      "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+      "sourceSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b"
+    },
+    {
+      "path": "home/.omp/agent/skills/learn-taste/SKILL.md",
+      "bytes": 9251,
+      "sha256": "d624b8cd475eec24c5dc3f49b0380b56c8dab8399df11b92d7c9685aa8d4d33e",
+      "sourceSha256": "d624b8cd475eec24c5dc3f49b0380b56c8dab8399df11b92d7c9685aa8d4d33e"
+    },
+    {
       "path": "home/.omp/agent/skills/marketing-loops/LICENSE",
       "bytes": 1069,
       "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
@@ -77031,6 +78519,12 @@
       "sourceSha256": "64962b3757518956e56599d31bea8f7bced604b4ab35a14e2e1cf3494aa87ace"
     },
     {
+      "path": "home/.omp/agent/skills/organization-best-practices/SKILL.md",
+      "bytes": 11539,
+      "sha256": "e07abe0afb614b51607c86aa70c0a109b5365f8d4dba112fc5c79a1a29b24ed6",
+      "sourceSha256": "e07abe0afb614b51607c86aa70c0a109b5365f8d4dba112fc5c79a1a29b24ed6"
+    },
+    {
       "path": "home/.omp/agent/skills/pdf/FORMS.md",
       "bytes": 12151,
       "sha256": "30b4fe7e98445e3c704f3c7ec8bbeea35f2e1df61765abe26e12465f81725607",
@@ -77107,6 +78601,18 @@
       "bytes": 3342,
       "sha256": "a91969ba615747a32222aa3627cf0d4af70ad021bed440baac3707daab34a08f",
       "sourceSha256": "a91969ba615747a32222aa3627cf0d4af70ad021bed440baac3707daab34a08f"
+    },
+    {
+      "path": "home/.omp/agent/skills/pick-ui-library/LICENSE",
+      "bytes": 1070,
+      "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+      "sourceSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b"
+    },
+    {
+      "path": "home/.omp/agent/skills/pick-ui-library/SKILL.md",
+      "bytes": 4726,
+      "sha256": "23dbdc242132eda133f2fc960267010b326de32351f2b571b8d7de98e396a60d",
+      "sourceSha256": "23dbdc242132eda133f2fc960267010b326de32351f2b571b8d7de98e396a60d"
     },
     {
       "path": "home/.omp/agent/skills/playground/LICENSE",
@@ -77245,6 +78751,24 @@
       "bytes": 2937,
       "sha256": "97ae11723f090d08c6575d26c6a7709404b68849d52123e5a83a63a1336a3022",
       "sourceSha256": "97ae11723f090d08c6575d26c6a7709404b68849d52123e5a83a63a1336a3022"
+    },
+    {
+      "path": "home/.omp/agent/skills/prototype/LICENSE",
+      "bytes": 1070,
+      "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
+      "sourceSha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b"
+    },
+    {
+      "path": "home/.omp/agent/skills/prototype/PICKER.md",
+      "bytes": 7705,
+      "sha256": "6c1d7a8d1f34dbc83a2e2068cd49f42107f1d02fb4e80369bb4e978d1e026b8d",
+      "sourceSha256": "6c1d7a8d1f34dbc83a2e2068cd49f42107f1d02fb4e80369bb4e978d1e026b8d"
+    },
+    {
+      "path": "home/.omp/agent/skills/prototype/SKILL.md",
+      "bytes": 8095,
+      "sha256": "30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0",
+      "sourceSha256": "30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0"
     },
     {
       "path": "home/.omp/agent/skills/remove-animations/LICENSE",
@@ -78009,6 +79533,18 @@
       "sourceSha256": "943b2c5a819aad53ebf62a1652adc47956d6fdf738e18cd98eeb609819a66180"
     },
     {
+      "path": "home/.omp/agent/skills/socratic-tutor/LICENSE.md",
+      "bytes": 1141,
+      "sha256": "7440c1337c5ccbae0625eb0cc96e441bd5d4cacbc29e6ab1542dea467e716393",
+      "sourceSha256": "7440c1337c5ccbae0625eb0cc96e441bd5d4cacbc29e6ab1542dea467e716393"
+    },
+    {
+      "path": "home/.omp/agent/skills/socratic-tutor/SKILL.md",
+      "bytes": 5345,
+      "sha256": "d3b4d2a0d971e7f77b505c7023e74b0d21150479c7cce1aa536f64a923009828",
+      "sourceSha256": "d3b4d2a0d971e7f77b505c7023e74b0d21150479c7cce1aa536f64a923009828"
+    },
+    {
       "path": "home/.omp/agent/skills/stack-diagram/LICENSE",
       "bytes": 1241,
       "sha256": "791fd740e061b78d02f7eec4dd70701cfdff47cf844f9c4ce1a4e1b38ee04c42",
@@ -78142,201 +79678,231 @@
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/SKILL.md",
-      "bytes": 9099,
-      "sha256": "6cf4bd8702d750c9dbdc549e3ae83e0a4ccb13d771c53f7ebb7fec69c22a90a2",
-      "sourceSha256": "6cf4bd8702d750c9dbdc549e3ae83e0a4ccb13d771c53f7ebb7fec69c22a90a2"
+      "bytes": 6535,
+      "sha256": "fbe30db9021d7691998fdf1f7e96a4fef0656f152d370ec1dd910330f8462871",
+      "sourceSha256": "fbe30db9021d7691998fdf1f7e96a4fef0656f152d370ec1dd910330f8462871"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/_sections.md",
-      "bytes": 1996,
-      "sha256": "2e73bf73cdd34c3d7d6d811d8859ea03bb9c29edbcc756b0e812c6ddc0bfe9c5",
-      "sourceSha256": "2e73bf73cdd34c3d7d6d811d8859ea03bb9c29edbcc756b0e812c6ddc0bfe9c5"
+      "bytes": 1721,
+      "sha256": "ad2d6f6b0938ff844f7f8971153ab6d08a03ef6511b02fb9cee9336c7b209e93",
+      "sourceSha256": "ad2d6f6b0938ff844f7f8971153ab6d08a03ef6511b02fb9cee9336c7b209e93"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/advanced-full-text-search.md",
-      "bytes": 2119,
-      "sha256": "c92576a8f7f1f90855cbcfd0fdedfa335fc209ed8ae59dd6025486f90ca7efb5",
-      "sourceSha256": "c92576a8f7f1f90855cbcfd0fdedfa335fc209ed8ae59dd6025486f90ca7efb5"
+      "bytes": 1523,
+      "sha256": "0682b713263c5b6b9638a31f810bad07aa179bc4f79bbb787b92ed287e00fe76",
+      "sourceSha256": "0682b713263c5b6b9638a31f810bad07aa179bc4f79bbb787b92ed287e00fe76"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/advanced-jsonb-indexing.md",
-      "bytes": 1768,
-      "sha256": "d5bce555fc5daea9a758e2ad8f98f142cc8b328d0fc26feab013ed6857f5a6fb",
-      "sourceSha256": "d5bce555fc5daea9a758e2ad8f98f142cc8b328d0fc26feab013ed6857f5a6fb"
+      "bytes": 1493,
+      "sha256": "9bcbf7da33f6fe6fa9525680ca26d4e3412b534104cffb5f8529596d76631e4f",
+      "sourceSha256": "9bcbf7da33f6fe6fa9525680ca26d4e3412b534104cffb5f8529596d76631e4f"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/conn-idle-timeout.md",
-      "bytes": 1603,
-      "sha256": "e9e946567f42a164126e309be12eff15bd42d518e34df11a63f833cd98a324d0",
-      "sourceSha256": "e9e946567f42a164126e309be12eff15bd42d518e34df11a63f833cd98a324d0"
+      "bytes": 1328,
+      "sha256": "cd4386d0b5a2bd6d0148975f0f379016b47c7cf139b9483c4f24619c6a89f5e3",
+      "sourceSha256": "cd4386d0b5a2bd6d0148975f0f379016b47c7cf139b9483c4f24619c6a89f5e3"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/conn-limits.md",
-      "bytes": 1779,
-      "sha256": "16e7c9d19bb4836a2d6d9fef24bf4b2a241e123dd1282ed1b5bc14506a5a828b",
-      "sourceSha256": "16e7c9d19bb4836a2d6d9fef24bf4b2a241e123dd1282ed1b5bc14506a5a828b"
+      "bytes": 1369,
+      "sha256": "9ed6e5e3a45458a52f2863a60324a05d80da1d9f3e23bcb83b06f464f6a3cee7",
+      "sourceSha256": "9ed6e5e3a45458a52f2863a60324a05d80da1d9f3e23bcb83b06f464f6a3cee7"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/conn-pooling.md",
-      "bytes": 1971,
-      "sha256": "4c404a7c46ca28cb84188e1ba36b82cdedd921e1ccc9228768a273ad60542ed4",
-      "sourceSha256": "4c404a7c46ca28cb84188e1ba36b82cdedd921e1ccc9228768a273ad60542ed4"
+      "bytes": 1423,
+      "sha256": "60cd5f7942c44bdf6d8622a49a2e9f0f7fd01daf8e62bd1bd66b195cd6942975",
+      "sourceSha256": "60cd5f7942c44bdf6d8622a49a2e9f0f7fd01daf8e62bd1bd66b195cd6942975"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/conn-prepared-statements.md",
-      "bytes": 2283,
-      "sha256": "5bbb26f762c8dab6614d608d84ca87b843f88bc3eaf47489b97fcd1562a2ac98",
-      "sourceSha256": "5bbb26f762c8dab6614d608d84ca87b843f88bc3eaf47489b97fcd1562a2ac98"
+      "bytes": 1575,
+      "sha256": "5ce48ff1e426c9b90c75c5733817fc2dd8feea9e4db3298ec9373b9cd0cf3bf8",
+      "sourceSha256": "5ce48ff1e426c9b90c75c5733817fc2dd8feea9e4db3298ec9373b9cd0cf3bf8"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/data-batch-inserts.md",
-      "bytes": 1961,
-      "sha256": "f16e1b01d0eb39c659e45730025da93134c15bfe99833220a4e0fdbb6dd98c09",
-      "sourceSha256": "f16e1b01d0eb39c659e45730025da93134c15bfe99833220a4e0fdbb6dd98c09"
+      "bytes": 1341,
+      "sha256": "98251b608bb6cfefd28828c9e5fffc705a155f1212fa0cb82904c5bc2e417572",
+      "sourceSha256": "98251b608bb6cfefd28828c9e5fffc705a155f1212fa0cb82904c5bc2e417572"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/data-n-plus-one.md",
-      "bytes": 1689,
-      "sha256": "c9c333e9c5717814f94b4d92b560c5a0f197a15a783dd42bbbfb277a438250f9",
-      "sourceSha256": "c9c333e9c5717814f94b4d92b560c5a0f197a15a783dd42bbbfb277a438250f9"
+      "bytes": 1414,
+      "sha256": "f5c60f85f208161cd7567bb7cff0f559618814216a4426bb1351b51f75ec334d",
+      "sourceSha256": "f5c60f85f208161cd7567bb7cff0f559618814216a4426bb1351b51f75ec334d"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/data-pagination.md",
-      "bytes": 1915,
-      "sha256": "ab91a98352cfba5de818979f6697c52ffcbe78745c97b407f4b14a2a11bb6c9b",
-      "sourceSha256": "ab91a98352cfba5de818979f6697c52ffcbe78745c97b407f4b14a2a11bb6c9b"
+      "bytes": 1408,
+      "sha256": "c0bffeb6880c1f5b961e7c2ff36fd16686ebb09e5e49ed17499654beabea3e60",
+      "sourceSha256": "c0bffeb6880c1f5b961e7c2ff36fd16686ebb09e5e49ed17499654beabea3e60"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/data-upsert.md",
-      "bytes": 1715,
-      "sha256": "6b0201dcf1d1c0e3c9ef28c8aeef27997163ee8d15e71d8303c866e8310574d3",
-      "sourceSha256": "6b0201dcf1d1c0e3c9ef28c8aeef27997163ee8d15e71d8303c866e8310574d3"
+      "bytes": 1440,
+      "sha256": "b366aa7da1e7929fba3011f99d949b2593967920d0c3c8572e07c0407c367054",
+      "sourceSha256": "b366aa7da1e7929fba3011f99d949b2593967920d0c3c8572e07c0407c367054"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/lock-advisory.md",
-      "bytes": 2158,
-      "sha256": "e084612a660b641bddcdedb5eeb2deeaa610df1a1f1a9f0475122ac316d0b313",
-      "sourceSha256": "e084612a660b641bddcdedb5eeb2deeaa610df1a1f1a9f0475122ac316d0b313"
+      "bytes": 1587,
+      "sha256": "6d6b50c5ec9f85eb7aebbb1466e642e427c1732efa558488a9cae7ef9903febd",
+      "sourceSha256": "6d6b50c5ec9f85eb7aebbb1466e642e427c1732efa558488a9cae7ef9903febd"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/lock-deadlock-prevention.md",
-      "bytes": 2305,
-      "sha256": "998ece860e2c5296c34971143a67df00b11d02964c2af6ccbd1646e97f0beda1",
-      "sourceSha256": "998ece860e2c5296c34971143a67df00b11d02964c2af6ccbd1646e97f0beda1"
+      "bytes": 1923,
+      "sha256": "55f2074581d4db4996fc3ea1d3c120295209a70115f773e2c54f6b312405b293",
+      "sourceSha256": "55f2074581d4db4996fc3ea1d3c120295209a70115f773e2c54f6b312405b293"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/lock-short-transactions.md",
-      "bytes": 1933,
-      "sha256": "0fb86dcc52c2b57392a6386595ff5723ec8a265249fb2606f1d7faea845586f9",
-      "sourceSha256": "0fb86dcc52c2b57392a6386595ff5723ec8a265249fb2606f1d7faea845586f9"
+      "bytes": 1400,
+      "sha256": "2538a22231c0dfde9967812b6bd5fb347287b671f72806495f89d0d0764e5fe6",
+      "sourceSha256": "2538a22231c0dfde9967812b6bd5fb347287b671f72806495f89d0d0764e5fe6"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/lock-skip-locked.md",
-      "bytes": 1682,
-      "sha256": "f4db1b0a6567e2737eb1cc6ea4081c5779d84861026079822ed662b14861d2e4",
-      "sourceSha256": "f4db1b0a6567e2737eb1cc6ea4081c5779d84861026079822ed662b14861d2e4"
+      "bytes": 1407,
+      "sha256": "42c7492ba7f5d2c8ede9a5af072ea63deacf71e5695e022cae15b46b1ce4df13",
+      "sourceSha256": "42c7492ba7f5d2c8ede9a5af072ea63deacf71e5695e022cae15b46b1ce4df13"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/monitor-explain-analyze.md",
-      "bytes": 2087,
-      "sha256": "2f0a5011f5f7d66e71abd0856643eb2055587faf821ec37e5c52e020101705ce",
-      "sourceSha256": "2f0a5011f5f7d66e71abd0856643eb2055587faf821ec37e5c52e020101705ce"
+      "bytes": 1486,
+      "sha256": "94881b47194cb164b1d2a004e79f181370af44ec830b9263e990e2710bd02b76",
+      "sourceSha256": "94881b47194cb164b1d2a004e79f181370af44ec830b9263e990e2710bd02b76"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/monitor-pg-stat-statements.md",
-      "bytes": 2078,
-      "sha256": "ef8d2cbc45ecb16ba284d3f34d7689845cad2bab048f0e16f00e3250d9f96244",
-      "sourceSha256": "ef8d2cbc45ecb16ba284d3f34d7689845cad2bab048f0e16f00e3250d9f96244"
+      "bytes": 1473,
+      "sha256": "812bf181876bacac5a2f914e7ffcf2a0a215b6d18dda752e65e75d926cbbcef4",
+      "sourceSha256": "812bf181876bacac5a2f914e7ffcf2a0a215b6d18dda752e65e75d926cbbcef4"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/monitor-vacuum-analyze.md",
-      "bytes": 1836,
-      "sha256": "03a9a42b3e482a940654ce00602a61b73433c4c946b0c27afb8753dd5b18c034",
-      "sourceSha256": "03a9a42b3e482a940654ce00602a61b73433c4c946b0c27afb8753dd5b18c034"
+      "bytes": 1561,
+      "sha256": "8d35221e676f13b122865d5df947a008c41367bd180010e52fde3c429e8552a9",
+      "sourceSha256": "8d35221e676f13b122865d5df947a008c41367bd180010e52fde3c429e8552a9"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/query-composite-indexes.md",
-      "bytes": 1857,
-      "sha256": "2fcba443cf62caa32b906b7c39d84c113abbb77acf7af8352d1d501094e4c7a3",
-      "sourceSha256": "2fcba443cf62caa32b906b7c39d84c113abbb77acf7af8352d1d501094e4c7a3"
+      "bytes": 1498,
+      "sha256": "7e75d1b4d4431cb874ecc28710e95b7d2d7364511daa5d2c8e9d7de7ce1d0054",
+      "sourceSha256": "7e75d1b4d4431cb874ecc28710e95b7d2d7364511daa5d2c8e9d7de7ce1d0054"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/query-covering-indexes.md",
-      "bytes": 1820,
-      "sha256": "e6d559a8062ed082d07fd4721f29d0b18b1863e2137212fc32c10a5c2a24765c",
-      "sourceSha256": "e6d559a8062ed082d07fd4721f29d0b18b1863e2137212fc32c10a5c2a24765c"
+      "bytes": 1327,
+      "sha256": "028770393de8c0be6dcc7b9fb017f8209761d1854ebf433f036367e602f2d04d",
+      "sourceSha256": "028770393de8c0be6dcc7b9fb017f8209761d1854ebf433f036367e602f2d04d"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/query-index-types.md",
-      "bytes": 1844,
-      "sha256": "8fa7dc299bdbe1c9ac832c9ab17cf137eadae56b0f026d17fdd8ac7c02ee00e0",
-      "sourceSha256": "8fa7dc299bdbe1c9ac832c9ab17cf137eadae56b0f026d17fdd8ac7c02ee00e0"
+      "bytes": 1569,
+      "sha256": "5f054ce4f835091bb5ff89875deb5f8ade9e447e2ea62d1ca07382d104af0f2d",
+      "sourceSha256": "5f054ce4f835091bb5ff89875deb5f8ade9e447e2ea62d1ca07382d104af0f2d"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/query-missing-indexes.md",
-      "bytes": 1597,
-      "sha256": "1c81f7cd2b9333655f2f7a7846c8315fb793659511e0f2a91a1369770ec8cd9b",
-      "sourceSha256": "1c81f7cd2b9333655f2f7a7846c8315fb793659511e0f2a91a1369770ec8cd9b"
+      "bytes": 1261,
+      "sha256": "15ddf120c86020612d2713225c850e0e4f022b38021f40f45e5bbe58f245dcc3",
+      "sourceSha256": "15ddf120c86020612d2713225c850e0e4f022b38021f40f45e5bbe58f245dcc3"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/query-partial-indexes.md",
-      "bytes": 1667,
-      "sha256": "7f25b8756a53c43aa1901f50fe13af778da2e9a9d663251bbf3b97bd2ccbfce3",
-      "sourceSha256": "7f25b8756a53c43aa1901f50fe13af778da2e9a9d663251bbf3b97bd2ccbfce3"
+      "bytes": 1392,
+      "sha256": "106e2b88ff64115efa0a6b5f448d31788681493eeec05ad373f7c2ce6c8e0381",
+      "sourceSha256": "106e2b88ff64115efa0a6b5f448d31788681493eeec05ad373f7c2ce6c8e0381"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/schema-constraints.md",
-      "bytes": 2560,
-      "sha256": "c5c3a4d137f6c726a0cb60fed588a3cfa8abfa35691d2862ee374c4d6db8fdb1",
-      "sourceSha256": "c5c3a4d137f6c726a0cb60fed588a3cfa8abfa35691d2862ee374c4d6db8fdb1"
+      "bytes": 1960,
+      "sha256": "d6e16d565c9832b70f8b1d472f7dc86dafa1351a44e8da72c88b48d337f73d7f",
+      "sourceSha256": "d6e16d565c9832b70f8b1d472f7dc86dafa1351a44e8da72c88b48d337f73d7f"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/schema-data-types.md",
-      "bytes": 1774,
-      "sha256": "0a86020bf598de510f1234af7a3bd7d334d017fc60e5ce2b31013f7ac1f07974",
-      "sourceSha256": "0a86020bf598de510f1234af7a3bd7d334d017fc60e5ce2b31013f7ac1f07974"
+      "bytes": 1499,
+      "sha256": "df3197b3393f37b065396c2d3d2035d870d5d572ceaf6562e7c85559dcd11871",
+      "sourceSha256": "df3197b3393f37b065396c2d3d2035d870d5d572ceaf6562e7c85559dcd11871"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/schema-foreign-key-indexes.md",
-      "bytes": 2013,
-      "sha256": "3a845f065648b73f5455e8599c8b62039ba5760d4a33c5d2fa7efd6759fe3c74",
-      "sourceSha256": "3a845f065648b73f5455e8599c8b62039ba5760d4a33c5d2fa7efd6759fe3c74"
+      "bytes": 1738,
+      "sha256": "b49a4e74ded6dd2a2bcf82d21fd22470c403b54cc526dc387f95c001c005c5d2",
+      "sourceSha256": "b49a4e74ded6dd2a2bcf82d21fd22470c403b54cc526dc387f95c001c005c5d2"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/schema-lowercase-identifiers.md",
-      "bytes": 2058,
-      "sha256": "ec54cac32054def68498a0a9ad4fedb3d34515f54546f96c80f653b84dbceffd",
-      "sourceSha256": "ec54cac32054def68498a0a9ad4fedb3d34515f54546f96c80f653b84dbceffd"
+      "bytes": 1783,
+      "sha256": "e7e3e073df2fd787cc4e58dbfe1b7eb1f80439326042c5e73a69ae8a3b1dd734",
+      "sourceSha256": "e7e3e073df2fd787cc4e58dbfe1b7eb1f80439326042c5e73a69ae8a3b1dd734"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/schema-partitioning.md",
-      "bytes": 2004,
-      "sha256": "39ab821860d88154a380aaa5569c9e95fcba8ade5ce7afc8e0c62a0fd8ffa63a",
-      "sourceSha256": "39ab821860d88154a380aaa5569c9e95fcba8ade5ce7afc8e0c62a0fd8ffa63a"
+      "bytes": 1603,
+      "sha256": "d940ee09551e970f97c629e816502989c37f7dcea1df94b4b52f79f6eefc9971",
+      "sourceSha256": "d940ee09551e970f97c629e816502989c37f7dcea1df94b4b52f79f6eefc9971"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/schema-primary-keys.md",
-      "bytes": 2637,
-      "sha256": "641ef1bff5c40488e9f9f66709cc4bc68d042fa21353dfa4e434e787cfcd7ccb",
-      "sourceSha256": "641ef1bff5c40488e9f9f66709cc4bc68d042fa21353dfa4e434e787cfcd7ccb"
+      "bytes": 1882,
+      "sha256": "8e4350d0c4b0034fa843ef74716978729329543ff57fe9fad1d22e31a86ae0c5",
+      "sourceSha256": "8e4350d0c4b0034fa843ef74716978729329543ff57fe9fad1d22e31a86ae0c5"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/security-privileges.md",
-      "bytes": 1960,
-      "sha256": "bbe8ee4ca72a30c39fae71b2085f7b26d3ded6496e8780f3b74c9c8279e24666",
-      "sourceSha256": "bbe8ee4ca72a30c39fae71b2085f7b26d3ded6496e8780f3b74c9c8279e24666"
+      "bytes": 1620,
+      "sha256": "079b20aba6ce8dbea81678fafdd95b4f9785440e91d07eb96029104597cb9693",
+      "sourceSha256": "079b20aba6ce8dbea81678fafdd95b4f9785440e91d07eb96029104597cb9693"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/security-rls-basics.md",
-      "bytes": 1826,
-      "sha256": "924f8f34676e6509d61c6addc74e179d0c069215ec01d0fc0f9022d498c1234c",
-      "sourceSha256": "924f8f34676e6509d61c6addc74e179d0c069215ec01d0fc0f9022d498c1234c"
+      "bytes": 1422,
+      "sha256": "e1b419ae752d06f6180a0dd61fa21cfdc2b19e34902495bd2827d3e6e350dfe3",
+      "sourceSha256": "e1b419ae752d06f6180a0dd61fa21cfdc2b19e34902495bd2827d3e6e350dfe3"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/references/security-rls-performance.md",
-      "bytes": 2933,
-      "sha256": "9e2503fe80489d429846c7b655013c5aa01883d14442c5a50fecd06090284592",
-      "sourceSha256": "9e2503fe80489d429846c7b655013c5aa01883d14442c5a50fecd06090284592"
+      "bytes": 2166,
+      "sha256": "b9defa5e5815a5dadf792b7c9ad7941eeaa1034082b3b06c9cd56083184022ad",
+      "sourceSha256": "b9defa5e5815a5dadf792b7c9ad7941eeaa1034082b3b06c9cd56083184022ad"
+    },
+    {
+      "path": "home/.omp/agent/skills/supabase/CHANGELOG.md",
+      "bytes": 8442,
+      "sha256": "653a274669ff4d84eb3004ad379050cb73dbf75740df82ccb9768f29f0422190",
+      "sourceSha256": "653a274669ff4d84eb3004ad379050cb73dbf75740df82ccb9768f29f0422190"
+    },
+    {
+      "path": "home/.omp/agent/skills/supabase/LICENSE",
+      "bytes": 1086,
+      "sha256": "d5f32eb9349125b311fd66f435a13eff089a7166b1e78e31b12e361edfb2466a",
+      "sourceSha256": "d5f32eb9349125b311fd66f435a13eff089a7166b1e78e31b12e361edfb2466a"
+    },
+    {
+      "path": "home/.omp/agent/skills/supabase/SKILL.md",
+      "bytes": 14462,
+      "sha256": "44f4cfefb57751abf9288fb2920de621c748964de1301db627dea725e187bccf",
+      "sourceSha256": "44f4cfefb57751abf9288fb2920de621c748964de1301db627dea725e187bccf"
+    },
+    {
+      "path": "home/.omp/agent/skills/supabase/assets/feedback-issue-template.md",
+      "bytes": 476,
+      "sha256": "74b5dfa3a8f7d6584af059a12bae4cd6bb66d1f3205dc306bf31d4f4ae2a13b1",
+      "sourceSha256": "74b5dfa3a8f7d6584af059a12bae4cd6bb66d1f3205dc306bf31d4f4ae2a13b1"
+    },
+    {
+      "path": "home/.omp/agent/skills/supabase/references/skill-feedback.md",
+      "bytes": 1052,
+      "sha256": "85e688b56623f9250d23b60ea950dee740fd537980fc72178fe185eab76742b7",
+      "sourceSha256": "85e688b56623f9250d23b60ea950dee740fd537980fc72178fe185eab76742b7"
     },
     {
       "path": "home/.omp/agent/skills/supermemory-v5/SKILL.md",
@@ -79159,6 +80725,12 @@
       "bytes": 4323,
       "sha256": "42c855bdc6171390abc7413cdb19bd4fd8dddfb31094d519a874427de08ddc2a",
       "sourceSha256": "42c855bdc6171390abc7413cdb19bd4fd8dddfb31094d519a874427de08ddc2a"
+    },
+    {
+      "path": "home/.omp/agent/skills/two-factor-authentication-best-practices/SKILL.md",
+      "bytes": 7962,
+      "sha256": "8db0e3334b980a2154b5a0df6612f111d4966a7b66b7150cfe71518e28c2fec7",
+      "sourceSha256": "8db0e3334b980a2154b5a0df6612f111d4966a7b66b7150cfe71518e28c2fec7"
     },
     {
       "path": "home/.omp/agent/skills/ui-ux-pro-max/LICENSE",
@@ -81499,7 +83071,8 @@
     "browser profiles, caches, runtime state and backups",
     "node_modules, virtualenvs, compiled binaries and downloaded archives",
     "inactive source trees except license/notice metadata",
-    "Skill-local work directories and example working manuscripts excluded from new publication."
+    "Skill-local work directories and example working manuscripts excluded from new publication.",
+    "pinned runtime binaries/archives (runtime/downloads, *.exe), runtime node/bun, hyperframes npm-cache, host-dl artifacts, ecosystem/staging, ecosystem/backups, ecosystem/secrets"
   ],
   "versions": {
     "omp": "19.4.1",
@@ -81529,9 +83102,19 @@
     "marketing-skills": "2.14.25",
     "e2e": "0.26.0",
     "e2e-web": "0.17.1",
-    "figcraft": "0.18.1"
+    "figcraft": "0.18.1",
+    "chrome-devtools-mcp": "1.15.0",
+    "shadcn": "4.23.1",
+    "terraform-mcp-server": "1.4.1",
+    "mcp-grafana": "2.4.0",
+    "publish-or-perish": "1.0.0",
+    "trivy": "0.77.0",
+    "osv-scanner": "2.7.1",
+    "gitleaks": "8.30.1",
+    "terraform": "1.17.3",
+    "terraform-ls": "0.39.1."
   },
-  "updatedAt": "2026-12-02T09:10:29.139718+00:00",
+  "updatedAt": "2026-12-02T18:13:09.460Z",
   "credentialScan": {
     "status": "Historical screening retained; latest screening covers only the changed text payload and README.",
     "rules": [
@@ -81546,7 +83129,7 @@
       {
         "path": "home/.omp/agent/ecosystem/runtime/offline-smoke.ts",
         "rule": "private-key",
-        "sha256": "70a0356a810979c86b1c129580507f34da009c40d281ae63018addfd7eb29e71",
+        "sha256": "74710a7801afda6227371fb971fc27e54b3c23e3ad9d7fe3306d4ff82e433fd7",
         "reason": "Synthetic rejection fixture: header only, no key material"
       },
       {
@@ -81554,13 +83137,19 @@
         "rule": "url-credential",
         "sha256": "dd012fde2d72ff89c85b0f86770596bbe83f3851a5a59cc6f2deb99268a51673",
         "reason": "Upstream docstring uses literal ${CI_JOB_TOKEN}, not a credential"
+      },
+      {
+        "path": "home/.omp/agent/skills/last30days/scripts/lib/vendor/bird-search/lib/twitter-client-base.js",
+        "rule": "bearer-token",
+        "sha256": "13105f30a9ceeae512457741ab2a3309df328a371a0f97bc933e1e0b7faa2f56",
+        "reason": "Vendored upstream client; public web-app bearer constant shipped in the X/Twitter web JS, not a workstation credential"
       }
     ],
     "limit": "Pattern-based check, not proof of absence of secrets or personal data",
     "latestScoped": {
-      "date": "2026-11-21",
-      "scope": "Allowed added/updated text payload and README, before publication. No raw candidate secrets read back or printed.",
-      "filesScanned": 2737,
+      "date": "2026-12-02",
+      "scope": "All selected text files by scripts/snapshot.mjs before writing; run fails on any unreviewed match. No raw values printed.",
+      "filesScanned": 13843,
       "rules": [
         "github-token",
         "provider-key",
@@ -81568,10 +83157,10 @@
         "private-key",
         "jwt",
         "url-credential",
-        "credential-literal"
+        "bearer-token"
       ],
       "unclassifiedMatches": 0,
-      "limit": "Scoped pattern screening, not a guarantee of secret absence or a full security audit."
+      "limit": "Pattern screening, not a guarantee of secret absence or a full security audit."
     },
     "historicalScopedScans": [
       {
@@ -83224,25 +84813,68 @@
   },
   "snapshotUpdate": {
     "date": "2026-12-02",
-    "added": 3131,
-    "updated": 769,
-    "removed": 179,
-    "hostDiscovery": {
+    "added": 264,
+    "updated": 40,
+    "removed": 2,
+    "generator": "scripts/snapshot.mjs",
+    "hostVersions": {
       "omp": "19.4.1",
-      "globalSkillCommands": 206,
-      "mcpTools": {
-        "publish_or_perish": 3,
-        "context7": 2,
-        "rea": 274,
-        "semgrep": 3
-      }
+      "node": "24.23.0",
+      "bun": "1.4.5",
+      "git": "2.56.1.windows.1",
+      "gh": "2.106.0",
+      "python": "3.14.10",
+      "rea-agents": "7.0.0",
+      "context7": "4.9.2",
+      "semgrep": "1.187.0",
+      "rtk": "1.3.0",
+      "ponytail": "5.3.3",
+      "supermemory-sdk": "5.1.2",
+      "hyperframes": "0.10.7",
+      "last30days": "4.8.1",
+      "graphify": "0.9.124",
+      "spec-kit": "1.4.6",
+      "modern-web-guidance": "1.0.3",
+      "ars": "3.24.5",
+      "impeccable-skill": "4.13.0",
+      "humanizer-id-skill": "2.6.0",
+      "humanizer-skill": "4.0.0",
+      "stack-diagram-skill": "0.8.0",
+      "antislop-skill": "4.0.1",
+      "seo-skills": "2.7.1",
+      "marketing-skills": "2.14.25",
+      "e2e": "0.26.0",
+      "e2e-web": "0.17.1",
+      "figcraft": "0.18.1",
+      "chrome-devtools-mcp": "1.15.0",
+      "shadcn": "4.23.1",
+      "terraform-mcp-server": "1.4.1",
+      "mcp-grafana": "2.4.0",
+      "publish-or-perish": "1.0.0",
+      "trivy": "0.77.0",
+      "osv-scanner": "2.7.1",
+      "gitleaks": "8.30.1",
+      "terraform": "1.17.3",
+      "terraform-ls": "0.39.1."
     },
-    "rawInferenceRetained": false,
     "credentialsCaptured": false,
-    "scope": "Claude model routing, slim AGENTS core + ACTIVE/SKILL-ROUTING/POLICY-DOMAINS, audit of 199 skills, approved runtime/MCP/skill updates, new Anthropic document and Trail of Bits skills, memory ID registry, post-update check. agent-reach removed.",
-    "credentialScan": "3899 changed text files screened with the manifest rules; 2 known false positives (synthetic fixture, contract-name constant).",
+    "credentialScan": {
+      "filesScanned": 13843,
+      "rules": [
+        "github-token",
+        "provider-key",
+        "aws-access-key",
+        "private-key",
+        "jwt",
+        "url-credential",
+        "bearer-token"
+      ],
+      "unclassifiedMatches": 0,
+      "reviewedFalsePositives": 8
+    },
     "verification": {
       "snapshot": "node scripts/verify-snapshot.mjs --self-test && node scripts/verify-snapshot.mjs",
+      "idempotent": "node scripts/snapshot.mjs --dry-run reports 0 changes",
       "cleanMachineRestore": "not-tested"
     }
   },
@@ -83367,6 +84999,97 @@
       "scope": "Global role routing, native task overrides and cap, composer toggle, Astra persona, current skill and runtime text, and public pilot summary. Runtime binaries, caches, personal sessions, and inactive/test corpora excluded.",
       "verification": {
         "snapshot": "node scripts/verify-snapshot.mjs --self-test && node scripts/verify-snapshot.mjs",
+        "cleanMachineRestore": "not-tested"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "added": 3131,
+      "updated": 769,
+      "removed": 179,
+      "hostDiscovery": {
+        "omp": "19.4.1",
+        "globalSkillCommands": 206,
+        "mcpTools": {
+          "publish_or_perish": 3,
+          "context7": 2,
+          "rea": 274,
+          "semgrep": 3
+        }
+      },
+      "rawInferenceRetained": false,
+      "credentialsCaptured": false,
+      "scope": "Claude model routing, slim AGENTS core + ACTIVE/SKILL-ROUTING/POLICY-DOMAINS, audit of 199 skills, approved runtime/MCP/skill updates, new Anthropic document and Trail of Bits skills, memory ID registry, post-update check. agent-reach removed.",
+      "credentialScan": "3899 changed text files screened with the manifest rules; 2 known false positives (synthetic fixture, contract-name constant).",
+      "verification": {
+        "snapshot": "node scripts/verify-snapshot.mjs --self-test && node scripts/verify-snapshot.mjs",
+        "cleanMachineRestore": "not-tested"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "added": 264,
+      "updated": 40,
+      "removed": 2,
+      "generator": "scripts/snapshot.mjs",
+      "hostVersions": {
+        "omp": "19.4.1",
+        "node": "24.23.0",
+        "bun": "1.4.5",
+        "git": "2.56.1.windows.1",
+        "gh": "2.106.0",
+        "python": "3.14.10",
+        "rea-agents": "7.0.0",
+        "context7": "4.9.2",
+        "semgrep": "1.187.0",
+        "rtk": "1.3.0",
+        "ponytail": "5.3.3",
+        "supermemory-sdk": "5.1.2",
+        "hyperframes": "0.10.7",
+        "last30days": "4.8.1",
+        "graphify": "0.9.124",
+        "spec-kit": "1.4.6",
+        "modern-web-guidance": "1.0.3",
+        "ars": "3.24.5",
+        "impeccable-skill": "4.13.0",
+        "humanizer-id-skill": "2.6.0",
+        "humanizer-skill": "4.0.0",
+        "stack-diagram-skill": "0.8.0",
+        "antislop-skill": "4.0.1",
+        "seo-skills": "2.7.1",
+        "marketing-skills": "2.14.25",
+        "e2e": "0.26.0",
+        "e2e-web": "0.17.1",
+        "figcraft": "0.18.1",
+        "chrome-devtools-mcp": "1.15.0",
+        "shadcn": "4.23.1",
+        "terraform-mcp-server": "1.4.1",
+        "mcp-grafana": "2.4.0",
+        "publish-or-perish": "1.0.0",
+        "trivy": "0.77.0",
+        "osv-scanner": "2.7.1",
+        "gitleaks": "8.30.1",
+        "terraform": "1.17.3",
+        "terraform-ls": "0.39.1."
+      },
+      "credentialsCaptured": false,
+      "credentialScan": {
+        "filesScanned": 13843,
+        "rules": [
+          "github-token",
+          "provider-key",
+          "aws-access-key",
+          "private-key",
+          "jwt",
+          "url-credential",
+          "bearer-token"
+        ],
+        "unclassifiedMatches": 0,
+        "reviewedFalsePositives": 8
+      },
+      "verification": {
+        "snapshot": "node scripts/verify-snapshot.mjs --self-test && node scripts/verify-snapshot.mjs",
+        "idempotent": "node scripts/snapshot.mjs --dry-run reports 0 changes",
         "cleanMachineRestore": "not-tested"
       }
     }

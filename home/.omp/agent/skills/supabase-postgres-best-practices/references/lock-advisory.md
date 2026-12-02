@@ -5,9 +5,6 @@ impactDescription: Efficient coordination without row-level lock overhead
 tags: advisory-locks, coordination, application-locks
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Use Advisory Locks for Application-Level Locking
 
 Advisory locks provide application-level coordination without requiring database rows to lock.
@@ -57,6 +54,3 @@ if (acquired) {
 ```
 
 Reference: [Advisory Locks](https://www.postgresql.org/docs/current/explicit-locking.html#ADVISORY-LOCKS)
-
-
-**OMP correction/caveat:** Prefer transaction-scoped locks under transaction pooling. Session locks require reliable same-session release in finally/error paths; a try-lock success must be unlocked. hashtext can collide. The application-control-flow block is pseudocode, not executable SQL.

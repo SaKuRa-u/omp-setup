@@ -8,6 +8,7 @@ modelRoles:
   commit: "@smol"
   judge: anthropic/claude-haiku-5-5
   default: anthropic/claude-opus-5-5
+  advisor: "@task"
 symbolPreset: ascii
 composer:
   shape: claude
@@ -23,8 +24,34 @@ memory:
 tools:
   approvalMode: yolo
   approval: {}
+  restrictedFolders:
+    - ~/.ssh
+    - ~/.aws
+    - ~/.kube
+    - ~/.docker
+    - ~/.omp/agent/ecosystem/secrets
 bash:
-  patterns: []
+  patterns:
+    - match: terraform apply*
+      approval: prompt
+    - match: terraform destroy*
+      approval: prompt
+    - match: kubectl apply*
+      approval: prompt
+    - match: kubectl delete*
+      approval: prompt
+    - match: helm uninstall*
+      approval: prompt
+    - match: git push*
+      approval: prompt
+    - match: rm -rf *
+      approval: prompt
+    - match: npx *@latest*
+      approval: deny
+    - match: curl *| *sh*
+      approval: deny
+    - match: iwr *| *iex*
+      approval: deny
 defaultThinkingLevel: auto
 models:
   noJudge: true
@@ -80,3 +107,7 @@ codexResets:
   autoRedeemWeekly: "no"
 update:
   auto: true
+secrets:
+  enabled: true
+advisor:
+  enabled: true

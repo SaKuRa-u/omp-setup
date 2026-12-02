@@ -5,9 +5,6 @@ impactDescription: Prevent database crashes and memory exhaustion
 tags: connections, max-connections, limits, stability
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Set Appropriate Connection Limits
 
 Too many connections exhaust memory and degrade performance. Set limits based on available resources.
@@ -34,9 +31,8 @@ show max_connections;  -- 500 (way too high for 4GB RAM)
 alter system set max_connections = 100;
 
 -- Also set work_mem appropriately
--- work_mem applies per execution operation/worker, NOT just per connection.
--- Model concurrent sort/hash nodes and parallel workers, not a fixed formula.
-alter system set work_mem = '8MB';  -- Illustrative value, NOT a maximum total-memory calculation
+-- work_mem * max_connections should not exceed 25% of RAM
+alter system set work_mem = '8MB';  -- 8MB * 100 = 800MB max
 ```
 
 Monitor connection usage:

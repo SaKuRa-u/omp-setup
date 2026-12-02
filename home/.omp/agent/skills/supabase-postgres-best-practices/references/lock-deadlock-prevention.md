@@ -5,9 +5,6 @@ impactDescription: Eliminate deadlock errors, improve reliability
 tags: deadlocks, locking, transactions, ordering
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Prevent Deadlocks with Consistent Lock Ordering
 
 Deadlocks occur when transactions lock resources in different orders. Always
@@ -45,8 +42,7 @@ commit;
 Alternative: use a single statement to update atomically:
 
 ```sql
--- One statement is atomic but does not guarantee row lock acquisition order.
--- Explicitly lock rows in the same order across every competing transaction.
+-- Single statement acquires all locks atomically
 begin;
 update accounts
 set balance = balance + case id

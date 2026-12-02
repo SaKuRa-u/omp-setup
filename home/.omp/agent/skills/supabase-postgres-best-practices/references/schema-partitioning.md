@@ -5,9 +5,6 @@ impactDescription: 5-20x faster queries and maintenance on large tables
 tags: partitioning, large-tables, time-series, performance
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Partition Large Tables for Better Performance
 
 Partitioning splits a large table into smaller pieces, improving query performance and maintenance operations.
@@ -23,7 +20,7 @@ create table events (
 
 -- 500M rows, queries scan everything
 select * from events where created_at > '2024-01-01';  -- Slow
-vacuum events;  -- May be expensive; ordinary VACUUM allows normal reads/writes
+vacuum events;  -- Takes hours, locks table
 ```
 
 **Correct (partitioned by time range):**
@@ -45,8 +42,8 @@ create table events_2024_02 partition of events
 -- Queries only scan relevant partitions
 select * from events where created_at > '2024-01-15';  -- Only scans events_2024_01+
 
--- Destructive retention example: requires exact partition approval, backups and lock review
-drop table events_2023_01;  -- Only if this partition exists and deletion is approved
+-- Drop old data instantly
+drop table events_2023_01;  -- Instant vs DELETE taking hours
 ```
 
 When to partition:

@@ -1,10 +1,12 @@
 {
-  "$schema": "https://raw.githubusercontent.com/can1357/oh-my-pi/v18.18.0/packages/coding-agent/src/config/mcp-schema.json",
+  "$schema": "https://raw.githubusercontent.com/can1357/oh-my-pi/v19.4.1/packages/coding-agent/src/config/mcp-schema.json",
   "mcpServers": {
     "publish_or_perish": {
       "type": "stdio",
       "command": "C:/Program Files/nodejs/node.exe",
-      "args": ["C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/publish-or-perish/1.0.0/server.mjs"],
+      "args": [
+        "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/publish-or-perish/1.0.0/server.mjs"
+      ],
       "cwd": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/publish-or-perish/1.0.0",
       "enabled": true,
       "timeout": 120000,
@@ -13,14 +15,16 @@
     "context7": {
       "type": "stdio",
       "command": "C:/Program Files/nodejs/node.exe",
-      "args": ["C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/context7-mcp.ts"],
+      "args": [
+        "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/context7-mcp.ts"
+      ],
       "enabled": true,
       "timeout": 75000,
       "instructions": false
     },
     "rea": {
       "type": "stdio",
-      "enabled": true,
+      "enabled": false,
       "instructions": false,
       "command": "C:\\Program Files\\nodejs\\node.exe",
       "args": [
@@ -31,7 +35,11 @@
     "semgrep": {
       "type": "stdio",
       "command": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/semgrep/1.187.0/venv/Scripts/semgrep.exe",
-      "args": ["mcp", "--transport", "stdio"],
+      "args": [
+        "mcp",
+        "--transport",
+        "stdio"
+      ],
       "cwd": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/semgrep/1.187.0/state",
       "enabled": true,
       "timeout": 75000,
@@ -56,6 +64,92 @@
         "TEMP": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/semgrep/1.187.0/state/tmp",
         "TMP": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/semgrep/1.187.0/state/tmp"
       }
+    },
+    "chrome-devtools": {
+      "type": "stdio",
+      "command": "C:/Program Files/nodejs/node.exe",
+      "args": [
+        "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/chrome-devtools-mcp/1.15.0/node_modules/chrome-devtools-mcp/out/Default/gen/src/bin/chrome-devtools-mcp.js",
+        "--no-usage-statistics",
+        "--no-performance-crux"
+      ],
+      "cwd": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/chrome-devtools-mcp/1.15.0",
+      "enabled": true,
+      "timeout": 120000,
+      "instructions": false,
+      "env": {
+        "CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS": "1"
+      }
+    },
+    "shadcn": {
+      "type": "stdio",
+      "command": "C:/Program Files/nodejs/node.exe",
+      "args": [
+        "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/shadcn/4.23.1/node_modules/shadcn/dist/index.js",
+        "mcp"
+      ],
+      "cwd": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/shadcn/4.23.1",
+      "enabled": true,
+      "timeout": 75000,
+      "instructions": false
+    },
+    "terraform": {
+      "type": "stdio",
+      "command": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/terraform-mcp-server/1.4.1/terraform-mcp-server.exe",
+      "args": [
+        "stdio"
+      ],
+      "cwd": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/terraform-mcp-server/1.4.1",
+      "enabled": true,
+      "timeout": 75000,
+      "instructions": false
+    },
+    "grafana": {
+      "type": "stdio",
+      "command": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/mcp-grafana/2.4.0/mcp-grafana.exe",
+      "args": [
+        "--disable-write",
+        "--usage-stats",
+        "disabled"
+      ],
+      "cwd": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/mcp-grafana/2.4.0",
+      "enabled": false,
+      "timeout": 75000,
+      "instructions": false,
+      "env": {
+        "GRAFANA_URL": "GRAFANA_URL",
+        "GRAFANA_SERVICE_ACCOUNT_TOKEN": "GRAFANA_SERVICE_ACCOUNT_TOKEN",
+        "GRAFANA_USAGE_STATS": "disabled",
+        "DO_NOT_TRACK": "1"
+      }
+    },
+    "better-auth": {
+      "type": "http",
+      "url": "https://mcp.better-auth.com/mcp",
+      "enabled": true,
+      "timeout": 75000,
+      "instructions": false
+    },
+    "huggingface": {
+      "type": "http",
+      "url": "https://huggingface.co/mcp",
+      "enabled": true,
+      "timeout": 75000,
+      "instructions": false
+    },
+    "uberdesigner": {
+      "type": "http",
+      "url": "https://uberdesigner.ai/api/mcp",
+      "enabled": true,
+      "timeout": 75000,
+      "instructions": false
+    },
+    "openalex": {
+      "type": "http",
+      "url": "https://mcp.openalex.org/mcp",
+      "enabled": true,
+      "timeout": 75000,
+      "instructions": false
     }
   }
 }

@@ -5,9 +5,6 @@ impactDescription: 5-10x faster multi-column queries
 tags: indexes, composite-index, multi-column, query-optimization
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Create Composite Indexes for Multi-Column Queries
 
 When queries filter on multiple columns, a composite index is more efficient than separate single-column indexes.
@@ -41,8 +38,7 @@ create index idx on orders (status, created_at);
 
 -- Works for: WHERE status = 'pending'
 -- Works for: WHERE status = 'pending' AND created_at > '2024-01-01'
--- A range-only predicate on created_at may be less efficient; planner/version
--- dependent scans (including skip scans on supported versions) can still apply.
+-- Does NOT work for: WHERE created_at > '2024-01-01' (leftmost prefix rule)
 ```
 
 Reference: [Multicolumn Indexes](https://www.postgresql.org/docs/current/indexes-multicolumn.html)

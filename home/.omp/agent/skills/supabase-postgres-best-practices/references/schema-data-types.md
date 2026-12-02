@@ -5,9 +5,6 @@ impactDescription: 50% storage reduction, faster comparisons
 tags: data-types, schema, storage, performance
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Choose Appropriate Data Types
 
 Using the right data types reduces storage, improves query performance, and prevents bugs.

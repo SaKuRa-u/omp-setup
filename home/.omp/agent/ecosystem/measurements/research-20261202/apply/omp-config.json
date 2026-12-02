@@ -1,0 +1,17 @@
+{
+ "slice": "omp-config", "date": "2026-12-03", "omp_version": "19.4.1",
+ "backup": {"path": "ecosystem/backups/research-apply-20261203/omp-config/config.yml", "sha256_original": "5486ff09faf5be6462965cd03c46c197708e5f542d52b4da20119352dab6964c"},
+ "items": {
+  "1_RULES.md": {"path": "RULES.md", "lines": 6, "sha256": "c9ba7b8185eaf50c5cc7474a179c769f1446dda9997cfaedb495ac368c5ff354", "verified": "headless omp -p run quoted RULES text (DPAPI line) from generic-rules"},
+  "2_bash.patterns": "10 rules via omp config set (7 prompt, 3 deny); tools.approvalMode stays yolo; verified omp config list",
+  "3_restrictedFolders": ["~/.ssh","~/.aws","~/.kube","~/.docker","~/.omp/agent/ecosystem/secrets"],
+  "3_secret_dir_source": "ecosystem/runtime/credentials.ps1: %USERPROFILE%/.omp/agent/ecosystem/secrets (files not opened)",
+  "4_secrets.enabled": true,
+  "5_ttsr": {"rules": ["rules/ui-slop.md","rules/vendor-cmds.md"], "sha256": ["ecd8466a86f62198444a227ef0d8a22759223b86ea5af409a2487413888816da","3128cc67816b16fb7799a6a5e75fb0afec345e036332211c4b9c8f630cb96bfc"], "omp_ttsr_list": "both listed [native]", "omp_ttsr_test": "ui-slop: purple/indigo gradient, sparkles, lorem ipsum, transition all, raw hex className all triggered; clean className, transition opacity, .ts file not triggered. vendor-cmds: npx x@latest and curl|sh triggered; pinned npm i and curl|jq not triggered. iwr|iex not in TTSR (covered by bash.patterns deny)", "scan": "not run (no target dir needed)"},
+  "6_agents": ["agents/design-critic.md","agents/researcher.md"], "6_verified": "headless omp -p listed design-critic and researcher among task agents",
+  "7_commands": ["commands/ui-audit.md","commands/thesis-check.md","commands/infra-plan.md","commands/cv-review.md"], "7_verified": "files placed in native commands dir (docs path); no CLI lists them; headless model query inconclusive; side:true not used (side commands run as /btw Q&A about the session, would block file reads/task spawn)",
+  "8_advisor": {"advisor.enabled": true, "modelRoles.advisor": "@task (config.yml edit; omp config set rejects modelRoles.*)", "WATCHDOG.yml": "978bbf0c97e4699d7324712b67af8fc08b2d2a23e017fcba5ea5305466f81790", "roster": "one Reviewer, reviewMode agent-end, tools read/grep/glob"},
+  "9_cleanup": {"codexResets": "left: autoRedeem5h/Weekly=no means never spend; unset would ask before spending; docs do not state removing is a no-op", "providers.webKeyless": "unchanged, default true: lets web search/read use keyless third-party services (Parallel, Exa, Jina, DuckDuckGo, Google...) without your credential", "dev.autoqaConsent": "unchanged, granted: allows automated tool-issue reports (dev.autoqa default true) to dev.autoqaPush.endpoint https://qa.omp.sh/v1/grievances"}
+ },
+ "config_sha256_after": "df71f1d15efd3e0a14cefcdbf1f1636f3dc17e1f815e819a98941217352eae8f"
+}

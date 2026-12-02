@@ -1,0 +1,19 @@
+# Reviewed false positives in vendored upstream text (3 Dec 2026, gitleaks 8.30.1).
+# Each path was triaged by hand; add new paths only after reading the hit.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Vendored fixtures and docs reviewed as non-secrets"
+paths = [
+  # ARS citation_key values and DOI/arXiv fixtures
+  '''home/\.omp/agent/ecosystem/sources/(academic-research-skills|ars)-[0-9a-f]+/''',
+  # encapsulateKey code samples in client-side-encryption docs
+  '''home/\.omp/agent/ecosystem/runtime/modern-web-guidance/[0-9.]+/''',
+  # module filenames in an install record
+  '''home/\.omp/agent/ecosystem/measurements/diagram-skills-20261111/installation\.json''',
+  # YOUR_API_KEY placeholder in SEO reference
+  '''home/\.omp/agent/ecosystem/measurements/environment-apply-20261117/skills/.*/cwv-thresholds\.md''',
+  # public PostHog ingest key and public OAuth client id in upstream HyperFrames
+  '''home/\.omp/agent/ecosystem/sources/skills-expansion-20261110/heygen-com-hyperframes-[0-9a-f]+/''',
+]

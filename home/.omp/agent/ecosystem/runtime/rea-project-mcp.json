@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/can1357/oh-my-pi/v19.4.1/packages/coding-agent/src/config/mcp-schema.json",
+  "mcpServers": {
+    "rea": {
+      "type": "stdio",
+      "enabled": true,
+      "instructions": false,
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:\\Users\\Indrimeilla-PC\\AppData\\Roaming\\npm\\node_modules\\rea-agents\\scripts\\rea.mjs",
+        "mcp"
+      ]
+    }
+  }
+}

@@ -6,6 +6,7 @@ Bahasa Indonesia. Bukti sebelum klaim; label setiap hasil verified, untested, at
 
 - Versi, path runtime, launcher, dan pin aktif: `ecosystem/ACTIVE.md`. Versi yang disebut di dokumen lain bersifat historis.
 - Routing skill (tim lead/support per tahap, pointer skill tersembunyi, near-miss): `ecosystem/SKILL-ROUTING.md`.
+- Proyek app/full stack: ikuti "Pipeline proyek" (fase 0–9 dengan exit gate) di bagian teratas `SKILL-ROUTING.md`. Pekerjaan UI wajib memakai `ecosystem/taste-pack/` (aturan, library, `gates.md` berbasis render) dan menawarkan library di fase desain tanpa menunggu pengguna.
 - Kebijakan domain terperinci (HashiCorp/infra, E2E, akademik/ARS, Publish or Perish/Scopus, Agency, UI/motion, marketing, diagram, HyperFrames, FigCraft, DeckCraft, RTK, caveman, Impeccable, Context7, Semgrep, REA): `ecosystem/POLICY-DOMAINS.md`. Baca bagian domain yang relevan sebelum bekerja di domain itu.
 - Model: diatur `config.yml` (`modelRoles`); jangan menimpa model, effort, atau routing yang dipilih pengguna.
 

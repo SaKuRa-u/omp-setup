@@ -1,0 +1,166 @@
+
+┌──────────────────────────────────────────────────────────────────────────────
+┐
+│ SkillSpector Security Report                                                 
+│
+└────────────────────────────────── v2.13.8 
+───────────────────────────────────┘
+
+Skill: create-auth
+Source: C:\Users\Indrimeilla-PC\.omp\agent\skills\create-auth
+Input origin: create-auth
+Input type: directory
+Scanned: 2026-12-02 17:21:37 UTC
+
+
+    Risk Assessment     
+ Score           12/100 
+ Severity        LOW    
+ Recommendation  SAFE   
+
+
+               Components (1)               
+┌──────────┬──────────┬───────┬────────────┐
+│ File     │ Type     │ Lines │ Executable │
+├──────────┼──────────┼───────┼────────────┤
+│ SKILL.md │ markdown │   390 │ No         │
+└──────────┴──────────┴───────┴────────────┘
+
+
+Issues (8)
+
+  MEDIUM: RP1 - MCP server referenced without pinned version: 'npx auth'....
+    Location: SKILL.md:95
+    Confidence: 70%
+    Remediation: Pin the version: npx @scope/server@1.2.3...
+
+  MEDIUM: RP1 - MCP server referenced without pinned version: 'npx auth'....
+    Location: SKILL.md:237
+    Confidence: 70%
+    Remediation: Pin the version: npx @scope/server@1.2.3...
+
+  MEDIUM: RP1 - MCP server referenced without pinned version: 'npx auth'....
+    Location: SKILL.md:238
+    Confidence: 70%
+    Remediation: Pin the version: npx @scope/server@1.2.3...
+
+  MEDIUM: RP1 - MCP server referenced without pinned version: 'npx auth'....
+    Location: SKILL.md:239
+    Confidence: 70%
+    Remediation: Pin the version: npx @scope/server@1.2.3...
+
+  MEDIUM: RP1 - MCP server referenced without pinned version: 'npx auth'....
+    Location: SKILL.md:240
+    Confidence: 70%
+    Remediation: Pin the version: npx @scope/server@1.2.3...
+
+  MEDIUM: RP1 - MCP server referenced without pinned version: 'npx prisma'....
+    Location: SKILL.md:238
+    Confidence: 70%
+    Remediation: Pin the version: npx @scope/server@1.2.3...
+
+  MEDIUM: RP1 - MCP server referenced without pinned version: 'npx drizzle-k...
+    Location: SKILL.md:239
+    Confidence: 70%
+    Remediation: Pin the version: npx @scope/server@1.2.3...
+
+  MEDIUM: RP1 - MCP server referenced without pinned version: 'npx drizzle-k...
+    Location: SKILL.md:240
+    Confidence: 70%
+    Remediation: Pin the version: npx @scope/server@1.2.3...
+
+
+           Inspection Completeness           
+ Execution             successful            
+ Status                complete_with_caveats 
+ Dependency contents   not_requested         
+ Coverage              100.0%                
+ Fully inspected       1                     
+ Partially inspected   0                     
+ Entirely uninspected  0                     
+Ledger exceptions
+  - reference_missing SKILL.md:21-21: A local path-like reference does not 
+match
+any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:22-22: A local path-like reference does not 
+match
+any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:23-23: A local path-like reference does not 
+match
+any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:24-24: A local path-like reference does not 
+match
+any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:96-96: A local path-like reference does not 
+match
+any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:97-97: A local path-like reference does not 
+match
+any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:180-180: A local path-like reference does not 
+match any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:206-206: A local path-like reference does not 
+match any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:225-225: A local path-like reference does not 
+match any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:238-238: A local path-like reference does not 
+match any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:239-239: A local path-like reference does not 
+match any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:240-240: A local path-like reference does not 
+match any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:253-253: A local path-like reference does not 
+match any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:269-269: A local path-like reference does not 
+match any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:279-279: A local path-like reference does not 
+match any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:289-289: A local path-like reference does not 
+match any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:300-300: A local path-like reference does not 
+match any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:308-308: A local path-like reference does not 
+match any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:316-316: A local path-like reference does not 
+match any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:317-317: A local path-like reference does not 
+match any bundled artifact, such as a file the skill writes at runtime.
+Analyzer statuses
+  - completed artifact_integrity: 
+  - no_applicable_files behavioral_ast: No files matched this analyzer's 
+applicability contract.
+  - no_applicable_files behavioral_taint_tracking: No files matched this 
+analyzer's applicability contract.
+  - no_applicable_files bundled_execution_surface: No files matched this 
+analyzer's applicability contract.
+  - no_applicable_files mcp_least_privilege: No files matched this analyzer's 
+applicability contract.
+  - completed mcp_rug_pull: 
+  - completed mcp_tool_poisoning: 
+  - disabled_by_configuration meta_analyzer: Analyzer was disabled by the 
+requested configuration.
+  - disabled_by_configuration semantic_developer_intent: Analyzer was disabled 
+by the requested configuration.
+  - disabled_by_configuration semantic_quality_policy: Analyzer was disabled by
+the requested configuration.
+  - disabled_by_configuration semantic_security_discovery: Analyzer was 
+disabled
+by the requested configuration.
+  - completed static_patterns_agent_snooping: 
+  - completed static_patterns_anti_refusal: 
+  - completed static_patterns_data_exfiltration: 
+  - completed static_patterns_deserialization: 
+  - completed static_patterns_excessive_agency: 
+  - completed static_patterns_harmful_content: 
+  - completed static_patterns_memory_poisoning: 
+  - completed static_patterns_output_handling: 
+  - completed static_patterns_privilege_escalation: 
+  - completed static_patterns_prompt_injection: 
+  - completed static_patterns_rogue_agent: 
+  - completed static_patterns_ssrf: 
+  - completed static_patterns_supply_chain: 
+  - completed static_patterns_system_prompt_leakage: 
+  - completed static_patterns_tool_misuse: 
+  - completed static_yara: 
+Executable scripts: No
+

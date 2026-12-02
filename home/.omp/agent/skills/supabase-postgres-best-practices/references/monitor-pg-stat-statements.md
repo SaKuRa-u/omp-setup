@@ -5,9 +5,6 @@ impactDescription: Identify top resource-consuming queries
 tags: pg-stat-statements, monitoring, statistics, performance
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Enable pg_stat_statements for Query Analysis
 
 pg_stat_statements tracks execution statistics for all queries, helping identify slow and frequent queries.
@@ -56,6 +53,3 @@ order by mean_exec_time desc;
 ```
 
 Reference: [pg_stat_statements](https://supabase.com/docs/guides/database/extensions/pg_stat_statements)
-
-
-**OMP correction/caveat:** Check extension availability and PostgreSQL configuration offline first. Creating this extension may require shared_preload_libraries and a restart. Statistics resets mutate shared diagnostic state and require separate exact-target approval. Query text may contain sensitive values; redact output.

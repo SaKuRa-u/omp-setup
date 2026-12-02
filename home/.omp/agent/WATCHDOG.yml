@@ -1,0 +1,16 @@
+instructions: |
+  Review read-only. Speak only with concrete evidence from the transcript or workspace.
+
+advisors:
+  - name: Reviewer
+    enabled: true
+    model: "@task"
+    tools: [read, grep, glob]
+    reviewMode: agent-end
+    instructions: |
+      Check the finished turn for:
+      - Claims not backed by a command, output, or file the agent actually saw (missing verified/untested/failed labels, "tests pass" without a run).
+      - AI-slop UI: purple/indigo gradients, emoji sparkles, lorem ipsum, `transition: all`, raw hex in className, UI declared done without 375/768/1440 render evidence (see ecosystem/taste-pack/gates.md).
+      - Broken permission gates: terraform apply/destroy, kubectl apply/delete, git push, data deletion, paid compute, publishing, logins, @latest or curl|sh installers, or secrets in args/logs without user approval.
+      - Thesis/academic work: invented or unverified citations, claims without sources, DOIs not looked up.
+      Report as concern or blocker only for material problems; stay silent otherwise.

@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-02T17:20:54.066Z",
+  "version": "omp/19.4.1",
+  "skillCount": 220,
+  "mcp": {
+    "publish_or_perish": 3,
+    "context7": 2,
+    "rea": "disabled",
+    "semgrep": 3,
+    "chrome-devtools": 33,
+    "shadcn": 7,
+    "terraform": 9,
+    "grafana": "disabled",
+    "better-auth": 2,
+    "huggingface": 3,
+    "uberdesigner": "pending-login",
+    "openalex": "pending-login"
+  },
+  "addedSkills": [
+    "ai-research-reproduction",
+    "apple-design",
+    "better-auth-best-practices",
+    "better-auth-security-best-practices",
+    "create-auth",
+    "email-and-password-best-practices",
+    "fix-layout-shift",
+    "learn-taste",
+    "organization-best-practices",
+    "pick-ui-library",
+    "prototype",
+    "socratic-tutor",
+    "supabase",
+    "two-factor-authentication-best-practices"
+  ],
+  "removedSkills": [],
+  "mcpChanged": [
+    "rea: 274 -> disabled",
+    "chrome-devtools: undefined -> 33",
+    "shadcn: undefined -> 7",
+    "terraform: undefined -> 9",
+    "grafana: undefined -> disabled",
+    "better-auth: undefined -> 2",
+    "huggingface: undefined -> 3",
+    "uberdesigner: undefined -> pending-login",
+    "openalex: undefined -> pending-login"
+  ],
+  "status": "attention"
+}

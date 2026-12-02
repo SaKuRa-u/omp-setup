@@ -5,9 +5,6 @@ impactDescription: 100x faster than LIKE, with ranking support
 tags: full-text-search, tsvector, gin, search
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Use tsvector for Full-Text Search
 
 LIKE with wildcards can't use indexes. Full-text search with tsvector is orders of magnitude faster.
@@ -56,6 +53,3 @@ to_tsquery('post:*')
 ```
 
 Reference: [Full Text Search](https://supabase.com/docs/guides/database/full-text-search)
-
-
-**OMP correction/caveat:** Leading-wildcard LIKE can use an appropriate approved pg_trgm index; full-text token search changes semantics and is not a drop-in substring replacement. Choose language/configuration explicitly and parse untrusted search input safely (for example version-supported websearch_to_tsquery).

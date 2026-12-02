@@ -5,9 +5,6 @@ impactDescription: Identify exact bottlenecks in query execution
 tags: explain, analyze, diagnostics, query-plan
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Use EXPLAIN ANALYZE to Diagnose Slow Queries
 
 EXPLAIN ANALYZE executes the query and shows actual timings, revealing the true performance bottlenecks.
@@ -46,6 +43,3 @@ Key things to look for:
 ```
 
 Reference: [EXPLAIN](https://supabase.com/docs/guides/database/inspect)
-
-
-**OMP correction/caveat:** Start with supplied plans or plain EXPLAIN. ANALYZE executes the statement; never analyze writes, writable CTEs or side-effecting functions. A sequential scan is not automatically wrong; inspect selectivity, table size, statistics, buffers and total workload before changing indexes or memory.

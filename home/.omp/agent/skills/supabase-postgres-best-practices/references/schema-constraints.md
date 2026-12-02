@@ -5,9 +5,6 @@ impactDescription: Prevents migration failures and enables idempotent schema cha
 tags: constraints, migrations, schema, alter-table
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Add Constraints Safely in Migrations
 
 PostgreSQL does not support `ADD CONSTRAINT IF NOT EXISTS`. Migrations using this syntax will fail.
@@ -81,6 +78,3 @@ where conrelid = 'public.profiles'::regclass;
 ```
 
 Reference: [Constraints](https://www.postgresql.org/docs/current/ddl-constraints.html)
-
-
-**OMP correction/caveat:** Scope every pg_constraint existence check by both conname AND conrelid (schema-qualified table). Catalog checks do not make concurrent DDL race-free or verify an existing constraint has the required definition; serialize migrations and compare definitions. Review locking and validation cost.

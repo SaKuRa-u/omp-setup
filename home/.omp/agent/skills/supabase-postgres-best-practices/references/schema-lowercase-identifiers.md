@@ -5,9 +5,6 @@ impactDescription: Avoid case-sensitivity bugs with tools, ORMs, and AI assistan
 tags: naming, identifiers, case-sensitivity, schema, conventions
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Use Lowercase Identifiers for Compatibility
 
 PostgreSQL folds unquoted identifiers to lowercase. Quoted mixed-case identifiers require quotes forever and cause issues with tools, ORMs, and AI assistants that may not recognize them.

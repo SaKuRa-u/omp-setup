@@ -5,9 +5,6 @@ impactDescription: 2-5x faster queries by eliminating heap fetches
 tags: indexes, covering-index, include, index-only-scan
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Use Covering Indexes to Avoid Table Lookups
 
 Covering indexes include all columns needed by a query, enabling index-only scans that skip the table entirely.
@@ -41,6 +38,3 @@ select status, customer_id, total from orders where status = 'shipped';
 ```
 
 Reference: [Index-Only Scans](https://www.postgresql.org/docs/current/indexes-index-only-scans.html)
-
-
-**OMP correction/caveat:** Index-only scans still require heap visibility checks unless visibility-map state permits skipping them. INCLUDE increases index size/write costs; it does not guarantee no heap fetches.

@@ -5,9 +5,6 @@ impactDescription: Reduced attack surface, better audit trail
 tags: privileges, security, roles, permissions
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Apply Principle of Least Privilege
 
 Grant only the minimum permissions required. Never use superuser for application queries.
@@ -42,8 +39,7 @@ grant usage on sequence orders_id_seq to app_writer;
 -- No DELETE permission
 
 -- Login role inherits from these
--- Provision login credentials separately through an approved secret workflow.
-create role app_user login;
+create role app_user login password 'xxx';
 grant app_writer to app_user;
 ```
 

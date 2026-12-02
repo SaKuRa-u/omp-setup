@@ -44,6 +44,22 @@ const mcpConfig = JSON.parse(readFileSync(join(agentDir, 'mcp.json'), 'utf8')).m
 const mcp = {};
 for (const [name, server] of Object.entries(mcpConfig)) {
   if (server.enabled === false) { mcp[name] = 'disabled'; continue; }
+  if (server.url) {
+    // Remote MCP: tools/list needs an initialized session; a reachable server answering 401 just awaits OAuth on first use.
+    const headers = { 'content-type': 'application/json', accept: 'application/json, text/event-stream' };
+    try {
+      const init = await fetch(server.url, { method: 'POST', headers, signal: AbortSignal.timeout(30000), body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'initialize', params: { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'omp-post-update-check', version: '1' } } }) });
+      if (init.status === 401) { mcp[name] = 'pending-login'; continue; }
+      const session = init.headers.get('mcp-session-id');
+      if (session) headers['mcp-session-id'] = session;
+      await init.text();
+      const list = await fetch(server.url, { method: 'POST', headers, signal: AbortSignal.timeout(30000), body: JSON.stringify({ jsonrpc: '2.0', id: 2, method: 'tools/list' }) });
+      const text = await list.text();
+      const json = JSON.parse(text.startsWith('{') ? text : text.split('\n').find(l => l.startsWith('data:'))?.slice(5) ?? '{}');
+      mcp[name] = json.result?.tools?.length ?? `http-${list.status}`;
+    } catch { mcp[name] = 'no-response'; }
+    continue;
+  }
   const env = { ...process.env };
   for (const [key, value] of Object.entries(server.env ?? {})) env[key] = value.replace('${PATH}', process.env.PATH ?? '');
   const seen = await rpcLines(server.command, server.args ?? [], { cwd: server.cwd, env }, [
@@ -62,7 +78,7 @@ if (baseline) {
   result.removedSkills = baseline.skills.filter(s => !skills.includes(s));
   result.mcpChanged = Object.keys({ ...mcp, ...baseline.mcp }).filter(k => mcp[k] !== baseline.mcp[k]).map(k => `${k}: ${baseline.mcp[k]} -> ${mcp[k]}`);
 }
-const ok = skills.length > 0 && Object.values(mcp).every(v => typeof v === 'number' || v === 'disabled')
+const ok = skills.length > 0 && Object.values(mcp).every(v => typeof v === 'number' || v === 'disabled' || v === 'pending-login')
   && !(result.removedSkills?.length) && !(result.mcpChanged?.length);
 result.status = ok ? 'ok' : 'attention';
 if (process.argv.includes('--save-baseline')) writeFileSync(baselinePath, JSON.stringify({ ...result, skills }, null, 2) + '\n');

@@ -1,0 +1,1588 @@
+{
+  "$comment": "Declarative component list for restore.mjs. Tokens: {home} target home, {agent} {home}/.omp/agent, {runtime} {agent}/ecosystem/runtime. Array order = install order. See bootstrap/README.md.",
+  "schema": 1,
+  "basedOn": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/ACTIVE.md (2026-12-03)",
+  "telemetry": {
+    "userEnv": {
+      "CHECKPOINT_DISABLE": "1"
+    }
+  },
+  "userPath": [
+    "{runtime}/bin",
+    "{home}/.local/bin",
+    "{home}/go/bin",
+    "{home}/.bun/bin"
+  ],
+  "verifyPath": [
+    "{runtime}/bin",
+    "{home}/.local/bin",
+    "{home}/go/bin",
+    "{home}/.bun/bin"
+  ],
+  "components": [
+    {
+      "required": true,
+      "verified": true,
+      "id": "node",
+      "kind": "prereq",
+      "version": "24.23.0",
+      "install": {
+        "download": {
+          "url": "https://nodejs.org/dist/v24.23.0/node-v24.23.0-x64.msi",
+          "sha256": "5e6c7258bab9ddd24238a9382baefc29367aa08ed95667e5221a0436f30489ad",
+          "saveAs": "{runtime}/downloads/node-v24.23.0-x64.msi"
+        },
+        "msiexec": [
+          "/i",
+          "{download}",
+          "/qn"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "node",
+          "--version"
+        ],
+        "expect": "v24.23.0"
+      },
+      "telemetry": {},
+      "notes": "winget OpenJS.NodeJS lists only 26.x, so the official MSI is used; sha256 from https://nodejs.org/dist/v24.23.0/SHASUMS256.txt. msiexec needs elevation (UAC). Ships npm. rea-agents needs ^24.22.1.",
+      "evidence": [
+        "ecosystem/measurements/omp-audit-20261202/apply/host.json",
+        "ecosystem/ACTIVE.md"
+      ]
+    },
+    {
+      "required": true,
+      "verified": true,
+      "id": "bun",
+      "kind": "prereq",
+      "version": "1.4.5",
+      "install": {
+        "winget": {
+          "id": "Oven-sh.Bun",
+          "version": "1.4.5",
+          "args": [
+            "--exact",
+            "--silent",
+            "--accept-package-agreements",
+            "--accept-source-agreements"
+          ]
+        }
+      },
+      "verify": {
+        "cmd": [
+          "bun",
+          "--version"
+        ],
+        "expect": "1.4.5"
+      },
+      "telemetry": {},
+      "notes": "winget version list confirmed 1.4.5 exists. Host binary at ~/.bun/bin/bun.exe.",
+      "evidence": [
+        "ecosystem/measurements/omp-audit-20261202/apply/host.json"
+      ]
+    },
+    {
+      "required": true,
+      "verified": true,
+      "id": "git",
+      "kind": "prereq",
+      "version": "2.56.1.windows.1",
+      "install": {
+        "winget": {
+          "id": "Git.Git",
+          "version": "2.56.1",
+          "args": [
+            "--exact",
+            "--silent",
+            "--accept-package-agreements",
+            "--accept-source-agreements"
+          ]
+        }
+      },
+      "verify": {
+        "cmd": [
+          "git",
+          "--version"
+        ],
+        "expect": "git version 2.56.1"
+      },
+      "telemetry": {},
+      "notes": "winget id Git.Git version 2.56.1 corresponds to 2.56.1.windows.1.",
+      "evidence": [
+        "ecosystem/measurements/omp-audit-20261202/apply/host.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "gh",
+      "kind": "prereq",
+      "version": "2.106.0",
+      "install": {
+        "winget": {
+          "id": "GitHub.cli",
+          "version": "2.106.0",
+          "args": [
+            "--exact",
+            "--silent",
+            "--accept-package-agreements",
+            "--accept-source-agreements"
+          ]
+        }
+      },
+      "verify": {
+        "cmd": [
+          "gh",
+          "--version"
+        ],
+        "expect": "gh version 2.106.0"
+      },
+      "telemetry": {},
+      "notes": "Optional: only needed for GitHub workflows. Login (gh auth login) is manual and never stored in this repo.",
+      "evidence": [
+        "ecosystem/measurements/omp-audit-20261202/apply/host.json"
+      ]
+    },
+    {
+      "required": true,
+      "verified": true,
+      "id": "python",
+      "kind": "prereq",
+      "version": "3.14.10",
+      "install": {
+        "winget": {
+          "id": "Python.Python.3.14",
+          "version": "3.14.10",
+          "args": [
+            "--exact",
+            "--silent",
+            "--accept-package-agreements",
+            "--accept-source-agreements"
+          ]
+        }
+      },
+      "verify": {
+        "cmd": [
+          "python",
+          "--version"
+        ],
+        "expect": "Python 3.14.10"
+      },
+      "telemetry": {},
+      "notes": "Base interpreter for the hash-locked venvs (semgrep, graphify, spec-kit, last30days, cli-anything-hub). Per-user install, on PATH.",
+      "evidence": [
+        "ecosystem/measurements/environment-apply-20261117/host/artifacts.json",
+        "ecosystem/ACTIVE.md"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "uv",
+      "kind": "prereq",
+      "version": "0.12.10",
+      "install": {
+        "winget": {
+          "id": "astral-sh.uv",
+          "version": "0.12.10",
+          "args": [
+            "--exact",
+            "--silent",
+            "--accept-package-agreements",
+            "--accept-source-agreements"
+          ]
+        }
+      },
+      "verify": {
+        "cmd": [
+          "uv",
+          "--version"
+        ],
+        "expect": "uv 0.12.10"
+      },
+      "telemetry": {},
+      "notes": "Needed for zizmor and skillspector (uv tool). winget version list confirmed 0.12.10 exists. Host copy is at AppData/Local/hermes/bin/uv.exe (not installed by winget); tools land in ~/.local/bin.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "go",
+      "kind": "prereq",
+      "version": "1.27.0",
+      "install": {
+        "winget": {
+          "id": "GoLang.Go",
+          "version": "1.27.0",
+          "args": [
+            "--exact",
+            "--silent",
+            "--accept-package-agreements",
+            "--accept-source-agreements"
+          ]
+        }
+      },
+      "verify": {
+        "cmd": [
+          "go",
+          "version"
+        ],
+        "expect": "go1.27.0"
+      },
+      "telemetry": {},
+      "notes": "Only needed for gopls. winget version list confirmed 1.27.0 exists.",
+      "evidence": [
+        "ecosystem/ACTIVE.md"
+      ]
+    },
+    {
+      "required": true,
+      "verified": true,
+      "id": "omp",
+      "kind": "github-release",
+      "version": "19.4.1",
+      "install": {
+        "url": "https://github.com/can1357/oh-my-pi/releases/download/v19.4.1/omp-windows-x64.exe",
+        "sha256": "c54735e7c3bfbf6c2c01ffa6a0b3dd41a533b01484b0043a8976e40d98e62fdc",
+        "archive": "file",
+        "dest": "{home}/.bun/bin/omp.exe"
+      },
+      "verify": {
+        "cmd": [
+          "omp",
+          "--version"
+        ],
+        "expect": "omp/",
+        "anyVersion": true
+      },
+      "telemetry": {},
+      "notes": "Standalone binary (sha256 equals the host ~/.bun/bin/omp.exe). OMP self-updates (auto-update on), so any installed version passes verify; the pin applies only when omp is missing. Bun global package @oh-my-pi/pi-coding-agent (npm, 19.4.1 is latest) is the alternative route but the host runs the standalone binary. Provider login is separate (/login inside OMP).",
+      "evidence": [
+        "C:/Users/Indrimeilla-PC/.bun/bin/omp.exe sha256 compared; GitHub release v19.4.1 asset digest"
+      ]
+    },
+    {
+      "required": true,
+      "verified": true,
+      "id": "ponytail-plugin",
+      "kind": "payload",
+      "version": "5.3.3",
+      "install": {
+        "via": "payload",
+        "note": "home/.omp/plugins/{installed_plugins.json,omp-plugins.lock.json,cache/**}, home/.omp/marketplaces.json and ecosystem/sources/ponytail-7801d061* are restored by --only payload."
+      },
+      "verify": {
+        "file": {
+          "path": "{home}/.omp/plugins/cache/plugins/ponytail___ponytail___5.3.3/plugin.json"
+        }
+      },
+      "telemetry": {},
+      "notes": "Ponytail 5.3.3 (@dietrichgebert/ponytail, marketplace \"ponytail\" from a pinned local source tree). Nothing to download.",
+      "evidence": [
+        "home/.omp/plugins/installed_plugins.json",
+        "home/.omp/marketplaces.json"
+      ]
+    },
+    {
+      "required": true,
+      "verified": true,
+      "id": "rtk",
+      "kind": "github-release",
+      "version": "1.3.0",
+      "install": {
+        "url": "https://github.com/rtk-ai/rtk/releases/download/v1.3.0/rtk-oss-x86_64-pc-windows-msvc.zip",
+        "sha256": "dafffdafcaf7213a5ce125e5d1ffe17207ce93bbb7b69214199b0bef11dc1341",
+        "archive": "zip",
+        "extractTo": "{runtime}/rtk/1.3.0/artifact",
+        "copy": [
+          {
+            "from": "{runtime}/rtk/1.3.0/artifact/rtk.exe",
+            "to": "{home}/.local/bin/rtk.exe"
+          }
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "rtk",
+          "--version"
+        ],
+        "expect": "rtk 1.3.0"
+      },
+      "telemetry": {
+        "config": "AppData/Roaming/rtk/config.toml: [telemetry] enabled = false (restored by payload)"
+      },
+      "notes": "sha256 re-downloaded and confirmed. rtk.exe lives in ~/.local/bin (host sha 32f472f4...06ec). Used by extensions/rtk.ts.",
+      "evidence": [
+        "ecosystem/measurements/omp-audit-20261202/apply/runtime-mcp.json",
+        "ecosystem/measurements/environment-apply-20261117/host/artifacts.json"
+      ]
+    },
+    {
+      "required": true,
+      "verified": true,
+      "id": "context7-mcp",
+      "kind": "npm-prefix",
+      "version": "4.9.2",
+      "requires": [
+        "node"
+      ],
+      "install": {
+        "mode": "ci",
+        "dir": "{runtime}/context7/4.9.2",
+        "packages": [
+          "@upstash/context7-mcp@4.9.2"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "node",
+          "-p",
+          "require('./node_modules/@upstash/context7-mcp/package.json').version"
+        ],
+        "cwd": "{runtime}/context7/4.9.2",
+        "expect": "4.9.2"
+      },
+      "telemetry": {},
+      "notes": "package.json + package-lock.json come from the payload; npm ci --ignore-scripts. Launched through the DPAPI bridge runtime/context7-mcp.ts (2 tools). Needs secret context7.",
+      "evidence": [
+        "ecosystem/measurements/omp-audit-20261202/apply/runtime-mcp.json"
+      ]
+    },
+    {
+      "required": true,
+      "verified": true,
+      "id": "supermemory-runtime-deps",
+      "kind": "npm-prefix",
+      "version": "5.1.2",
+      "requires": [
+        "node"
+      ],
+      "install": {
+        "mode": "ci",
+        "dir": "{runtime}",
+        "packages": [
+          "supermemory@5.1.2",
+          "ctx7@0.13.1",
+          "skills@1.9.1",
+          "zod@4.6.7",
+          "typescript@7.0.2"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "node",
+          "-p",
+          "require('./node_modules/supermemory/package.json').version"
+        ],
+        "cwd": "{runtime}",
+        "expect": "5.1.2"
+      },
+      "telemetry": {},
+      "notes": "runtime/package.json + lock from payload. Supermemory SDK 5.1.2 (memory.ts), ctx7 0.13.1, skills CLI 1.9.1 (never run global `npx skills add`), zod 4.6.7, typescript 7.0.2 (dev). Needs secret supermemory.",
+      "evidence": [
+        "ecosystem/ACTIVE.md",
+        "ecosystem/measurements/omp-audit-20261202/apply/runtime-mcp.json"
+      ]
+    },
+    {
+      "required": true,
+      "verified": true,
+      "id": "publish-or-perish-deps",
+      "kind": "npm-prefix",
+      "version": "1.0.0",
+      "requires": [
+        "node"
+      ],
+      "install": {
+        "mode": "ci",
+        "dir": "{runtime}/publish-or-perish/1.0.0",
+        "packages": [
+          "@modelcontextprotocol/sdk@1.32.1",
+          "zod@4.6.7"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "node",
+          "-p",
+          "require('./node_modules/@modelcontextprotocol/sdk/package.json').version"
+        ],
+        "cwd": "{runtime}/publish-or-perish/1.0.0",
+        "expect": "1.32.1"
+      },
+      "telemetry": {},
+      "notes": "MCP server code (server.mjs, pop.mjs, scopus.mjs) is in the payload; this installs its node_modules. Needs publish-or-perish-vendor binaries.",
+      "evidence": [
+        "home/.omp/agent/ecosystem/runtime/publish-or-perish/1.0.0/package.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "hyperframes",
+      "kind": "npm-prefix",
+      "version": "0.10.7",
+      "requires": [
+        "node"
+      ],
+      "install": {
+        "mode": "ci",
+        "dir": "{runtime}/hyperframes/0.10.7",
+        "packages": [
+          "hyperframes@0.10.7"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "node",
+          "node_modules/hyperframes/bin/hyperframes.mjs",
+          "--version"
+        ],
+        "cwd": "{runtime}/hyperframes/0.10.7",
+        "expect": "0.10.7"
+      },
+      "telemetry": {
+        "env": {
+          "HYPERFRAMES_NO_TELEMETRY": "1",
+          "DO_NOT_TRACK": "1",
+          "HYPERFRAMES_NO_UPDATE_CHECK": "1",
+          "HYPERFRAMES_NO_AUTO_INSTALL": "1",
+          "HYPERFRAMES_NO_OPTIONAL_INSTALL": "1"
+        }
+      },
+      "notes": "ignore-scripts install from payload package-lock. Launcher hyperframes.cmd (payload) sets the telemetry-off env and isolated config/cache. Skills hyperframes, hyperframes-cli, hyperframes-registry are payload.",
+      "evidence": [
+        "ecosystem/measurements/omp-audit-20261202/apply/runtime-mcp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "modern-web-guidance",
+      "kind": "npm-prefix",
+      "version": "1.0.3",
+      "requires": [
+        "node"
+      ],
+      "install": {
+        "mode": "pack",
+        "dir": "{runtime}/modern-web-guidance/1.0.3",
+        "packages": [
+          "modern-web-guidance@1.0.3"
+        ],
+        "integrity": {
+          "modern-web-guidance@1.0.3": "sha512-X9X/4ML15R05w8kYqc29x8h2ctlKqczLQOeTULnPIM5gTpvuYi0shE4jq1NAsMgJmQaZNX/2HAgXpjcjafIOrg=="
+        }
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/modern-web-guidance/1.0.3/modern-web-guidance.cmd",
+          "--version"
+        ],
+        "expect": "1.0.3"
+      },
+      "telemetry": {
+        "env": {
+          "DISABLE_TELEMETRY": "1",
+          "ENABLE_FILE_LOGGING": "false"
+        }
+      },
+      "notes": "npm pack + extract into dir (yields package/). Launcher .cmd is in the payload. Integrity read from the npm registry (dist.integrity) at snapshot time.",
+      "evidence": [
+        "ecosystem/measurements/omp-audit-20261202/apply/runtime-mcp.json"
+      ]
+    },
+    {
+      "required": true,
+      "verified": true,
+      "id": "chrome-devtools-mcp",
+      "kind": "npm-prefix",
+      "version": "1.15.0",
+      "requires": [
+        "node"
+      ],
+      "install": {
+        "mode": "install",
+        "dir": "{runtime}/chrome-devtools-mcp/1.15.0",
+        "packages": [
+          "chrome-devtools-mcp@1.15.0"
+        ],
+        "integrity": {
+          "chrome-devtools-mcp": "sha512-aTzn91oqq4e/uHE8NJvXF21yGS4svisILdBisKJ1jx1BZEuxRbuZTokCAYe2cD7KimB3MY/PTJH4gkIPMu67Pw=="
+        }
+      },
+      "verify": {
+        "cmd": [
+          "node",
+          "-p",
+          "require('./node_modules/chrome-devtools-mcp/package.json').version"
+        ],
+        "cwd": "{runtime}/chrome-devtools-mcp/1.15.0",
+        "expect": "1.15.0"
+      },
+      "telemetry": {
+        "args": [
+          "--no-usage-statistics",
+          "--no-performance-crux"
+        ],
+        "env": {
+          "CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS": "1"
+        }
+      },
+      "notes": "Not in the payload: package.json/lock are created by npm install --save-exact --ignore-scripts. Evidence lock_sha256 7de53b37... is for the original lock; integrity of the tarball is enforced instead. mcp.json already carries the telemetry flags.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/mcp.json"
+      ]
+    },
+    {
+      "required": true,
+      "verified": true,
+      "id": "shadcn",
+      "kind": "npm-prefix",
+      "version": "4.23.1",
+      "requires": [
+        "node"
+      ],
+      "install": {
+        "mode": "install",
+        "dir": "{runtime}/shadcn/4.23.1",
+        "packages": [
+          "shadcn@4.23.1"
+        ],
+        "integrity": {
+          "shadcn": "sha512-ijHmN8Ji9ff2aTlI2dgOl2ZBrnmgNMv5B0wNAViWFgwCHnFAgsebHUN70fx06fe4poyqKQ6UUy5hJvj+fA986w=="
+        }
+      },
+      "verify": {
+        "cmd": [
+          "node",
+          "-p",
+          "require('./node_modules/shadcn/package.json').version"
+        ],
+        "cwd": "{runtime}/shadcn/4.23.1",
+        "expect": "4.23.1"
+      },
+      "telemetry": {},
+      "notes": "Launched as `node node_modules/shadcn/dist/index.js mcp`. No telemetry strings found in dist (evidence).",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/mcp.json"
+      ]
+    },
+    {
+      "required": true,
+      "verified": true,
+      "id": "semgrep",
+      "kind": "python-venv",
+      "version": "1.187.0",
+      "requires": [
+        "python"
+      ],
+      "install": {
+        "dir": "{runtime}/semgrep/1.187.0",
+        "python": "python",
+        "lock": "{runtime}/semgrep/1.187.0/requirements.lock",
+        "mkdirs": [
+          "{runtime}/semgrep/1.187.0/state/tmp"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/semgrep/1.187.0/venv/Scripts/semgrep.exe",
+          "--version"
+        ],
+        "expect": "1.187.0",
+        "env": {
+          "SEMGREP_SEND_METRICS": "off",
+          "SEMGREP_ENABLE_VERSION_CHECK": "false"
+        }
+      },
+      "telemetry": {
+        "env": {
+          "SEMGREP_MCP_DISABLE_TRACING": "true",
+          "SEMGREP_SEND_METRICS": "off",
+          "SEMGREP_ENABLE_VERSION_CHECK": "false",
+          "SEMGREP_APP_TOKEN": "",
+          "SEMGREP_IS_HOSTED": "false",
+          "USE_SEMGREP_RPC": "false",
+          "SEMGREP_SCAN_DISABLED": "true"
+        }
+      },
+      "notes": "venv + `pip install --require-hashes --only-binary=:all: --no-deps -r requirements.lock` (68 pinned wheels, all hashed). Full env block lives in mcp.json (payload). Also requires state/ dir, created here.",
+      "evidence": [
+        "ecosystem/measurements/omp-audit-20261202/apply/runtime-mcp.json",
+        "ecosystem/measurements/environment-apply-20261117/python/result.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "graphify",
+      "kind": "python-venv",
+      "version": "0.9.124",
+      "requires": [
+        "python"
+      ],
+      "install": {
+        "dir": "{runtime}/graphify/0.9.124",
+        "python": "python",
+        "lock": "{runtime}/graphify/0.9.124/requirements.lock",
+        "mkdirs": []
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/graphify/0.9.124/venv/Scripts/graphify.exe",
+          "--version"
+        ],
+        "expect": "graphify 0.9.124"
+      },
+      "telemetry": {},
+      "notes": "PyPI package graphifyy. 31 hashed pins. Do not enable hooks/watch/cloud.",
+      "evidence": [
+        "ecosystem/measurements/omp-audit-20261202/apply/runtime-mcp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "spec-kit",
+      "kind": "python-venv",
+      "version": "1.4.6",
+      "requires": [
+        "python"
+      ],
+      "install": {
+        "dir": "{runtime}/spec-kit/1.4.6",
+        "python": "python",
+        "lock": "{runtime}/spec-kit/1.4.6/requirements.lock",
+        "mkdirs": []
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/spec-kit/1.4.6/venv/Scripts/python.exe",
+          "-m",
+          "pip",
+          "show",
+          "specify-cli"
+        ],
+        "expect": "Version: 1.4.6"
+      },
+      "telemetry": {},
+      "notes": "PyPI package specify-cli. 44 hashed pins.",
+      "evidence": [
+        "ecosystem/measurements/omp-audit-20261202/apply/runtime-mcp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": false,
+      "id": "cli-anything-hub",
+      "kind": "python-venv",
+      "version": "0.4.1",
+      "requires": [
+        "python"
+      ],
+      "install": {
+        "dir": "{runtime}/cli-anything-hub/0.4.1",
+        "python": "python",
+        "lock": "{runtime}/cli-anything-hub/0.4.1/requirements.lock",
+        "mkdirs": []
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/cli-anything-hub/0.4.1/cli-hub.cmd",
+          "--version"
+        ],
+        "expect": "0.4.1"
+      },
+      "telemetry": {
+        "env": {
+          "CLI_HUB_NO_ANALYTICS": "1"
+        }
+      },
+      "notes": "Hash-locked (7 pins) venv; launcher cli-hub.cmd in payload. Not listed in ACTIVE.md; `--version` output not seen in evidence.",
+      "evidence": [
+        "home/.omp/agent/ecosystem/runtime/cli-anything-hub/0.4.1/requirements.lock"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "last30days",
+      "kind": "python-venv",
+      "version": "4.8.1",
+      "requires": [
+        "python"
+      ],
+      "install": {
+        "dir": "{runtime}/last30days/4.8.1",
+        "python": "python",
+        "lock": null,
+        "mkdirs": []
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/last30days/4.8.1/venv/Scripts/python.exe",
+          "--version"
+        ],
+        "expect": "Python 3.14"
+      },
+      "telemetry": {},
+      "notes": "Stdlib-only empty venv (no requirements). launch.py (payload) runs the skill engine skills/last30days isolated and keyless. Verify only proves the venv exists.",
+      "evidence": [
+        "ecosystem/measurements/omp-audit-20261202/apply/runtime-mcp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "rea-agents",
+      "kind": "npm-global",
+      "version": "7.0.0",
+      "requires": [
+        "node"
+      ],
+      "install": {
+        "packages": [
+          "rea-agents@7.0.0"
+        ],
+        "integrity": {
+          "rea-agents@7.0.0": "sha512-aIQx6EVG94lYF0B6CR9LZY0Su+rfhekljIgEdCrAvB/YwIeL9heJYgDDXvKn/2XIbuggNLAs512JmWmAodGMng=="
+        }
+      },
+      "verify": {
+        "cmd": [
+          "npm",
+          "ls",
+          "-g",
+          "rea-agents",
+          "--depth=0"
+        ],
+        "expect": "rea-agents@7.0.0"
+      },
+      "telemetry": {},
+      "notes": "Installed globally with --ignore-scripts; MCP entry \"rea\" in mcp.json is DISABLED globally and points at %APPDATA%/npm/node_modules/rea-agents/scripts/rea.mjs (274 tools). Enable per project with runtime/rea-project-mcp.json. Integrity read from npm registry.",
+      "evidence": [
+        "ecosystem/measurements/omp-audit-20261202/apply/runtime-mcp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "lsp-typescript-language-server",
+      "kind": "npm-global",
+      "version": "6.1.0",
+      "requires": [
+        "node"
+      ],
+      "install": {
+        "packages": [
+          "typescript-language-server@6.1.0"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "npm",
+          "ls",
+          "-g",
+          "typescript-language-server",
+          "--depth=0"
+        ],
+        "expect": "typescript-language-server@6.1.0"
+      },
+      "telemetry": {},
+      "notes": "LSP for OMP; tailwindcss-language-server and docker-langserver have no --version (stdio only), so npm ls is the verify.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "lsp-typescript",
+      "kind": "npm-global",
+      "version": "6.0.3",
+      "requires": [
+        "node"
+      ],
+      "install": {
+        "packages": [
+          "typescript@6.0.3"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "npm",
+          "ls",
+          "-g",
+          "typescript",
+          "--depth=0"
+        ],
+        "expect": "typescript@6.0.3"
+      },
+      "telemetry": {},
+      "notes": "Deliberately 6.x: TypeScript 7.0.2 ships no tsserver.js, which typescript-language-server needs.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "lsp-tailwindcss-language-server",
+      "kind": "npm-global",
+      "version": "0.16.0",
+      "requires": [
+        "node"
+      ],
+      "install": {
+        "packages": [
+          "@tailwindcss/language-server@0.16.0"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "npm",
+          "ls",
+          "-g",
+          "@tailwindcss/language-server",
+          "--depth=0"
+        ],
+        "expect": "@tailwindcss/language-server@0.16.0"
+      },
+      "telemetry": {},
+      "notes": "LSP for OMP; tailwindcss-language-server and docker-langserver have no --version (stdio only), so npm ls is the verify.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "lsp-astrojs-language-server",
+      "kind": "npm-global",
+      "version": "2.17.3",
+      "requires": [
+        "node"
+      ],
+      "install": {
+        "packages": [
+          "@astrojs/language-server@2.17.3"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "npm",
+          "ls",
+          "-g",
+          "@astrojs/language-server",
+          "--depth=0"
+        ],
+        "expect": "@astrojs/language-server@2.17.3"
+      },
+      "telemetry": {},
+      "notes": "LSP for OMP; tailwindcss-language-server and docker-langserver have no --version (stdio only), so npm ls is the verify.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "lsp-yaml-language-server",
+      "kind": "npm-global",
+      "version": "2.0.0",
+      "requires": [
+        "node"
+      ],
+      "install": {
+        "packages": [
+          "yaml-language-server@2.0.0"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "npm",
+          "ls",
+          "-g",
+          "yaml-language-server",
+          "--depth=0"
+        ],
+        "expect": "yaml-language-server@2.0.0"
+      },
+      "telemetry": {},
+      "notes": "LSP for OMP; tailwindcss-language-server and docker-langserver have no --version (stdio only), so npm ls is the verify.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "lsp-dockerfile-language-server-nodejs",
+      "kind": "npm-global",
+      "version": "0.15.0",
+      "requires": [
+        "node"
+      ],
+      "install": {
+        "packages": [
+          "dockerfile-language-server-nodejs@0.15.0"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "npm",
+          "ls",
+          "-g",
+          "dockerfile-language-server-nodejs",
+          "--depth=0"
+        ],
+        "expect": "dockerfile-language-server-nodejs@0.15.0"
+      },
+      "telemetry": {},
+      "notes": "LSP for OMP; tailwindcss-language-server and docker-langserver have no --version (stdio only), so npm ls is the verify.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "zizmor",
+      "kind": "uv-tool",
+      "version": "1.33.1",
+      "requires": [
+        "uv"
+      ],
+      "install": {
+        "cmd": [
+          "uv",
+          "tool",
+          "install",
+          "zizmor==1.33.1"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "zizmor",
+          "--version"
+        ],
+        "expect": "zizmor 1.33.1"
+      },
+      "telemetry": {},
+      "notes": "Lands in ~/.local/bin (add to PATH with `uv tool update-shell` if needed).",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "skillspector",
+      "kind": "uv-tool",
+      "version": "2.13.8",
+      "requires": [
+        "uv"
+      ],
+      "install": {
+        "cmd": [
+          "uv",
+          "tool",
+          "install",
+          "--python",
+          "3.13",
+          "skillspector @ git+https://github.com/NVIDIA/SkillSpector@d695bf06922eabf07ba2c4bc0c91d4af932c512a"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "skillspector",
+          "--version"
+        ],
+        "expect": "2.13.8"
+      },
+      "telemetry": {},
+      "notes": "Pinned by commit d695bf06922eabf07ba2c4bc0c91d4af932c512a (tag v2.13.8). Python 3.13 is fetched by uv. Use `skillspector scan <dir> --no-llm` (offline).",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "gopls",
+      "kind": "go-install",
+      "version": "0.24.0",
+      "requires": [
+        "go"
+      ],
+      "install": {
+        "cmd": [
+          "go",
+          "install",
+          "golang.org/x/tools/gopls@v0.24.0"
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "gopls",
+          "version"
+        ],
+        "expect": "v0.24.0"
+      },
+      "telemetry": {},
+      "notes": "Binary in ~/go/bin (already on User PATH on the host).",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "telemetry": {},
+      "id": "trivy",
+      "kind": "github-release",
+      "version": "0.77.0",
+      "install": {
+        "url": "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_windows-64bit.zip",
+        "sha256": "a9edb7f1fa8cc1617368dc9012a949448f37e0649f3995028bf15d0915115ceb",
+        "archive": "zip",
+        "extractTo": "{runtime}/trivy/0.77.0",
+        "shims": [
+          {
+            "name": "trivy",
+            "target": "trivy/0.77.0/trivy.exe"
+          }
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/trivy/0.77.0/trivy.exe",
+          "--version"
+        ],
+        "expect": "Version: 0.77.0"
+      },
+      "notes": "sha256 from runtime/downloads checksum record; URL built from release tag + asset name. No telemetry in Trivy.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json",
+        "ecosystem/measurements/research-20261202/apply/cli-lsp-sha256.txt"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "telemetry": {},
+      "id": "osv-scanner",
+      "kind": "github-release",
+      "version": "2.7.1",
+      "install": {
+        "url": "https://github.com/google/osv-scanner/releases/download/v2.7.1/osv-scanner_windows_amd64.exe",
+        "sha256": "7121dcf420aefbbf89a7f0050c4d3094e079ff93afd334dfc96f16b02ec85800",
+        "archive": "file",
+        "dest": "{runtime}/osv-scanner/2.7.1/osv-scanner.exe",
+        "shims": [
+          {
+            "name": "osv-scanner",
+            "target": "osv-scanner/2.7.1/osv-scanner.exe"
+          }
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/osv-scanner/2.7.1/osv-scanner.exe",
+          "--version"
+        ],
+        "expect": "2.7.1"
+      },
+      "notes": "Single exe asset.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "telemetry": {},
+      "id": "gitleaks",
+      "kind": "github-release",
+      "version": "8.30.1",
+      "install": {
+        "url": "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_windows_x64.zip",
+        "sha256": "d29144deff3a68aa93ced33dddf84b7fdc26070add4aa0f4513094c8332afc4e",
+        "archive": "zip",
+        "extractTo": "{runtime}/gitleaks/8.30.1",
+        "shims": [
+          {
+            "name": "gitleaks",
+            "target": "gitleaks/8.30.1/gitleaks.exe"
+          }
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/gitleaks/8.30.1/gitleaks.exe",
+          "version"
+        ],
+        "expect": "8.30.1"
+      },
+      "notes": "",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "telemetry": {
+        "env": {
+          "CHECKPOINT_DISABLE": "1"
+        }
+      },
+      "id": "terraform",
+      "kind": "hashicorp-release",
+      "version": "1.17.3",
+      "install": {
+        "url": "https://releases.hashicorp.com/terraform/1.17.3/terraform_1.17.3_windows_amd64.zip",
+        "sha256": "21755094fca331f6e29c07f8cb43fbf2827416ed35798eea32fcf6dade10b1b9",
+        "archive": "zip",
+        "extractTo": "{runtime}/terraform/1.17.3",
+        "shims": [
+          {
+            "name": "terraform",
+            "target": "terraform/1.17.3/terraform.exe"
+          }
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/terraform/1.17.3/terraform.exe",
+          "version"
+        ],
+        "expect": "Terraform v1.17.3",
+        "env": {
+          "CHECKPOINT_DISABLE": "1"
+        }
+      },
+      "notes": "sha256 equals the HashiCorp SHASUMS entry. CHECKPOINT_DISABLE=1 is set as a User env var.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "telemetry": {
+        "env": {
+          "CHECKPOINT_DISABLE": "1"
+        }
+      },
+      "id": "terraform-ls",
+      "kind": "hashicorp-release",
+      "version": "0.39.1",
+      "install": {
+        "url": "https://releases.hashicorp.com/terraform-ls/0.39.1/terraform-ls_0.39.1_windows_amd64.zip",
+        "sha256": "bb8523b2e109c2ad719dbf6245c4be035386e322cb44e8f01c74b1caa4680efb",
+        "archive": "zip",
+        "extractTo": "{runtime}/terraform-ls/0.39.1",
+        "shims": [
+          {
+            "name": "terraform-ls",
+            "target": "terraform-ls/0.39.1/terraform-ls.exe"
+          }
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/terraform-ls/0.39.1/terraform-ls.exe",
+          "version"
+        ],
+        "expect": "0.39.1",
+        "env": {
+          "CHECKPOINT_DISABLE": "1"
+        }
+      },
+      "notes": "",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/cli-lsp.json"
+      ]
+    },
+    {
+      "required": true,
+      "verified": true,
+      "telemetry": {
+        "args": [
+          "stdio"
+        ],
+        "env": {}
+      },
+      "id": "terraform-mcp-server",
+      "kind": "hashicorp-release",
+      "version": "1.4.1",
+      "install": {
+        "url": "https://releases.hashicorp.com/terraform-mcp-server/1.4.1/terraform-mcp-server_1.4.1_windows_amd64.zip",
+        "sha256": "1783262cd00ed02b8c3e660ce247362ed2399901704e75103981e6efb37077c1",
+        "archive": "zip",
+        "extractTo": "{runtime}/terraform-mcp-server/1.4.1"
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/terraform-mcp-server/1.4.1/terraform-mcp-server.exe",
+          "--version"
+        ],
+        "expect": "Version: 1.4.1"
+      },
+      "notes": "Write operations stay off: ENABLE_TF_OPERATIONS must NOT be set. mcp.json (payload) launches it with `stdio`.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/mcp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "telemetry": {
+        "args": [
+          "--disable-write",
+          "--usage-stats",
+          "disabled"
+        ],
+        "env": {
+          "GRAFANA_USAGE_STATS": "disabled",
+          "DO_NOT_TRACK": "1"
+        }
+      },
+      "id": "mcp-grafana",
+      "kind": "github-release",
+      "version": "2.4.0",
+      "install": {
+        "url": "https://github.com/grafana/mcp-grafana/releases/download/v2.4.0/mcp-grafana_Windows_x86_64.zip",
+        "sha256": "adab479ba62d7dc87f2c22e59fbba1499493a81b22cc4b9d39ba8f3ec399849c",
+        "archive": "zip",
+        "extractTo": "{runtime}/mcp-grafana/2.4.0"
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/mcp-grafana/2.4.0/mcp-grafana.exe",
+          "--version"
+        ],
+        "expect": "2.4.0"
+      },
+      "notes": "MCP entry is disabled in mcp.json; set GRAFANA_URL and GRAFANA_SERVICE_ACCOUNT_TOKEN (service-account token, never committed) before enabling.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/mcp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "telemetry": {},
+      "id": "figcraft",
+      "kind": "github-release",
+      "version": "0.18.1",
+      "install": {
+        "url": "https://github.com/storytold/figcraft/releases/download/v0.18.1/figcraft-0.18.1-windows-x64-portable.zip",
+        "sha256": "158563f240eea42b939c328569dcf0d1b55545d89cbf035bfd5d354f351b0762",
+        "archive": "zip",
+        "extractTo": "{runtime}/figcraft/0.18.1"
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/figcraft/0.18.1/figcraft-0.18.1-windows-x64-portable/figcraft-cli.exe",
+          "--version"
+        ],
+        "expect": "0.18.1"
+      },
+      "notes": "Portable zip (top folder figcraft-0.18.1-windows-x64-portable). No PATH, MCP, shortcut or file association. GUI/live control untested.",
+      "evidence": [
+        "ecosystem/measurements/figcraft-install-20261117/result.json",
+        "ecosystem/measurements/figcraft-install-20261117/release.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "telemetry": {},
+      "id": "deckcraft",
+      "kind": "github-release",
+      "version": "0.20.0",
+      "install": {
+        "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-windows-x64-portable.zip",
+        "sha256": "742230a2cc80460cac8346d91454e80bdde6b3d722055a517cf61ab8aa9e14b5",
+        "archive": "zip",
+        "extractTo": "{runtime}/deckcraft/0.20.0",
+        "files": [
+          {
+            "path": "{runtime}/deckcraft/0.20.0/versions.json",
+            "content": "{\n  \"apps\": {\n    \"deckcraft\": { \"Pinned\": \"0.20.0\" }\n  }\n}\n"
+          }
+        ]
+      },
+      "verify": {
+        "cmd": [
+          "{runtime}/deckcraft/0.20.0/deckcraft-0.20.0-windows-x64-portable/deckcraft-cli.exe",
+          "--version"
+        ],
+        "expect": "0.20.0"
+      },
+      "notes": "sha256 re-downloaded and confirmed; zip top folder deckcraft-0.20.0-windows-x64-portable. versions.json pins the app so live sessions do not check for updates (set CRAFT_VERSIONS_FILE on the child process). No MCP/PATH/service.",
+      "evidence": [
+        "ecosystem/measurements/deckcraft-install-20261201/USAGE.md"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "publish-or-perish-vendor",
+      "kind": "vendor-manual",
+      "version": "PoP 8 (pop8query.exe sha256 5cf24bf7...)",
+      "requires": [],
+      "install": {
+        "manual": [
+          "Download and install Publish or Perish for Windows from https://harzing.com/resources/publish-or-perish/windows (free for non-commercial use; command-line edition info: https://harzing.com/resources/publish-or-perish/command-line).",
+          "Copy pop8query.exe, pop8error.exe and pop8metrics.exe from the PoP install folder into {runtime}/publish-or-perish/1.0.0/vendor/.",
+          "pop.mjs refuses to run unless pop8query.exe has sha256 5cf24bf7586c5622b5214c654d8ae81d8da151fc6762bc1ca9d08a2ebd4a6f52 (the official artifact seen on the source host); a different PoP build needs that digest updated in pop.mjs after review."
+        ]
+      },
+      "verify": {
+        "file": {
+          "path": "{runtime}/publish-or-perish/1.0.0/vendor/pop8query.exe",
+          "sha256": "5cf24bf7586c5622b5214c654d8ae81d8da151fc6762bc1ca9d08a2ebd4a6f52"
+        }
+      },
+      "telemetry": {},
+      "notes": "Vendor binaries are excluded from the repo (license + binary policy). The exact PoP version/download URL was not recorded in evidence beyond the harzing.com pages, so no automatic download is attempted.",
+      "evidence": [
+        "ecosystem/measurements/environment-upgrade-20261117/pop-editions.json",
+        "home/.omp/agent/ecosystem/runtime/publish-or-perish/1.0.0/pop.mjs"
+      ]
+    },
+    {
+      "required": false,
+      "verified": false,
+      "id": "hyperframes-chromium",
+      "kind": "vendor-manual",
+      "version": "playwright chromium-1243",
+      "install": {
+        "manual": [
+          "hyperframes.cmd (payload) points HYPERFRAMES_BROWSER_PATH at {home}/AppData/Local/ms-playwright/chromium-1243/chrome-win64/chrome.exe.",
+          "Install method for that Chromium build is not recorded in the evidence (likely a Playwright browser download); install it manually or edit the path in hyperframes.cmd. Only needed to render videos."
+        ]
+      },
+      "verify": {
+        "file": {
+          "path": "{home}/AppData/Local/ms-playwright/chromium-1243/chrome-win64/chrome.exe"
+        }
+      },
+      "telemetry": {},
+      "notes": "UNVERIFIED install route: no evidence of the exact command. Optional.",
+      "evidence": [
+        "home/.omp/agent/ecosystem/runtime/hyperframes/0.10.7/hyperframes.cmd"
+      ]
+    },
+    {
+      "required": false,
+      "verified": false,
+      "id": "oauth-huggingface",
+      "kind": "oauth-login",
+      "version": "https://huggingface.co/mcp",
+      "install": {
+        "manual": [
+          "Start OMP, then run: /mcp reauth huggingface",
+          "Complete the browser login; tokens stay in OMP agent state, never in this repo.",
+          "In the Hugging Face MCP settings keep write tools and Jobs OFF."
+        ]
+      },
+      "verify": {
+        "manual": "In OMP run /mcp and check that \"huggingface\" lists its tools (huggingface 3, openalex see post-update-check baseline)."
+      },
+      "telemetry": {},
+      "notes": "No non-interactive check exists (OAuth state lives in OMP-private storage that must not be read), hence verified:false.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/mcp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": false,
+      "id": "oauth-openalex",
+      "kind": "oauth-login",
+      "version": "https://mcp.openalex.org/mcp",
+      "install": {
+        "manual": [
+          "Start OMP, then run: /mcp reauth openalex",
+          "Complete the browser login; tokens stay in OMP agent state, never in this repo.",
+          "Runs on your own OpenAlex API key/budget (hosted Streamable HTTP, OAuth 2.1)."
+        ]
+      },
+      "verify": {
+        "manual": "In OMP run /mcp and check that \"openalex\" lists its tools (huggingface 3, openalex see post-update-check baseline)."
+      },
+      "telemetry": {},
+      "notes": "No non-interactive check exists (OAuth state lives in OMP-private storage that must not be read), hence verified:false.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/mcp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": false,
+      "id": "oauth-uberdesigner",
+      "kind": "oauth-login",
+      "version": "https://uberdesigner.ai/api/mcp",
+      "install": {
+        "manual": [
+          "Start OMP, then run: /mcp reauth uberdesigner",
+          "Complete the browser login; tokens stay in OMP agent state, never in this repo.",
+          "Free account = personal-use licence."
+        ]
+      },
+      "verify": {
+        "manual": "In OMP run /mcp and check that \"uberdesigner\" lists its tools (huggingface 3, openalex see post-update-check baseline)."
+      },
+      "telemetry": {},
+      "notes": "No non-interactive check exists (OAuth state lives in OMP-private storage that must not be read), hence verified:false.",
+      "evidence": [
+        "ecosystem/measurements/research-20261202/apply/mcp.json"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "secret-context7",
+      "kind": "secret",
+      "version": "dpapi",
+      "install": {
+        "manual": [
+          "Interactive, hidden prompt: powershell -NoProfile -File {runtime}/credentials.ps1 -Action prompt -Provider context7",
+          "Never pass a key as a command-line argument. The script refuses to overwrite an existing value (already_stored)."
+        ],
+        "storage": "{agent}/ecosystem/secrets/context7.dpapi"
+      },
+      "verify": {
+        "cmd": [
+          "powershell",
+          "-NoLogo",
+          "-NoProfile",
+          "-NonInteractive",
+          "-File",
+          "{runtime}/credentials.ps1",
+          "-Action",
+          "status",
+          "-Provider",
+          "context7"
+        ],
+        "expect": "stored"
+      },
+      "telemetry": {},
+      "notes": "API key for the Context7 MCP bridge (context7-mcp.ts / lib/secrets.ts). Stored as a DPAPI (CurrentUser scope) blob; ciphertext is bound to this Windows user+machine, so it cannot be copied between devices and must be re-entered on a new one. The directory ACL is reset to owner + SYSTEM.",
+      "evidence": [
+        "home/.omp/agent/ecosystem/runtime/credentials.ps1"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "secret-scopus",
+      "kind": "secret",
+      "version": "dpapi",
+      "install": {
+        "manual": [
+          "Interactive, hidden prompt: powershell -NoProfile -File {runtime}/credentials.ps1 -Action prompt -Provider scopus",
+          "Never pass a key as a command-line argument. The script refuses to overwrite an existing value (already_stored)."
+        ],
+        "storage": "{agent}/ecosystem/secrets/scopus.dpapi"
+      },
+      "verify": {
+        "cmd": [
+          "powershell",
+          "-NoLogo",
+          "-NoProfile",
+          "-NonInteractive",
+          "-File",
+          "{runtime}/credentials.ps1",
+          "-Action",
+          "status",
+          "-Provider",
+          "scopus"
+        ],
+        "expect": "stored"
+      },
+      "telemetry": {},
+      "notes": "Elsevier Scopus API key used by publish_or_perish (scopus.mjs, official API only). Stored as a DPAPI (CurrentUser scope) blob; ciphertext is bound to this Windows user+machine, so it cannot be copied between devices and must be re-entered on a new one. The directory ACL is reset to owner + SYSTEM.",
+      "evidence": [
+        "home/.omp/agent/ecosystem/runtime/credentials.ps1"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "secret-supermemory",
+      "kind": "secret",
+      "version": "dpapi",
+      "install": {
+        "manual": [
+          "Interactive, hidden prompt: powershell -NoProfile -File {runtime}/credentials.ps1 -Action prompt -Provider supermemory",
+          "Never pass a key as a command-line argument. The script refuses to overwrite an existing value (already_stored)."
+        ],
+        "storage": "{agent}/ecosystem/secrets/supermemory.dpapi"
+      },
+      "verify": {
+        "cmd": [
+          "powershell",
+          "-NoLogo",
+          "-NoProfile",
+          "-NonInteractive",
+          "-File",
+          "{runtime}/credentials.ps1",
+          "-Action",
+          "status",
+          "-Provider",
+          "supermemory"
+        ],
+        "expect": "stored"
+      },
+      "telemetry": {},
+      "notes": "Supermemory API key used by runtime/memory.ts and extensions/supermemory.ts. Stored as a DPAPI (CurrentUser scope) blob; ciphertext is bound to this Windows user+machine, so it cannot be copied between devices and must be re-entered on a new one. The directory ACL is reset to owner + SYSTEM.",
+      "evidence": [
+        "home/.omp/agent/ecosystem/runtime/credentials.ps1"
+      ]
+    },
+    {
+      "required": false,
+      "verified": true,
+      "id": "secret-aicenter",
+      "kind": "secret",
+      "version": "dpapi",
+      "install": {
+        "manual": [
+          "Interactive, hidden prompt: powershell -NoProfile -File {runtime}/credentials.ps1 -Action prompt -Provider aicenter",
+          "Never pass a key as a command-line argument. The script refuses to overwrite an existing value (already_stored)."
+        ],
+        "storage": "{agent}/ecosystem/secrets/aicenter.dpapi"
+      },
+      "verify": {
+        "cmd": [
+          "powershell",
+          "-NoLogo",
+          "-NoProfile",
+          "-NonInteractive",
+          "-File",
+          "{runtime}/credentials.ps1",
+          "-Action",
+          "status",
+          "-Provider",
+          "aicenter"
+        ],
+        "expect": "stored"
+      },
+      "telemetry": {},
+      "notes": "API key of the custom model provider \"aicenter\" in models.yml (apiKey command calls credentials.ps1 -Action get). Stored as a DPAPI (CurrentUser scope) blob; ciphertext is bound to this Windows user+machine, so it cannot be copied between devices and must be re-entered on a new one. The directory ACL is reset to owner + SYSTEM.",
+      "evidence": [
+        "home/.omp/agent/ecosystem/runtime/credentials.ps1"
+      ]
+    }
+  ]
+}

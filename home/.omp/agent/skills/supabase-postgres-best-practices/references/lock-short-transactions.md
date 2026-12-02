@@ -5,9 +5,6 @@ impactDescription: 3-5x throughput improvement, fewer deadlocks
 tags: transactions, locking, contention, performance
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Keep Transactions Short to Reduce Lock Contention
 
 Long-running transactions hold locks that block other queries. Keep transactions as short as possible.
@@ -51,6 +48,3 @@ set local statement_timeout = '5s';
 ```
 
 Reference: [Transaction Management](https://www.postgresql.org/docs/current/tutorial-transactions.html)
-
-
-**OMP correction/caveat:** Payment/API calls outside a transaction need established idempotency and reconciliation; a successful external charge and failed local update are not atomic. SET LOCAL lasts for the current transaction, not an entire session.

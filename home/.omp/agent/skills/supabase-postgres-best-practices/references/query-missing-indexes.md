@@ -5,12 +5,9 @@ impactDescription: 100-1000x faster queries on large tables
 tags: indexes, performance, sequential-scan, query-optimization
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Add Indexes on WHERE and JOIN Columns
 
-Queries filtering or joining on unindexed columns cause full table scans, whose scan cost generally grows with table size, not exponentially.
+Queries filtering or joining on unindexed columns cause full table scans, which become exponentially slower as tables grow.
 
 **Incorrect (sequential scan on large table):**
 
@@ -32,7 +29,7 @@ select * from orders where customer_id = 123;
 -- EXPLAIN shows: Index Scan using orders_customer_id_idx (cost=0.42..8.44 rows=100 width=85)
 ```
 
-Consider indexing the foreign key side based on joins, deletes, selectivity and write overhead:
+For JOIN columns, always index the foreign key side:
 
 ```sql
 -- Index the referencing column

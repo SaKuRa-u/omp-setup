@@ -5,9 +5,6 @@ impactDescription: Database-enforced tenant isolation, prevent data leaks
 tags: rls, row-level-security, multi-tenant, security
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Enable Row Level Security for Multi-Tenant Data
 
 Row Level Security (RLS) enforces data access at the database level, ensuring users only see their own data.
@@ -37,11 +34,8 @@ create policy orders_user_policy on orders
 alter table orders force row level security;
 
 -- Set user context and query
-begin;
--- Trusted backend only: identity was authenticated before opening this transaction.
-set local app.current_user_id = '123';
-select * from orders;  -- Only for a non-bypass role under the reviewed policy
-commit;
+set app.current_user_id = '123';
+select * from orders;  -- Only returns orders for user 123
 ```
 
 Policy for authenticated role:

@@ -3,7 +3,7 @@ import { isUtf8 } from 'node:buffer';
 import { createHash } from 'node:crypto';
 import { lstat, readFile, readdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const excludedDirectories = new Set([
@@ -19,7 +19,7 @@ const binaryHeaders = [
   'GIF87a', 'GIF89a', 'wOFF', 'wOF2', 'OTTO', '7z\xbc\xaf\x27\x1c', 'Rar!\x1a\x07',
 ].map(header => Buffer.from(header, 'latin1'));
 
-function checkPath(path, isDirectory = false) {
+export function checkPath(path, isDirectory = false) {
   assert.equal(typeof path, 'string', 'Path manifest harus string');
   const parts = path.split('/');
   assert(parts.length >= 2 && parts[0] === 'home', `Path harus berada di home/: ${path}`);
@@ -60,7 +60,7 @@ function measure(bytes) {
   return { bytes: bytes.length, sha256: createHash('sha256').update(bytes).digest('hex') };
 }
 
-function checkText(bytes, path) {
+export function checkText(bytes, path) {
   assert(!bytes.includes(0), `Berkas mengandung NUL: ${path}`);
   assert(isUtf8(bytes), `Berkas bukan UTF-8 valid: ${path}`);
   assert(!binaryHeaders.some(header => bytes.indexOf(header) === 0), `Header biner terlarang: ${path}`);
@@ -161,25 +161,29 @@ function selfTest() {
   console.log('Self-check lulus: integritas byte/hash, metadata sumber, missing/unlisted, duplikat, traversal, path terlarang dan teks UTF-8/nonbiner.');
 }
 
-try {
-  const args = process.argv.slice(2);
-  if (args.length === 1 && args[0] === '--help') {
-    console.log('Verifikasi snapshot lokal, tanpa network, subprocess atau penulisan berkas.\nnode scripts/verify-snapshot.mjs             Periksa manifest dan seluruh berkas home/\nnode scripts/verify-snapshot.mjs --self-test Uji batas verifier dengan fixture in-memory');
-  } else if (args.length === 1 && args[0] === '--self-test') {
-    selfTest();
-  } else {
-    assert.equal(args.length, 0, 'Argumen tidak dikenal; gunakan --help');
-    const manifestPath = join(root, 'snapshot-manifest.json');
-    const stat = await lstat(manifestPath);
-    assert(stat.isFile() && !stat.isSymbolicLink(), 'Manifest harus berkas reguler, bukan symlink');
-    const manifestBytes = await readFile(manifestPath);
-    checkText(manifestBytes, 'snapshot-manifest.json');
-    const manifest = JSON.parse(manifestBytes.toString('utf8').replace(/^\uFEFF/, ''));
-    const entries = manifestEntries(manifest);
-    compare(entries, await inventory());
-    console.log(`Snapshot cocok: ${entries.size} berkas; ukuran dan SHA-256 sesuai manifest.`);
+async function main() {
+  try {
+    const args = process.argv.slice(2);
+    if (args.length === 1 && args[0] === '--help') {
+      console.log('Verifikasi snapshot lokal, tanpa network, subprocess atau penulisan berkas.\nnode scripts/verify-snapshot.mjs             Periksa manifest dan seluruh berkas home/\nnode scripts/verify-snapshot.mjs --self-test Uji batas verifier dengan fixture in-memory');
+    } else if (args.length === 1 && args[0] === '--self-test') {
+      selfTest();
+    } else {
+      assert.equal(args.length, 0, 'Argumen tidak dikenal; gunakan --help');
+      const manifestPath = join(root, 'snapshot-manifest.json');
+      const stat = await lstat(manifestPath);
+      assert(stat.isFile() && !stat.isSymbolicLink(), 'Manifest harus berkas reguler, bukan symlink');
+      const manifestBytes = await readFile(manifestPath);
+      checkText(manifestBytes, 'snapshot-manifest.json');
+      const manifest = JSON.parse(manifestBytes.toString('utf8').replace(/^\uFEFF/, ''));
+      const entries = manifestEntries(manifest);
+      compare(entries, await inventory());
+      console.log(`Snapshot cocok: ${entries.size} berkas; ukuran dan SHA-256 sesuai manifest.`);
+    }
+  } catch (error) {
+    console.error(`Verifikasi gagal: ${error.message}\nPeriksa snapshot/manifest terhadap sumber tepercaya; verifier tidak memperbaiki atau menyalin berkas.`);
+    process.exitCode = 1;
   }
-} catch (error) {
-  console.error(`Verifikasi gagal: ${error.message}\nPeriksa snapshot/manifest terhadap sumber tepercaya; verifier tidak memperbaiki atau menyalin berkas.`);
-  process.exitCode = 1;
 }
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

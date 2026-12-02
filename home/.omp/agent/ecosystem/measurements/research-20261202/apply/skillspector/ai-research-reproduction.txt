@@ -1,0 +1,370 @@
+
+┌──────────────────────────────────────────────────────────────────────────────
+┐
+│ SkillSpector Security Report                                                 
+│
+└────────────────────────────────── v2.13.8 
+───────────────────────────────────┘
+
+Skill: ai-research-reproduction
+Source: C:\Users\Indrimeilla-PC\.omp\agent\skills\ai-research-reproduction
+Input origin: ai-research-reproduction
+Input type: directory
+Scanned: 2026-12-02 17:27:39 UTC
+
+
+        Risk Assessment         
+ Score           100/100        
+ Severity        CRITICAL       
+ Recommendation  DO NOT INSTALL 
+
+
+                                Components (49)                                
+┌──────────────────────────────────────────────┬──────────┬───────┬────────────
+┐
+│ File                                         │ Type     │ Lines │ Executable 
+│
+├──────────────────────────────────────────────┼──────────┼───────┼────────────
+┤
+│ LICENSE                                      │ other    │    21 │ No         
+│
+│ SKILL.md                                     │ markdown │   107 │ No         
+│
+│ _bundled/MANIFEST.json                       │ json     │   125 │ No         
+│
+│ _bundled/shared/scripts/agent_provider.py    │ python   │   114 │ Yes        
+│
+│ _bundled/shared/scripts/command_utils.py     │ python   │    90 │ Yes        
+│
+│ _bundled/shared/scripts/lessons_store.py     │ python   │   257 │ Yes        
+│
+│ _bundled/shared/scripts/model_adapter.py     │ python   │   151 │ Yes        
+│
+│ _bundled/shared/scripts/resource_monitor.py  │ python   │   214 │ Yes        
+│
+│ _bundled/shared/scripts/runtime_runner.py    │ python   │   759 │ Yes        
+│
+│ _bundled/shared/scripts/task_queue.py        │ python   │   722 │ Yes        
+│
+│ _bundled/shared/scripts/write_explore_bundl… │ python   │   779 │ Yes        
+│
+│ _bundled/shared/scripts/write_run_bundle.py  │ python   │   772 │ Yes        
+│
+│ _bundled/skills/analyze-project/scripts/ana… │ python   │   655 │ Yes        
+│
+│ _bundled/skills/env-and-assets-bootstrap/sc… │ python   │   131 │ Yes        
+│
+│ _bundled/skills/env-and-assets-bootstrap/sc… │ python   │   120 │ Yes        
+│
+│ ... and 34 more                              │          │       │            
+│
+└──────────────────────────────────────────────┴──────────┴───────┴────────────
+┘
+
+
+Issues (32)
+
+  CRITICAL: TT3 - Tainted flow: 'request' from os.getenv (line 94, 
+credential/...
+    Location: _bundled/shared/scripts/agent_provider.py:96
+    Confidence: 90%
+    Remediation: Never send credentials or environment variables over the 
+network. Use secure credential stores and avoid transmitting secrets in request
+bodies or URL...
+
+  HIGH: E2 - Env Variable Harvesting...
+    Location: _bundled/skills/run-train/scripts/run_training.py:99
+    Confidence: 80%
+    Remediation: Read only explicitly required environment variables by name. 
+Avoid enumerating or copying the full environment, and never log or transmit 
+credentials ...
+
+  HIGH: E2 - Env Variable Harvesting...
+    Location: scripts/annotate_readme.py:184
+    Confidence: 80%
+    Remediation: Read only explicitly required environment variables by name. 
+Avoid enumerating or copying the full environment, and never log or transmit 
+credentials ...
+
+  HIGH: OH1 - Unvalidated Output Injection...
+    Location: scripts/repro_job.py:190–195
+    Confidence: 95%
+    Remediation: Validate and sanitize all model output before using it in 
+downstream contexts. Use parameterized queries for SQL, shell quoting for 
+commands, and HTML...
+
+  HIGH: PE3 - Credential Access...
+    Location: scripts/run_agent.py:65
+    Confidence: 60%
+    Remediation: Remove references to credential paths. Use environment 
+variables or secrets managers. For docs, use placeholder paths (e.g., 
+/path/to/config). Never l...
+
+  HIGH: PE3 - Credential Access...
+    Location: scripts/run_agent.py:66
+    Confidence: 60%
+    Remediation: Remove references to credential paths. Use environment 
+variables or secrets managers. For docs, use placeholder paths (e.g., 
+/path/to/config). Never l...
+
+  HIGH: PE3 - Credential Access...
+    Location: scripts/run_agent.py:77
+    Confidence: 60%
+    Remediation: Remove references to credential paths. Use environment 
+variables or secrets managers. For docs, use placeholder paths (e.g., 
+/path/to/config). Never l...
+
+  HIGH: E2 - Env Variable Harvesting...
+    Location: scripts/run_agent.py:469
+    Confidence: 70%
+    Remediation: Read only explicitly required environment variables by name. 
+Avoid enumerating or copying the full environment, and never log or transmit 
+credentials ...
+
+  MEDIUM: LP3 - Skill declares no tool scope ('permissions' or 'allowed-tool...
+    Location: SKILL.md:1
+    Confidence: 70%
+    Remediation: Clarify the skill's intended tool scope and review how the 
+host
+runtime enforces it; runtime permissions are unknown unless separately 
+verified.
+For C...
+
+  MEDIUM: AST4 - subprocess module call...
+    Location: _bundled/shared/scripts/resource_monitor.py:148–160
+    Confidence: 70%
+    Remediation: Use subprocess.run() with shell=False and an explicit argument
+list. Validate all inputs and avoid passing user-controlled data to 
+commands....
+
+  MEDIUM: AST4 - subprocess module call...
+    Location: _bundled/shared/scripts/runtime_runner.py:305–311
+    Confidence: 70%
+    Remediation: Use subprocess.run() with shell=False and an explicit argument
+list. Validate all inputs and avoid passing user-controlled data to 
+commands....
+
+  MEDIUM: AST4 - subprocess module call...
+    Location: _bundled/shared/scripts/runtime_runner.py:527–539
+    Confidence: 70%
+    Remediation: Use subprocess.run() with shell=False and an explicit argument
+list. Validate all inputs and avoid passing user-controlled data to 
+commands....
+
+  MEDIUM: EA4 - Unbounded Resource Access...
+    Location: _bundled/shared/scripts/task_queue.py:632
+    Confidence: 75%
+    Remediation: Set explicit rate limits, timeouts, and resource quotas for 
+API
+calls, file operations, and compute. Implement circuit breakers for runaway 
+loops....
+
+  MEDIUM: AST3 - Dynamic import via __import__()...
+    Location: _bundled/skills/minimal-run-and-audit/scripts/write_outputs.py:20
+    Confidence: 75%
+    Remediation: Use standard import statements instead of __import__(). If 
+dynamic loading is needed, use importlib with an allowlist of permitted 
+modules....
+
+  MEDIUM: AST3 - Dynamic import via __import__()...
+    Location: _bundled/skills/run-train/scripts/write_outputs.py:20
+    Confidence: 75%
+    Remediation: Use standard import statements instead of __import__(). If 
+dynamic loading is needed, use importlib with an allowlist of permitted 
+modules....
+
+  MEDIUM: AST3 - Dynamic import via __import__()...
+    Location: scripts/orchestrate_repro.py:50
+    Confidence: 75%
+    Remediation: Use standard import statements instead of __import__(). If 
+dynamic loading is needed, use importlib with an allowlist of permitted 
+modules....
+
+  MEDIUM: AST3 - Dynamic import via __import__()...
+    Location: _bundled/skills/minimal-run-and-audit/scripts/write_outputs.py:21
+    Confidence: 75%
+    Remediation: Use standard import statements instead of __import__(). If 
+dynamic loading is needed, use importlib with an allowlist of permitted 
+modules....
+
+  MEDIUM: AST3 - Dynamic import via __import__()...
+    Location: _bundled/skills/run-train/scripts/write_outputs.py:21
+    Confidence: 75%
+    Remediation: Use standard import statements instead of __import__(). If 
+dynamic loading is needed, use importlib with an allowlist of permitted 
+modules....
+
+  MEDIUM: AST3 - Dynamic import via __import__()...
+    Location: scripts/orchestrate_repro.py:52
+    Confidence: 75%
+    Remediation: Use standard import statements instead of __import__(). If 
+dynamic loading is needed, use importlib with an allowlist of permitted 
+modules....
+
+  MEDIUM: AST4 - subprocess module call...
+    Location: _bundled/skills/run-train/scripts/run_training.py:120–127
+    Confidence: 70%
+    Remediation: Use subprocess.run() with shell=False and an explicit argument
+list. Validate all inputs and avoid passing user-controlled data to 
+commands....
+
+  MEDIUM: AST3 - Dynamic import via __import__()...
+    Location: scripts/doctor.py:49
+    Confidence: 75%
+    Remediation: Use standard import statements instead of __import__(). If 
+dynamic loading is needed, use importlib with an allowlist of permitted 
+modules....
+
+  MEDIUM: AST4 - subprocess module call...
+    Location: scripts/orchestrate_repro.py:107–114
+    Confidence: 70%
+    Remediation: Use subprocess.run() with shell=False and an explicit argument
+list. Validate all inputs and avoid passing user-controlled data to 
+commands....
+
+  MEDIUM: AST4 - subprocess module call...
+    Location: scripts/orchestrate_repro.py:125–135
+    Confidence: 70%
+    Remediation: Use subprocess.run() with shell=False and an explicit argument
+list. Validate all inputs and avoid passing user-controlled data to 
+commands....
+
+  MEDIUM: AST4 - subprocess module call...
+    Location: scripts/orchestrate_repro.py:206–210
+    Confidence: 70%
+    Remediation: Use subprocess.run() with shell=False and an explicit argument
+list. Validate all inputs and avoid passing user-controlled data to 
+commands....
+
+  MEDIUM: AST4 - subprocess module call...
+    Location: scripts/orchestrate_repro.py:211–215
+    Confidence: 70%
+    Remediation: Use subprocess.run() with shell=False and an explicit argument
+list. Validate all inputs and avoid passing user-controlled data to 
+commands....
+
+  MEDIUM: AST4 - subprocess module call...
+    Location: scripts/repro_job.py:190–195
+    Confidence: 70%
+    Remediation: Use subprocess.run() with shell=False and an explicit argument
+list. Validate all inputs and avoid passing user-controlled data to 
+commands....
+
+  MEDIUM: AST4 - subprocess module call...
+    Location: scripts/repro_job.py:219–220
+    Confidence: 70%
+    Remediation: Use subprocess.run() with shell=False and an explicit argument
+list. Validate all inputs and avoid passing user-controlled data to 
+commands....
+
+  MEDIUM: AST4 - subprocess module call...
+    Location: scripts/repro_job.py:254–255
+    Confidence: 70%
+    Remediation: Use subprocess.run() with shell=False and an explicit argument
+list. Validate all inputs and avoid passing user-controlled data to 
+commands....
+
+  MEDIUM: EA1 - Unrestricted Tool Access...
+    Location: scripts/run_agent.py:34
+    Confidence: 80%
+    Remediation: Restrict tool access to only the tools required for the 
+skill's
+stated purpose. Use an explicit allowlist rather than granting blanket 
+access....
+
+  MEDIUM: AST4 - subprocess module call...
+    Location: scripts/run_agent.py:72
+    Confidence: 70%
+    Remediation: Use subprocess.run() with shell=False and an explicit argument
+list. Validate all inputs and avoid passing user-controlled data to 
+commands....
+
+  LOW: E2 - Environment Pass-Through to Child Process...
+    Location: scripts/repro_job.py:185
+    Confidence: 20%
+    Remediation: Read only explicitly required environment variables by name. 
+Avoid enumerating or copying the full environment, and never log or transmit 
+credentials ...
+
+  LOW: E2 - Environment Pass-Through to Child Process...
+    Location: scripts/repro_job.py:251
+    Confidence: 20%
+    Remediation: Read only explicitly required environment variables by name. 
+Avoid enumerating or copying the full environment, and never log or transmit 
+credentials ...
+
+
+       Inspection Completeness       
+ Execution             successful    
+ Status                partial       
+ Dependency contents   not_requested 
+ Coverage              95.9%         
+ Fully inspected       47            
+ Partially inspected   2             
+ Entirely uninspected  0             
+Ledger exceptions
+  - reference_missing SKILL.md:75-75: A local path-like reference does not 
+match
+any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:95-95: A local path-like reference does not 
+match
+any bundled artifact, such as a file the skill writes at runtime.
+  - reference_missing SKILL.md:97-97: A local path-like reference does not 
+match
+any bundled artifact, such as a file the skill writes at runtime.
+  - obfuscated_instruction_text 
+_bundled/skills/analyze-project/scripts/analyze_project.py: Obfuscated 
+instruction text could not be fully evaluated by the deterministic layer.
+  - runtime_limit scripts/orchestrate_repro.py: Inspection reached its 
+configured runtime limit. Measurements: seconds: observed 0.25, limit 0.25.
+Analyzer statuses
+  - completed artifact_integrity: 
+  - completed behavioral_ast: 
+  - completed behavioral_taint_tracking: 
+  - no_applicable_files bundled_execution_surface: No files matched this 
+analyzer's applicability contract.
+  - completed mcp_least_privilege: 
+  - completed mcp_rug_pull: 
+  - completed mcp_tool_poisoning: 
+  - disabled_by_configuration meta_analyzer: Analyzer was disabled by the 
+requested configuration.
+  - disabled_by_configuration semantic_developer_intent: Analyzer was disabled 
+by the requested configuration.
+  - disabled_by_configuration semantic_quality_policy: Analyzer was disabled by
+the requested configuration.
+  - disabled_by_configuration semantic_security_discovery: Analyzer was 
+disabled
+by the requested configuration.
+  - degraded static_patterns_agent_snooping: 
+  - degraded static_patterns_anti_refusal: 
+  - degraded static_patterns_data_exfiltration: 
+  - degraded static_patterns_deserialization: 
+  - degraded static_patterns_excessive_agency: 
+  - degraded static_patterns_harmful_content: 
+  - degraded static_patterns_memory_poisoning: 
+  - completed static_patterns_output_handling: 
+  - degraded static_patterns_privilege_escalation: 
+  - degraded static_patterns_prompt_injection: 
+  - degraded static_patterns_rogue_agent: 
+  - degraded static_patterns_ssrf: 
+  - degraded static_patterns_supply_chain: 
+  - degraded static_patterns_system_prompt_leakage: 
+  - degraded static_patterns_tool_misuse: 
+  - completed static_yara: 
+Limitations
+  - Analyzer static_patterns_agent_snooping status: degraded.
+  - Analyzer static_patterns_anti_refusal status: degraded.
+  - Analyzer static_patterns_data_exfiltration status: degraded.
+  - Analyzer static_patterns_deserialization status: degraded.
+  - Analyzer static_patterns_excessive_agency status: degraded.
+  - Analyzer static_patterns_harmful_content status: degraded.
+  - Analyzer static_patterns_memory_poisoning status: degraded.
+  - Analyzer static_patterns_privilege_escalation status: degraded.
+  - Analyzer static_patterns_prompt_injection status: degraded.
+  - Analyzer static_patterns_rogue_agent status: degraded.
+  - Analyzer static_patterns_ssrf status: degraded.
+  - Analyzer static_patterns_supply_chain status: degraded.
+  - Analyzer static_patterns_system_prompt_leakage status: degraded.
+  - Analyzer static_patterns_tool_misuse status: degraded.
+Executable scripts: Yes
+

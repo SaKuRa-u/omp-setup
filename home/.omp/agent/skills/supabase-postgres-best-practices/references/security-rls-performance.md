@@ -5,9 +5,6 @@ impactDescription: 5-10x faster RLS queries with proper patterns
 tags: rls, performance, security, optimization
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Optimize RLS Policies for Performance
 
 Poorly written RLS policies can cause severe performance issues. Use subqueries and indexes strategically.
@@ -64,6 +61,3 @@ create index orders_user_id_idx on orders (user_id);
 ```
 
 Reference: [RLS Performance](https://supabase.com/docs/guides/database/postgres/row-level-security#rls-performance-recommendations)
-
-
-**OMP correction/caveat:** SECURITY DEFINER uses owner privileges; RLS bypass depends on ownership, FORCE RLS and BYPASSRLS. The shown revocation also removes EXECUTE from authenticated callers, so the policy may fail: deliberately grant only required helper execution to the intended policy role after reviewing the private schema and threat model. A helper correlated on team_id can execute per distinct row value; wrapping it in SELECT does not guarantee one execution per statement.

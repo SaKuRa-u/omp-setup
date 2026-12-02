@@ -5,9 +5,6 @@ impactDescription: Handle 10-100x more concurrent users
 tags: connection-pooling, pgbouncer, performance, scalability
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Use Connection Pooling for All Applications
 
 Postgres connections are expensive (1-3MB RAM each). Without pooling, applications exhaust connections under load.
@@ -42,6 +39,3 @@ Pool modes:
 - **Session mode**: connection held for entire session (needed for prepared statements, temp tables)
 
 Reference: [Connection Pooling](https://supabase.com/docs/guides/database/connecting-to-postgres#connection-pooler)
-
-
-**OMP correction/caveat:** The CPU/spindle formula and memory figures are starting illustrations, not capacity guarantees. Modern pooler support for prepared statements varies by version and configuration; choose pooling mode from actual session feature requirements.

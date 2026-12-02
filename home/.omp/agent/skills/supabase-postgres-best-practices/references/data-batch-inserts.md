@@ -5,9 +5,6 @@ impactDescription: 10-50x faster bulk inserts
 tags: batch, insert, bulk, performance, copy
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Batch INSERT Statements for Bulk Data
 
 Individual INSERT statements have high overhead. Batch multiple rows in single statements or use COPY.
@@ -55,6 +52,3 @@ copy events (user_id, action) from stdin with (format csv);
 ```
 
 Reference: [COPY](https://www.postgresql.org/docs/current/sql-copy.html)
-
-
-**OMP correction/caveat:** COPY FROM a path reads on the database SERVER, not the Windows client. For an approved local client file use an existing driver streaming facility or explicitly approved psql client-side copy; validate actual quoted Windows paths, permissions, encoding and target. Do not treat /path/to/data.csv as a local path.

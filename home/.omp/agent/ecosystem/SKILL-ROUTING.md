@@ -1,5 +1,41 @@
 # Katalog routing seluruh skill OMP
 
+## Pipeline proyek — 3 Desember 2026 (berlaku untuk proyek app/full stack)
+
+Disetujui pengguna (ACC 2 Desember, riset [REPORT.md](measurements/research-20261202/REPORT.md) §2). Menggantikan alur lama "5 file .md global → Figma → prototipe HTML → FE → BE → integrasi → e2e". Setiap fase punya exit gate yang bisa gagal; fase tidak dianggap selesai tanpa bukti gate. Proyek kecil boleh menggabung fase, bukan melewati gate.
+
+| Fase | Artefak | Lead → support | Exit gate |
+|---|---|---|---|
+| 0 Setup | `AGENTS.md` ≤200 baris (hanya yang tidak terlihat di repo), constitution (stack + aturan keamanan), ADR | Spec Kit `constitution` → `documentation-and-adrs`, `context-engineering` | Perintah di AGENTS.md jalan |
+| 1 Spec fitur | `specs/<fitur>/spec.md`: why, acceptance criteria, abuse case; stub test e2e dari acceptance | `brainstorming` → `grilling`; Spec Kit `specify` | Tiap requirement punya kriteria teruji; pengguna sign-off |
+| 2 Design system | Figma Variables → `tokens.json` (DTCG) → CSS vars/Tailwind theme; `DESIGN.md` (aturan + larangan); brief 3–5 referensi dari taste pack | `frontend-design` (greenfield) / `impeccable` (existing) → FigCraft, taste pack, `better-colors`, `better-typography` | Token ter-build; lint nol hex/px mentah |
+| 3 Layar + library | Frame → daftar komponen; **shortlist library tertulis di plan** | `frontend-design`/`design-taste-frontend` → `pick-ui-library` (wajib), `taste-pack/libraries.md`, shadcn MCP, Context7 | Tiap frame menyebut komponen + library terpilih atau alasan CSS biasa cukup |
+| 4 Plan | `plan.md`, threat model, data model, OpenAPI/TypeSpec | Spec Kit `plan`/`writing-plans` → `agency-security-architect`, `api-and-interface-design`, `supabase-postgres-best-practices` | OpenAPI lint lulus; checklist keamanan lengkap |
+| 5 Tasks | `tasks.md`, task 2–5 menit dengan file + check | `writing-plans`, Spec Kit `tasks` | Tiap task punya check pass/fail |
+| 6 UI di stack nyata | Route/story memakai token; hero/area kunci 3 varian lalu pilih | `prototype` → `animate`, `choreograph`, `gsap-*`/`motion`, `apple-design`, `better-*` | Typecheck, lint, axe; **gate render** `taste-pack/gates.md` (screenshot 375/768/1440 via Chrome DevTools MCP, pusat ikon, clipping hero) |
+| 7 API dari kontrak | Handler + contract test | `test-driven-development` → `agency-api-tester`, Better Auth/Supabase skill | Contract test hijau; tanpa drift OpenAPI |
+| 8 Integrasi + E2E | Client tergenerasi; flow Playwright; `toHaveScreenshot` vs ekspor Figma | `e2e` → `webapp-testing`, Chrome DevTools MCP, `fix-layout-shift` | E2E hijau; diff visual dalam threshold |
+| 9 Review + rilis | PR, scanner, catatan selera | `ponytail-review` → `differential-review`, `security-audit` + Trivy/osv-scanner/zizmor/gitleaks, agen `design-critic`, `learn-taste` | Reviewer tanpa gap spec; scanner bersih; koreksi desain tercatat di `taste-pack/corrections.md` |
+
+Aturan tambahan: prototipe HTML/CSS/JS terpisah tidak dipakai lagi (prototipe di route terisolasi stack nyata). Review UI berbasis kode saja tidak cukup; temuan visual wajib dari render. Agen **menawarkan** library di fase 3 tanpa menunggu pengguna menyarankan, tetapi instalasi dependency proyek tetap dinyatakan di plan sebelum dijalankan.
+
+### Pointer tambahan 3 Desember (otomatis menurut scope)
+
+- **Taste pack** `ecosystem/taste-pack/`: sebelum membangun UI baru baca `principles.md` + `anti-patterns.md` dan isi brief di `refs/`; sebelum menyatakan UI selesai jalankan `gates.md`. Jangan menyalin kode/copy/logo/font/aset berbayar dari sumber di `sources.md`.
+- `pick-ui-library` (flag manual vendor, dibaca lewat pointer ini): wajib sebelum membangun toast, menu, drawer, command palette, chart, DnD, list panjang, OTP, atau efek hero; gabung dengan `taste-pack/libraries.md`; tulis pilihan di plan.
+- `prototype` (flag manual vendor): hero/komponen yang arahnya belum jelas → 3–5 varian di route terisolasi; berhenti untuk pilihan pengguna.
+- `learn-taste` (flag manual vendor): saat pengguna mengoreksi desain → usulkan aturan, tulis hanya yang disetujui ke `DESIGN.md` proyek dan `taste-pack/corrections.md`.
+- `fix-layout-shift`: CLS/lompatan layout; hanya `run` dan `compare`, **jangan** `login`. Butuh `playwright-core` (pin versi, bukan `npx playwright-core` tanpa versi) + Chrome (+ ffmpeg untuk compare) di proyek.
+- `apple-design`: support untuk spring, gesture, sheet, material; bukan arah visual default.
+- **MCP**: `chrome-devtools` = render, console, network, trace, a11y (gate render); `shadcn` = cari/pasang dari registry (React Bits, Arc UI free, Magic UI); `terraform` = docs registry/provider/modul (tulis mati); `grafana` disabled sampai Grafana ada (`--disable-write`); `better-auth` docs; `huggingface`, `openalex`, `uberdesigner` login OAuth saat pertama dipakai (uberdesigner akun gratis = pemakaian pribadi). REA disabled global; aktifkan per proyek dengan `runtime/rea-project-mcp.json` → `.omp/mcp.json`.
+- **Auth**: proyek dengan `better-auth` di manifest → lead `better-auth-best-practices`; support `create-auth`, `better-auth-security-best-practices`, `email-and-password-best-practices`, `organization-best-practices`, `two-factor-authentication-best-practices`, `agency-identity-access-engineer`. Ganti `npx auth@latest` vendor dengan versi terpin.
+- **Supabase**: lead `supabase`, support `supabase-postgres-best-practices`; lewati alur feedback vendor. Jangan membuat `.mcp.json` Supabase atau menjalankan `supabase login` tanpa persetujuan (MCP Supabase belum disetujui global; bila dipakai: read-only, project-scoped, token scoped, bukan produksi).
+- **Keamanan**: `security-audit` (cloudflare @c1c8a8c) tetap lead; mode audit penuh hanya atas permintaan (mahal, banyak subagen). Pemindaian repo: Trivy (IaC/image/secret/SBOM), osv-scanner (dependency), gitleaks (secret), zizmor (GitHub Actions). Skill pihak ketiga: `skillspector scan <dir> --no-llm` + `check-skills` sebelum instal.
+- **Belajar**: `socratic-tutor` hanya saat pengguna minta diajari/dikuis.
+- **Reproduksi paper**: `ai-research-reproduction` hanya di clone khusus, `RIGORPILOT_LESSONS=0`, `--plan-only` sebelum `--run-selected`, dari shell tanpa secret; jangan `run_agent.py`.
+- **Agen & command**: agen `design-critic` (read-only, menilai render) dan `researcher` (read/web, sitasi); command `/ui-audit`, `/thesis-check`, `/infra-plan` (tanpa apply), `/cv-review`.
+- **LSP**: typescript, tailwind, astro, yaml, docker, terraform-ls, gopls aktif lewat PATH; rust-analyzer ditunda sampai Rust dipakai.
+
 ## Tim skill — 2 Desember 2026 (berlaku, menang atas bagian lama di bawah)
 
 Hasil audit mandiri 199 skill: [laporan per skill](measurements/omp-audit-20261202/SKILL-AUDIT.md), [proposal yang disetujui](measurements/omp-audit-20261202/PROPOSAL-FINAL.md). Satu lead per tahap memutuskan; support menyumbang lensa. Konflik: brief pengguna → konvensi proyek → permission gate → lead → support. Semua skill otomatis menurut scope; pengguna tidak memanggil skill manual.

@@ -5,9 +5,6 @@ impactDescription: Consistent O(1) performance regardless of page depth
 tags: pagination, cursor, keyset, offset, performance
 ---
 
-> OMP adaptation: read SKILL.md operating boundaries before applying this illustrative rule. Exact-target approval is required for mutations/network/database execution; dependencies are not installed automatically. Upstream performance figures are not locally verified.
-
-
 ## Use Cursor-Based Pagination Instead of OFFSET
 
 OFFSET-based pagination scans all skipped rows, getting slower on deeper pages. Cursor pagination is O(1).
@@ -51,6 +48,3 @@ limit 20;
 ```
 
 Reference: [Pagination](https://supabase.com/docs/guides/database/pagination)
-
-
-**OMP correction/caveat:** Keyset pagination avoids scanning a growing offset; cost is generally index lookup plus page retrieval, not literal O(1). Require stable unique ordering, matching index and defined null/tie handling.
