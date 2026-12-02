@@ -34,6 +34,7 @@ Setelah itu, langkah pribadi yang tidak bisa diotomasi:
 | `snapshot-manifest.json` | Ukuran + SHA-256 tiap file, pengecualian, redaksi, versi, riwayat |
 | `docs/WORKFLOW.md` | Cara kerja pipeline proyek (spec → desain → plan/kontrak → build → e2e) |
 | `docs/HISTORY.md` | Riwayat snapshot dan keputusan sebelumnya |
+| `HANDOFF/environment-revisions.md` | Upgrade instalasi lama ke versi ini dengan model ChatGPT (OpenAI), tanpa integrasi pribadi pemilik |
 
 Sumber kebenaran di dalam payload: [ACTIVE.md](home/.omp/agent/ecosystem/ACTIVE.md) (versi aktif), [SKILL-ROUTING.md](home/.omp/agent/ecosystem/SKILL-ROUTING.md) (tim skill + pipeline), [AGENTS.md global](home/.omp/agent/AGENTS.md) (aturan), [taste pack](home/.omp/agent/ecosystem/taste-pack/) (selera UI anti-AI-slop).
 

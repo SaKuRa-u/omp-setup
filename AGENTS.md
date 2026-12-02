@@ -10,6 +10,7 @@ This repo is the snapshot and restore kit for one user's global OMP (oh-my-pi) e
 - `scripts/verify-snapshot.mjs` — offline integrity check of `home/` against the manifest.
 - `scripts/restore.mjs` — restore onto a machine (dry run by default).
 - `scripts/snapshot.mjs` — refresh `home/` + manifest from the live host.
+- `HANDOFF/environment-revisions.md` — upgrading an older install on OpenAI (ChatGPT) models: detect, plan, overlay, verify.
 - Inside the payload, the environment's own sources of truth: `home/.omp/agent/AGENTS.md` (global rules), `ecosystem/ACTIVE.md` (active versions), `ecosystem/SKILL-ROUTING.md` (skill teams + project pipeline).
 
 ## Restore onto a new device
