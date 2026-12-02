@@ -1,47 +1,16 @@
 # Panduan OMP: proyek baru dan repository existing
 
-Audit fondasi: 15 Oktober 2026; perluasan domain/REA: 18 Oktober; review/keamanan: 19 Oktober. Penerapan proposal skill/MCP: 20 Oktober; snapshot historis ada di `measurements/upgrade-20261020-acceptance.json`. Routing ide/workflow diperbarui 21 Oktober melalui instruksi lokal OMP, tanpa upgrade host, skill vendor, atau MCP; bukti awal di `measurements/workflow-routing-20261021.json`, hasil acceptance lanjutan di `measurements/workflow-routing-20261021-resume.json`.
+## Status terkini — 2 Desember 2026
 
-### Pembaruan routing global 31 Oktober 2026
+- **Model:** ekosistem Claude. Sesi utama Opus 5.5; subagen umum Sonnet 5.5; tugas mekanis Haiku 5.5; analisis berat dan Plan Opus 5.5 high (agen `deep-analyst`). Jalur Codex/OpenAI dihapus.
+- **Versi aktif** semua tool, MCP, dan paket skill: [ACTIVE.md](ACTIVE.md). Angka versi di bagian lain panduan ini historis.
+- **Pemilihan skill:** otomatis menurut scope tugas; Anda tidak perlu memanggil skill. Satu lead per tahap, beberapa support sebagai lensa: tabel lengkap di [SKILL-ROUTING.md](SKILL-ROUTING.md) bagian "Tim skill". Hanya `setup-matt-pocock-skills` dan `i-have-adhd` yang tetap manual.
+- **Aturan agen:** `~/.omp/agent/AGENTS.md` (inti ringkas) dan [POLICY-DOMAINS.md](POLICY-DOMAINS.md) (aturan domain terperinci).
+- **Setelah OMP auto-update:** `node ~/.omp/agent/ecosystem/runtime/post-update-check.mjs` memeriksa jumlah skill dan keempat MCP terhadap baseline.
+- **Memory:** daftar ID fakta yang ditulis lewat wrapper: `bun ~/.omp/agent/ecosystem/runtime/memory.ts ids`.
+- **Bukti audit dan pembaruan:** `measurements/omp-audit-20261202/` (audit 199 skill, proposal, hasil eksekusi per slice); cadangan di `backups/omp-audit-20261202/`.
 
-Enam skill selektif ditambahkan khusus OMP default-profile: `gsap-core`, `gsap-timeline`, `gsap-react`, `motion`, `domain-modeling`, dan `to-questionnaire`. Ini panduan original terpin, bukan pemasangan library aplikasi, plugin GSAP/ScrollTrigger, Motion MCP atau whole-pack installer. Semua katalog lama ditinjau terhadap owner/tahap, trigger dan near-miss; pasangan kasus tetap di `runtime/skill-routing-cases.json` dan [SKILL-ROUTING.md](SKILL-ROUTING.md).
-
-Urutan pemilihan global memakai intent aktual → tahap/artefak/stack terbukti → persetujuan sebelumnya → satu owner dan support relevan. Kutipan/kode/log/related-skill names bukan invocation atau daftar skill terpasang. Review bahasa alami memakai Ponytail, `/review` eksplisit tetap native, Spec/Standards memakai code-review; tidak ada reviewer atau pipeline akademik otomatis kedua. Scope yang sudah disetujui dilanjutkan tanpa intake/konfirmasi identik.
-
-| Kebutuhan | Pilihan dan batas |
-|---|---|
-| GSAP tween; sequence; lifecycle React | `gsap-core`; `gsap-timeline`; `gsap-react` sesuai subtask. React harus terbukti, versi/SSR diperiksa; contextSafe bukan pembatal async/listener/timer/fetch. |
-| Best-practices Motion/plain CSS | `motion`, fallback resmi self-contained tanpa MCP; fitur search/generation/editor/audit yang perlu server tidak tersedia. Tidak menjalankan motion-ai installer, premium/gated resources atau audit proaktif. |
-| Terminologi, relasi/batas domain, ADR | `domain-modeling` otomatis saat relevan; ikuti glossary/ADR existing, read-only tidak menulis, jangan memaksakan GLOSSARY.md atau rename. |
-| Menyiapkan kuesioner | `to-questionnaire` hanya permintaan nyata menyusun kuesioner atau invocation eksplisit; hidden sesuai frontmatter vendor, bukan intake otomatis setiap ide/grilling. |
-
-Impeccable tetap pemilik arah/thesis/token motion, Emil/animate mendukung keputusan craft, GSAP/Motion hanya mekanisme terpilih. Prefer CSS/native yang sudah cukup, reuse stack existing, hormati reduced-motion dan cleanup. Jangan migrasi library atau memasang dependency karena skill dipilih. Referensi ScrollTrigger/plugin/skill lain yang belum terpasang hanya ditelusuri melalui docs resmi/Context7 on-demand bila diperlukan; tidak dibuat alias/URI tiruan. Persetujuan skill bukan izin survei, menulis dokumen di scope read-only, provider, cloud, secret, hook atau layanan baru.
-
-Sumber/pin/lisensi, hash vendor, hasil discovery/verifikasi aktual dan batasnya dicatat di `measurements/skills-routing-20261031.json`; backup empat file routing mempertahankan path asal di `backups/skills-routing-20261031/`. Helper `check-skill-routing.mjs` tetap memeriksa runtime native tanpa inferensi model/MCP/aplikasi. Kasus klasifikasi hanya fixture sampai benar-benar dieksersis; bukti lama tidak dihitung sebagai pass baru. Mulai sesi baru; tidak ada jaminan hot reload atau kesetaraan routing seluruh model/paraphrase.
-
-### Pembaruan routing global 24 Oktober 2026 (snapshot historis)
-
-Sebelas skill tambahan yang disetujui dipasang dari sumber asli terpin: `animate`, `animation-performance`, `find-animation-opportunities`, `emil-design-eng`, `review-animations`, `improve-animations`, `animation-vocabulary`, `break-ui`, `mobile-native`, `fixing-accessibility`, dan `vercel-composition-patterns`. `web-design-guidelines` serta `fixing-metadata` sudah dipasang pada tahap sebelumnya. Impeccable tetap pemilik arah/desain; skill tambahan hanya pendukung tugas yang relevan, bukan paket pipeline otomatis.
-
-Audit mencakup seluruh katalog aktif, bukan hanya tambahan UI. Katalog dan contoh positif/near-miss setiap skill ada di [SKILL-ROUTING.md](SKILL-ROUTING.md); root `~/.omp/agent/AGENTS.md` tetap otoritas routing dan izin. Review kualitas, `/review` eksplisit, Spec/Standards, delegasi native/Orca, jenis test/provider/infrastruktur, sitasi standalone, feedback reviewer akademik, screening protocol-only, dan checkpoint hasil baru dibedakan secara eksplisit.
-
-Salinan Impeccable berbeda yang ditemukan sebagai `claude/impeccable` dikecualikan hanya di konfigurasi OMP, bersama pengecualian `agents/impeccable` yang sudah ada. Salinan host lain dan vendor skill lama tidak dipatch. `grill-me` serta `review-animations` tetap explicit-only pada discovery native; nama skill dalam kutipan/kode/log bukan invocation.
-
-Verifikasi lokal dapat dijalankan dengan `bun ~/.omp/agent/ecosystem/runtime/check-skill-routing.mjs <root-proyek>`; helper memakai runtime OMP asli untuk discovery, slash commands, resolusi URI, dan pemuatan prompt. Helper tidak meminta inferensi model atau menjalankan aplikasi/vendor script/MCP. Kasus klasifikasi sintetis terpisah, hasil aktual, batas bukti, pin/hash dan rollback dicatat di `measurements/routing-global-20261024.json` dan `backups/routing-global-20261024/`. Mulai sesi baru; tidak ada janji hot reload, enforcement OS, atau ketepatan seluruh paraphrase.
-
-Bagian status bertanggal di bawah adalah snapshot historis, bukan jumlah katalog terkini.
-
-### Status global setelah penerapan proposal 20 Oktober (snapshot historis)
-
-- **Scope:** pengguna OMP default-profile, lintas repository dan sesi baru. Tidak mengubah konfigurasi host lain, akun OS lain, named profiles, atau project override.
-- **Impeccable:** distribusi OMP asli 4.6.0 terpin di `~/.omp/agent/skills/impeccable`, 57 file vendor ditambah lisensi. Salinan bersama 4.5.2 tetap ada untuk host lain; alias `agents/impeccable` dikecualikan di OMP. Baca `IMPECCABLE-OMP.md`: manual-context/gate existing tetap berlaku; engine, detector, hooks, pin/unpin dan live tidak diaktifkan.
-- **Context7:** MCP resmi 4.4.4 memakai runtime/lock terisolasi `runtime/context7/4.4.4/`, tetap melalui launcher DPAPI existing dan hanya satu route aktif. Runtime 4.4.1 disimpan sebagai rollback, bukan server kedua.
-- **Dipertahankan:** 44 skill keluarga stabil tidak mempunyai perubahan artefak terpilih yang memberi manfaat upgrade; empat host/discovery skill ditelusuri ke source atau manifest distribusi aktual. REA 6.5.0/skill 42 tetap karena 6.7.0 memerlukan migrasi kontrak Evidence/caller, bukan penggantian otomatis.
-- **Semgrep:** tetap 1.181.0 dengan tiga tool lokal. AST kini sudah dieksersis; rule sintetis menandai hanya `unsafe.py` baris 2, tidak `safe.py`. Warning dependency tetap ditampilkan; jangan override pin `mcp==1.29.0` atau mengaktifkan HTTP untuk menghilangkannya. Advisory stateful-HTTP MCP yang ditinjau secara eksplisit tidak mencakup stdio.
-- **Bukti:** dua cwd masing-masing menemukan 52 skill dan tiga MCP; delapan sesi model sintetis sebelum STOP lulus owner/negative/collision yang diuji, termasuk satu core Ponytail dan alias RPC/headless. Tidak diulang setelah lanjut. Tambahan tanpa inferensi: 18 tes adapter Ponytail, 36 safeguard offline melalui Bun, Context7 public resolve/query/missing/invalid/timeout, serta REA open/inventory/close pada ZIP inert.
-- **Batas:** belum ada aplikasi terpilih untuk acceptance UI/a11y nyata. Figma/Storybook/shadcn/axe tetap kondisional per aplikasi. Full Cloudflare audit tetap terblokir oleh target/scope/budget serta kontrak sandbox/validator/promotion; tidak diganti review parsial. Source acquisition awal find-skills/webapp-testing dan lisensi skill Orca standalone tidak ditebak.
-
-**Rollback terpilih:** backup di `backups/upgrade-20261019/`. Untuk Context7, pulihkan `mcp/context7.ts` dan `mcp/context7-docs-SKILL.md` ke lokasi asalnya; registrasi dan DPAPI tidak berubah, handshake runtime 4.4.1 telah diuji. Untuk Impeccable, pulihkan routing/config terpilih dan pindahkan hanya direktori kandidat OMP keluar root discovery. Pergantian discovery 4.6.0 → shared 4.5.2 → 4.6.0 telah diuji dan kandidat dipulihkan. Jangan menjalankan cleanup global vendor atau menghapus credentials/data. Mulai sesi baru setelah cutover/rollback; salinan server yang sudah berjalan tidak dijanjikan hot-reload.
+Riwayat sebelum 2 Desember (routing 21/24/31 Oktober, status 20 Oktober) ada di versi cadangan `backups/omp-audit-20261202/PANDUAN-PROYEK-OMP.md`.
 
 ## 1. Yang otomatis dan yang perlu diminta
 
@@ -51,14 +20,14 @@ Anda cukup membuka OMP pada root proyek dan memberi tugas. Skills global tidak p
 |---|---|
 | Konfigurasi dan metadata skills | Dimuat saat startup. Isi skill dibaca ketika relevan. |
 | Pemilihan skill | Agen memilih skill yang relevan tanpa menunggu slash command; bukan semua pipeline dijalankan untuk setiap tugas. |
-| Ide/proposal baru | Otomatis membaca `grilling`, tanpa slash command; kedalaman mengikuti risiko, fakta diperiksa sebelum pertanyaan keputusan. |
+| Ide/proposal baru | Otomatis: `brainstorming` saat ide masih terbuka, lalu `grilling` menguji keputusan dan memegang satu checkpoint konfirmasi; fakta diperiksa sebelum bertanya. |
 | Ponytail | Ekstensi resmi OMP menginjeksi aturan setiap turn, default `full`; review/audit kualitas dipilih sesuai tugas. |
 | Keamanan | Skill Cloudflare asli otomatis dibaca sebagai guidance saat relevan; audit penuh tetap memerlukan scope, budget, dan lingkungan yang memenuhi kontrak upstream. |
 | Semgrep MCP | Tiga tool lokal tersedia ketika pemeriksaan statis terfokus menambah bukti; tidak ada scan otomatis pada setiap edit. |
 | Context7 MCP | Tersedia melalui konfigurasi startup. Dokumentasi dicari ketika diperlukan, bukan pada setiap prompt. |
 | Gate Impeccable | Wajib diperiksa oleh agen pada awal pekerjaan UI di proyek terpilih. Ini workflow, bukan hook pembukaan folder. |
 | Tests, build, browser, review | Dijalankan sesuai tugas dan izin, bukan sekadar karena repo dibuka. |
-| Memory cloud | Capture/recall melalui wrapper dan allowlist proyek. Tidak menyimpan seluruh percakapan otomatis. |
+| Memory cloud | Supermemory lewat wrapper (semua proyek, standing consent). Hanya fakta tahan lama/preferensi eksplisit; tidak menyimpan percakapan. Fakta usang dikoreksi saat environment berubah. |
 
 **Bedakan tempat mengetik:**
 - Blok `powershell`: jalankan pada terminal PowerShell.
@@ -244,9 +213,9 @@ Laporan: `Onboarding/RISET-EFISIENSI-TOKEN-RTK-HEADROOM.md`. Bukti: `ecosystem/m
 
 ### 1.6 Publish or Perish: pencarian dan sitasi gratis
 
-MCP lokal `publish_or_perish` ditambahkan untuk OMP default-profile. Konektor OMP 1.0.0 menggunakan CLI Harzing asli **8.19.5300**, bukan MCP resmi Harzing atau pengganti aplikasi PoP. Signature `pop8query.exe` valid dari Tarma Software Research Ltd dan hash diperiksa saat startup. Instalasi/data GUI existing tidak dipakai sebagai penyimpanan konektor. Runtime/lock: `ecosystem/runtime/publish-or-perish/1.0.0/`; dua tool: `pop_search` dan `pop_export`.
+MCP lokal `publish_or_perish` tersedia pada OMP default-profile. Konektor OMP menggunakan CLI Harzing asli **8.19.5300**, bukan MCP resmi Harzing atau pengganti aplikasi PoP. Signature/hash `pop8query.exe` diperiksa saat startup; profil GUI tidak dibaca. Runtime/lock: `ecosystem/runtime/publish-or-perish/1.0.0/`. Tool CLI existing: `pop_search`, `pop_export`; tambahan 10 November: `scopus_search` melalui API resmi Elsevier langsung, bukan melalui CLI PoP. Tidak memasang MCP/server atau dependency tambahan.
 
-**Gratis:** Crossref, PubMed dan Google Scholar tanpa API key; tidak ada sumber berlangganan, paid fallback, pembelian kredit, kartu pembayaran atau provider model baru yang diaktifkan. PoP tetap untuk personal non-profit; ARS untuk akademik/personal nonkomersial. Jika kelak perlu key akun gratis, agen harus menjelaskan layanan/kuota/batasnya dan memakai intake DPAPI tanpa echo; tidak meminta key di argumen atau menyimpannya pada config global. Google Scholar tidak mempunyai key resmi untuk menghilangkan CAPTCHA.
+**Sumber dan izin:** Crossref, PubMed dan Google Scholar tetap tanpa API key. Scopus langsung memakai key/hak akses existing yang disetujui pengguna, tanpa membeli langganan/kuota atau akun baru. Tidak ada paid fallback, kartu pembayaran atau provider model baru. PoP tetap untuk personal non-profit; ARS akademik/personal nonkomersial. Key/provider lain memerlukan penjelasan manfaat/kuota/batas dan intake DPAPI tanpa echo; jangan key di argv, config plaintext atau environment global. Google Scholar tidak mempunyai key resmi untuk menghilangkan CAPTCHA.
 
 **Alur bersama skills:** `deep-research` untuk strategi/sintesis → PoP untuk kandidat → `citation-management` untuk identitas, metadata, DOI, deduplikasi dan gaya referensi → `academic-paper` untuk menulis/revisi berbasis sumber asli. Review/pipeline hanya ketika diminta. Body skill vendor tetap asli; tidak ada helper Python, akun cloud, pipeline multiagen atau model berbayar tambahan yang otomatis dijalankan.
 
@@ -266,6 +235,42 @@ dengan skills penulisan yang sesuai. Jangan gunakan sumber atau API berbayar.
 ```
 
 Bukti/pin: `measurements/publish-or-perish-20261021.json`. Backup sebelum registrasi: `backups/publish-or-perish-20261021/`. Rollback terarah: lepaskan hanya entry `publish_or_perish` dari `~/.omp/agent/mcp.json` dan bagian routing PoP, kemudian reload MCP; jangan pulihkan backup seluruh file jika ada perubahan pengguna sesudahnya. Jangan menghapus data GUI, cache, atau MCP lain sebagai rollback rutin.
+
+#### Intake key Scopus — 10 November 2026
+
+Bridge DPAPI existing menerima provider `scopus`; key tersimpan tanpa `.env`. Integrasi yang disetujui memakai `scopus_search` melalui HTTPS API resmi Elsevier, bukan memindahkan key ke settings.json PoP. `pop_search` tetap hanya Crossref/PubMed/Google Scholar; hasil Scopus tidak dapat diekspor memakai `pop_export`. Pengaturan/key GUI PoP tidak dibaca atau disalin.
+
+Jalankan pada PowerShell lokal; masukkan key pada prompt tersembunyi, bukan chat atau argumen:
+
+```powershell
+& "$env:USERPROFILE/.omp/agent/ecosystem/runtime/credentials.ps1" -Action prompt -Provider scopus
+& "$env:USERPROFILE/.omp/agent/ecosystem/runtime/credentials.ps1" -Action status -Provider scopus
+```
+
+`stored` berarti blob tersedia di `~/.omp/agent/ecosystem/secrets/scopus.dpapi`; bukan bukti key valid atau entitlement API Scopus. DPAPI memakai CurrentUser; folder dibatasi untuk akun Windows tersebut dan SYSTEM. Blob bukan backup portable dan tidak melindungi dari proses yang berjalan sebagai pengguna yang sama. Bridge menolak overwrite existing; jangan menghapus key untuk mengulang intake tanpa persetujuan. Jangan menjalankan `-Action get` secara interaktif karena mengeluarkan plaintext ke stdout; hanya untuk consumer yang disetujui dan tidak mencatat nilainya. Tidak membuat `.env`, environment global, log key atau commit blob.
+
+Pada sesi baru atau setelah `/mcp reload`, minta `scopus_search` dengan input contoh:
+
+```json
+{"query":"TITLE(\"zero trust architecture\") AND PUBYEAR > 2023","max_results":5}
+```
+
+Query menggunakan sintaks Boolean Scopus; max_results 1–50, satu halaman STANDARD tanpa pagination/retry/fallback. Bridge mendekripsi hanya saat pencarian; key berada sementara di memori dan dikirim hanya sebagai header X-ELS-APIKey ke `https://api.elsevier.com/content/search/scopus`. Redirect ditolak; timeout 30 detik, respons maksimal 4 MiB; diagnostic provider tidak diteruskan. Tidak menjamin zeroization string JS atau isolasi dari proses lain dengan akun Windows sama.
+
+Bukti 10 November: 12 uji kontrak/regresi lulus. Satu call MCP nyata berhasil: 327 kecocokan, 5 record, tanpa retry. Assertion smoke awal gagal karena judul memakai non-breaking hyphen U+2011; hasil pertama diperiksa dengan normalisasi dash tanpa request ulang. Bukti asli/koreksi: `measurements/scopus-connection-20261110-live.json` dan `measurements/scopus-connection-20261110.json`. `first_author` bukan daftar penulis lengkap; cover date dapat bertahun depan. Terindeks Scopus bukan otomatis Q1/peer-reviewed atau rekomendasi mutu.
+
+401: cek key/izin API; 403: konfirmasikan entitlement dan jaringan institusi resmi; 429: tunggu kuota/rate sesuai Elsevier, tanpa retry otomatis. Tidak mengimpor cookie, menambah Institutional Token, memakai proxy, atau memanggil endpoint lain sebagai fallback. Pengujian ini membuktikan akses Search API pada kondisi host saat uji, bukan semua API atau akses dari semua jaringan. Pemilihan sumber secara otomatis tidak memberi izin biaya/langganan baru.
+
+CLI resmi dapat dilihat dari PowerShell tanpa pencarian:
+
+```powershell
+$pop = "$env:USERPROFILE/.omp/agent/ecosystem/runtime/publish-or-perish/1.0.0/vendor/pop8query.exe"
+& $pop --version
+& $pop --help
+```
+
+CLI tidak memiliki jendela GUI; tanpa opsi help/version/info, default-nya dapat menjalankan pencarian Google Scholar. Jangan memakai `--info --all` atau `--info --scopus` pada profil berkredensial karena dapat menampilkan pengaturan sensitif. CLI langsung tanpa `--datadir` dapat memakai profil GUI; konektor MCP sengaja memakai state terpisah.
+
 
 ## 2. Proyek baru
 

@@ -1,7 +1,7 @@
 ---
 name: humanizer-id-ejaan-morfologi
 description: Use when fixing ejaan, morfologi, dan bentuk baku Indonesia.
-version: 2.4.5
+version: 2.6.0
 author: Hafizh Muzani / Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -244,3 +244,119 @@ Sub-kaidah Humanizer ID. Muat berkas ini setelah `humanizer-id` (induk) menentuk
 | *pre-* | *pra-* | — |
 
 > **Sumber verbatim:** seluruh kaidah di atas bersumber dari `references/pupi-2004-kepmendiknas146.md` (Kepmendiknas 146/U/2004, transkrip Wikisource Indonesia). Bentuk leksikal (*zaman, kaidah, ekstrem, propinsi*) diperiksa silang ke KBBI.
+
+---
+
+### BX. Bentuk Baku Serapan & Morfologi Terbitan Ilmiah (Winarti dkk., *Kesalahan Berbahasa Indonesia dalam Terbitan Ilmiah Perguruan Tinggi di Kalimantan Timur*, Pusat Bahasa, 2009)
+
+1. **Pola:** *salahsatunya, ditindak Ianjuti, unjukrasa, lagipula, non aktif* → **Perbaikan:** *salah satunya, tindak lanjut, unjuk rasa, lagi pula, nonaktif* — **Sebab:** gabungan kata ditulis terpisah, sedangkan bentuk berimbuhan gabung ditulis serangkai; *ditindaklanjuti* dan *menindaklanjuti* tetap sah (TMS-030).
+2. **Pola:** *kordinator, kordinasi, mengkomentari* → **Perbaikan:** *koordinator, koordinasi, mengomentari* — **Sebab:** serapan *coordination* mempertahankan vokal *o* ganda; *mengomentari* berpangkal *komentar* sehingga tidak ada fonem luluh (TMS-031).
+3. **Pola:** *legalisir, inventarisir, terakomodir, terorganisir, mengkoordinir* → **Perbaikan:** *dilegalisasi, menginventarisasi, terakomodasi, terorganisasi, mengoordinasi* — **Sebab:** akhiran *-ir* warisan Belanda tidak produktif; bentuk baku memakai *-isasi*/*-asi* (TMS-032).
+4. **Pola:** *tehknik, enerjik, rejional, aktip, perogram* → **Perbaikan:** *teknik, energik, regional, aktif, program* — **Sebab:** digraf baku hanya *kh, ng, ny, sy*; *j* mewakili /dʒ/ pada *regional*; *-ip* dan *pe-* menyimpang dari bentuk serapan (TMS-033).
+5. **Pola:** *akte, beaya, efektip, effektif, effisien* → **Perbaikan:** *akta, biaya, efektif, efisien* — **Sebab:** bentuk baku serapan menetapkan *akta*, *biaya*, dan konsonan tunggal *f/s* (TMS-036).
+6. **Pola:** *memposisikan, marjinal, hektar* → **Perbaikan:** *memosisikan, marginal, hektare* — **Sebab:** fonem /p/ luluh setelah awalan *meng-*; *marginal* bukan *marjinal*; *hektare* mempertahankan vokal akhir (TMS-039).
+7. **Pola:** *menghasil, diprioritas* → **Perbaikan:** *menghasilkan, diprioritaskan* — **Sebab:** nomina *hasil* dan *prioritas* hanya menerima konfiks *meng-...-kan*, bukan awalan tunggal (TMS-040; KK-004).
+8. **Pola:** *respon* → **Perbaikan:** *respons* — **Sebab:** serapan *response* mempertahankan *-s* akhir; *responden* dan *responsif* tetap sah (TMS-041).
+9. **Pola:** *teoritis, sekedar* → **Perbaikan:** *teoretis, sekadar* — **Sebab:** *teoretis* diserap dari *theoretical*, bukan teori + *-tis*; *sekadar* berpangkal *kadar* + *se-* (TMS-042).
+10. **Pola:** *merubah, mentargetkan, analisa, praktek, mengaktipkan, penanggungjawab, bekerjabakti, tandatangani* → **Perbaikan:** *mengubah, menargetkan, analisis, praktik, mengaktifkan, penanggung jawab, bekerja bakti, menandatangani* — **Sebab:** bentuk dasar berfonem /r/, /t/, /p/ dan gabungan kata yang selama ini belum bermesin sekarang ikut diperiksa (BAK-002, BAK-004, BAK-005, BAK-007, BPK-038, BPK-044, BPK-045, SPE-014).
+11. **Pola:** *sudah kumpul, telah jumpa, sampai jumpa* → **Perbaikan:** *sudah berkumpul, telah berjumpa, sampai berjumpa* — **Sebab:** verba berobjek tak langsung menuntut awalan *ber-*; bentuk tanpa awalan tidak baku (TMS-035).
+12. **Pola:** *menstimulir, panili, disekitar, diareal, diladang* → **Perbaikan:** *menstimulasi, vanili, di sekitar, di area, di ladang* — **Sebab:** *stimulir* sudah verba sehingga *meng-* ganda; *panili* penyerapan keliru; preposisi *di* ditulis terpisah dari kata yang mengikutinya (TMS-037).
+
+---
+
+### BZ. Kaidah Lengkap EYD Edisi V (SK 0424/I/BS.00.01/2022) & Seri Penyuluhan Ejaan v2
+
+1. **Pola:** *darma bakti, suka rela, sapu tangan, bela sungkawa, mana suka, ada kalanya* → **Perbaikan:** *darmabakti, sukarela, saputangan, belasungkawa, manasuka, adakalanya* — **Sebab:** EYD Edisi V Bab II.B.3.e membakukan gabungan kata padu tersebut ditulis serangkai (EYD-065) (hlm. 20-21).
+2. **Pola:** *tandamata, kakitangan, kakilima, orangtua, berpestapora, kerjabaktikan* → **Perbaikan:** *tanda mata, kaki tangan, kaki lima, orang tua, berpesta pora, kerja baktikan* — **Sebab:** gabungan kata bebas dan gabungan kata yang hanya berawalan saja atau berakhiran saja ditulis terpisah (EYD-066) (hlm. 19-20).
+3. **Pola:** *menyama ratakan, menganak tirikan, mengambing hitamkan, ketidak tahuan, keputus asaan* → **Perbaikan:** *menyamaratakan, menganaktirikan, mengambinghitamkan, ketidaktahuan, keputusasaan* — **Sebab:** gabungan kata yang mendapat awalan dan akhiran sekaligus (konfiks penuh) ditulis serangkai (EYD-067) (hlm. 20).
+4. **Pola:** *Yang Mahakuasa, eka bahasa, nir gagasan, antarjemput* → **Perbaikan:** *Yang Maha Kuasa, ekabahasa, nirgagasan, antar jemput* — **Sebab:** bentuk terikat keilmuan serangkai, *maha-* untuk sifat Tuhan ditulis terpisah berkapital, sedangkan *antar* bermakna 'bawa/kirim' pada *antar jemput* ditulis terpisah (EYD-068) (hlm. 18-19; Ejaan v2 hlm. 39).
+5. **Pola:** *a/n, u/p, d/a, Rp. 50.000, Rp 50.000* → **Perbaikan:** *a.n., u.p., d.a., Rp50.000,00* — **Sebab:** singkatan surat dua huruf wajib bertitik per huruf; lambang `Rp` tanpa titik dan tanpa spasi sebelum angka (EYD-069) (hlm. 29, 31).
+6. **Pola:** *(a). ..., ...?., ...!., skor 3:1* → **Perbaikan:** *(a) ..., ...?, ...!, skor 3-1* — **Sebab:** huruf/angka perincian berkurung tidak diikuti titik; tanda tanya/seru tidak bersanding dengan titik; skor pertandingan memakai tanda hubung (EYD-070) (hlm. 37, 47).
+7. **Pola:** *akommodasi, asesoris, konsekwen, ekivalen, souvenir, diskripsi, stirio, espresso, tentrem* → **Perbaikan:** *akomodasi, aksesori, konsekuen, ekuivalen, suvenir, deskripsi, stereo, espreso, tenteram* — **Sebab:** EYD V Bab IV menyederhanakan konsonan ganda menjadi tunggal dan mempertahankan vokal sumber serta sisipan /e/ serapan daerah (EYD-071) (hlm. 57-75).
+8. **Pola:** *tafakkur, ummat, kaffah, tammat, nasehat, hakekat, mahluk, shohih, udzur, dzalim, fikir, nafas* → **Perbaikan:** *tafakur, umat, kafah, tamat, nasihat, hakikat, makhluk, sahih, uzur, zalim, pikir, napas* — **Sebab:** penyerapan kata Arab dalam EYD V Bab IV tanpa konsonan rangkap dan tanpa digraf nonbaku (EYD-072) (hlm. 57-75).
+9. **Pola:** kata asing/daerah diapit tanda petik (`"lockdown"`), atau rentang angka/tempat memakai tanda hubung (`1825-1830`) → **Perbaikan:** cetak miring (*lockdown*) dan tanda pisah (`1825—1830`) — **Sebab:** `[telaah]` ketentuan huruf miring, tebal, dan tanda pisah EYD V (EYD-073) (hlm. 14-16, 49).
+
+---
+
+### CA. Morfologi & Serapan Lanjutan Terbitan Ilmiah (Winarti dkk., 2009, Subbab 2.4–2.11)
+
+1. **Pola:** *mengkursuskan, mengsukseskan, mensejahterakan, mempercayai, ditelarkannya* → **Perbaikan:** *mengursuskan, menyukseskan, menyejahterakan, memercayai, ditelurkannya* — **Sebab:** peluluhan fonem /k, p, t, s/ berlaku pada bentuk dasar *kursus, sukses, sejahtera, percaya*; bentuk dasar *telur* menjadi *ditelurkannya* (TMS-043) (hlm. 59-95).
+2. **Pola:** *mendiskriditkan, sekertaris, sejogyanya, peraktek, ditolerir, konperensi* → **Perbaikan:** *mendiskreditkan, sekretaris, seyogianya, praktik, ditoleransi, konferensi* — **Sebab:** bentuk serapan baku KBBI tanpa akhiran *-ir* dan tanpa sisipan vokal keliru (TMS-044) (hlm. 81-115).
+3. **Pola:** *tenagakerja, semi permeabel, menitik beratkan* → **Perbaikan:** *tenaga kerja, semipermeabel, menitikberatkan* — **Sebab:** gabungan kata bebas terpisah, bentuk terikat *semi-* serangkai, dan gabungan kata berkonfiks penuh serangkai (TMS-045) (hlm. 122-136).
+
+
+---
+
+### CE. Kesalahan Ejaan Skripsi Empiris & Adaptasi Serapan (Khair 2018; Saputra & Alber 2021; Yahya dkk. 2018; Baharman)
+
+1. **Pola:** *misskoordinasi, volantilitas, investation, illegal* → **Perbaikan:** *miskoordinasi, volatilitas, investasi, ilegal* — **Sebab:** adaptasi istilah asing tidak menggandakan konsonan (`ss`, `ll`) dan tidak menyisipkan fonem *n* (*volantilitas*) (`TMS-047`) (Baharman, UNM, hlm. 11–15).
+2. **Pola:** *pengetauan, cendrung, defenisi, kesangupan, alternative* → **Perbaikan:** *pengetahuan, cenderung, definisi, kesanggupan, alternatif* — **Sebab:** penghilangan fonem (*h*/*g*), pertukaran vokal *i*→*e*, dan ejaan Inggris *alternative* lazim muncul di proposal skripsi (`JSK-007`) (Khair 2018, hlm. 47–48).
+3. **Pola:** *dikelas, kejenjang, disana, disini, disitu* → **Perbaikan:** *di kelas, ke jenjang, di sana, di sini, di situ* — **Sebab:** kata depan penunjuk lokasi dan arah (*di*, *ke*) wajib ditulis terpisah dari kata yang mengikutinya (`JSK-008`) (Khair 2018 hlm. 49; Saputra & Alber 2021 Data 8; Yahya dkk. 2018 hlm. 63).
+4. **Pola:** *kaos, silahkan, membawah* → **Perbaikan:** *kaus, silakan, membawa* — **Sebab:** ejaan baku KBBI memakai *au* pada *kaus* dan tanpa penambahan *h* pada *silakan* maupun *membawa* (`JSK-009`) (Yahya dkk. 2018, hlm. 63–64).
+
+---
+
+### CH. Ejaan Surat Dinas, Kata Ulang, & Mekanisasi Tipografi Skripsi (Pusat Bahasa; KIBASP 2026; JURRIBAH 2026; DEIKTIS 2026)
+
+1. **Pola:** *mempedomani, febuari, transpotasi, himbauan, menghimbau, menimalisir, meminimalisir* → **Perbaikan:** *memedomani, Februari, transportasi, imbauan, mengimbau, meminimalkan* — **Sebab:** peluluhan fonem *p*, kata dasar *imbau* tanpa *h*, ejaan serapan konsisten, dan verba baku *-kan* (`TMS-049`) (Nur Bety, hlm. 81–82; BRIN 2022, hlm. 17; JURRIBAH 2026, hlm. 478).
+2. **Pola:** *kearah, didaerah, diluar, disamping, walikota, menindak lanjuti* → **Perbaikan:** *ke arah, di daerah, di luar, di samping, wali kota, menindaklanjuti* — **Sebab:** preposisi penunjuk arah/lokasi terpisah, gabungan kata bebas *wali kota* terpisah, sedangkan gabungan kata berkonfiks penuh serangkai (`TMS-050`, `TMS-051`) (Nur Bety, hlm. 82–84; Mardi Nugroho, hlm. 123).
+3. **Pola:** *hal - hal, rata- rata, parameter- parameter, banyak nya, khusus nya, selesai.., yaitu;, Ssos, Msi, Spd, Amd, Mts* → **Perbaikan:** *hal-hal, rata-rata, parameter-parameter, banyaknya, khususnya, selesai., yaitu:, S.Sos., M.Si., S.Pd., A.Md., MTs* — **Sebab:** tanda hubung kata ulang rapat tanpa spasi, klitika *-nya* serangkai, satu titik penutup, titik dua setelah pemerinci, dan kapital awal setiap unsur gelar/lembaga (`EYD-074`, `EYD-075`, `JSK-012`..`014`) (Mardi Nugroho, hlm. 121–123; KIBASP 2026, hlm. 529–531).
+4. **Pola:** *manjemen, sehinnga, lingkukngan, Google From, Whatsapp* serta `[telaah]` kapital penuh binomial (*IPOMOEA BATATAS*) dan kata tugas berkapital di tengah judul → **Perbaikan:** *manajemen, sehingga, lingkungan, Google Form, WhatsApp*, penulisan binomial miring berkapital genus (*Ipomoea batatas*), serta huruf kecil kata tugas judul (`JSK-015`, `JSK-018`) (JURRIBAH 2026; DEIKTIS 2026; KIBASP 2026).
+
+---
+
+### CK. Ejaan Surat Kabar, Singkatan Lembaga & Preposisi Lanjutan (Seri Penyuluhan 9 EYD; Prosiding Semiloka 2019)
+
+1. **Pola:** *azasi, muqaddimah, akhlaq, centraal, romadhon, teknologie, kwota, extradiksi, effektiv, psikhologi, alkuran, ke-Tuhan-an, ma'siat, sa'at* → **Perbaikan:** *asasi, mukadimah, akhlak, sentral, Ramadan, teknologi, kuota, ekstradisi, efektif, psikologi, Al-Qur'an, ketuhanan, maksiat, saat* — **Sebab:** penyederhanaan konsonan ganda dan digraf serapan serta penghapusan apostrof palsu (`E9L-026`) (Seri Penyuluhan 9 EYD, hlm. 38–44).
+2. **Pola:** *D.P.R., U.U.D., K.B., S.M.A., S.M.P.* → **Perbaikan:** *DPR, UUD, KB, SMA, SMP* — **Sebab:** singkatan gabungan huruf awal nama resmi lembaga, badan, dan dokumen ketatanegaraan ditulis kapital tanpa tanda titik (`E9L-027`) (hlm. 41, 43; EYD V).
+3. **Pola:** *diseluruh, ditempat, diantara, ketengah* → **Perbaikan:** *di seluruh, di tempat, di antara, ke tengah* — **Sebab:** kata depan penunjuk tempat dan arah (*di, ke*) wajib dipisah dari nomina pengiringnya (`EYD-076`) (EYD V Bab II.G; Prosiding Semiloka 2019).
+
+---
+
+### CN. Penyuntingan Kebahasaan LIPI Press, Opini KD 3.11 & Ruang Publik (Siklus 31–32)
+
+1. **Pola:** *keluar negeri, keluar kota, keluar daerah* (saat bermakna arah tempat) → **Perbaikan:** *ke luar negeri, ke luar kota, ke luar daerah* — **Sebab:** *ke luar* + keterangan tempat ditulis terpisah (berpasangan dengan *di luar* / *dari luar*), sedangkan *keluar* serangkai khusus aktivitas (`BRN-005`) (LIPI Press, hlm. 67 Butir 24).
+2. **Pola:** *di malam hari, di siang hari, di pagi hari, di sore hari* → **Perbaikan:** *pada malam hari, pada siang hari, pada pagi hari, pada sore hari* — **Sebab:** keterangan waktu memakai preposisi *pada*, bukan *di* (`BRN-006`) (LIPI Press, hlm. 67 Butir 23).
+3. **Pola:** *bertarap, sekala, sovenir, musholla, mushola, gajih, contemporer, boutique, photocopy, taxi, mall* → **Perbaikan:** *bertaraf, skala, suvenir, musala, gaji, kontemporer, butik, fotokopi, taksi, mal* — **Sebab:** penyesuaian ejaan kata baku KBBI/EYD V (`BRN-007`, `PSB-035`) (LIPI Press hlm. 60; Opini XII hlm. 31; Media Luar Ruang 2015 hlm. 22–89; Semiloka 2019 hlm. 241).
+4. **Pola:** `[telaah]` penamaan lokal membalik urutan DM–MD ala Inggris (*East Park*) dan kalimat larangan tanpa `!` (`PSB-036`) (hlm. 110–124; Prosiding Semiloka 2019 hlm. 522–549).
+
+---
+
+### CP. Bentukan `se-`, Spasi Gelar Depan & Verba Lokasi (Latihan Kemahiran Badan Bahasa 2016)
+
+1. **Pola:** *sekabupaten, seprovinsi, sejawa, seindonesia* → **Perbaikan:** *se-Kabupaten, se-Provinsi, se-Jawa, se-Indonesia* — **Sebab:** bentuk terikat *se-* diikuti nama geografis/negara memakai tanda hubung dan huruf awal kapital (`LKB-048`) (Kaniah dkk. 2016, hlm. 16/76).
+2. **Pola:** *Prof.Ahmad, Dr.Maman, Ir.Budi* → **Perbaikan:** *Prof. Ahmad, Dr. Maman, Ir. Budi* — **Sebab:** gelar di depan nama wajib diakhiri tanda titik dan dipisahkan satu spasi dari nama (`LKB-049`) (Kaniah dkk. 2016, hlm. 12/71).
+3. **Pola:** *mendatangkan lokasi / mendatangkan tempat / mendatangkan gedung* → **Perbaikan:** *mendatangi lokasi / mendatangi tempat / mendatangi gedung* — **Sebab:** verba *-kan* untuk objek yang dibawa/dihadirkan, sedangkan objek tempat statis wajib memakai akhiran *-i* (`LKB-051`) (hlm. 20–21/82).
+
+---
+
+### CS. Salam Surat Resmi, Spasi Satuan Ukur & Bentuk Baku MABBIM/Kemendikbud (Siklus 35–36)
+
+1. **Pola:** *Dengan Hormat / Hormat Saya / Hormat Kami / Salam Takzim* → **Perbaikan:** *Dengan hormat, / Hormat saya, / Hormat kami, / Salam takzim,* — **Sebab:** hanya kata pertama salam surat resmi yang diawali huruf kapital (`SMD-003`) (Pusat Bahasa 1991, hlm. 17–18).
+2. **Pola:** *50cm, 15m, 10kg, 25km* → **Perbaikan:** *50 cm, 15 m, 10 kg, 25 km* — **Sebab:** bilangan dan lambang satuan ukuran wajib dipisahkan satu spasi (`BSXI-001`) (*Cerdas Cergas Kelas XI*, hlm. 261).
+3. **Pola:** *katagori, species, karaba* → **Perbaikan:** *kategori, spesies, keramba* — **Sebab:** pembakuan KBBI/EYD V dan rubrik *Wisata Kata* MABBIM (`BSXI-002`) (Kelas XI hlm. 260; *Buletin MABBIM* Vol. 15, 2024, hlm. 16–17).
+
+---
+
+### CV. Ragam Tulis Baku PT, Penyengauan Lisan & Bilangan Awal Kalimat (Siklus 37–38)
+
+1. **Pola:** *keikut sertaan, legitimate, cendikia, cendikiawan, memperngaruhi* → **Perbaikan:** *keikutsertaan, legitimasi, cendekia, cendekiawan, memengaruhi* — **Sebab:** konfiks penuh serangkai, serapan baku, vokal *e* kedua pada *cendekia*, serta peluluhan fonem *p* (`TMS-052`) (Karenisa dkk. 2025, hlm. 27, 30; Ifnaldi 2021; UNJA).
+2. **Pola:** *ngail, ngantuk, nabrak, nulis, nyubit, nyabut, nyari, nyuap, nolak, nanam, ketawa* → **Perbaikan:** *mengail, mengantuk, menabrak, menulis, mencubit, mencabut, mencari, menyuap, menolak, menanam, tertawa* — **Sebab:** penyengauan ragam tutur lisan tanpa awalan *meN-* maupun awalan daerah *ke-* dilarang masuk tulisan formal (`RGM-002`) (Halimah dkk. 2020, hlm. 110–111).
+3. **Pola:** *50 siswa teladan... / 3 pemenang...* di awal kalimat → **Perbaikan:** *Lima puluh siswa teladan... / Tiga pemenang...* — **Sebab:** bilangan satu atau dua kata pada posisi awal kalimat wajib ditulis dengan huruf (`UIN-011`) (Halimah dkk. 2020, hlm. 61; EYD V).
+
+---
+
+### CX. Pedoman Penyuntingan Naskah Badan Bahasa 2023/2024 (Untoro dkk., Siklus 39)
+
+1. **Pola:** tanda tanya dan tanda seru ganda atau berulang (*Apa?!*, *Awas!!!*, *Siapa???*) → **Perbaikan:** pilih satu tanda baca sesuai intonasi (*Apa?*, *Awas!*, *Siapa?*) — **Sebab:** penggabungan dan pengulangan tanda tanya/seru melanggar kaidah tanda baca baku (`PPN-001`, hlm. 64–65).
+2. **Pola:** kapitalisasi kata kekerabatan berpewatas (*Pamanku*, *Paman Itu*, *Ibuku*, *Bapaknya* di tengah kalimat) → **Perbaikan:** *pamanku*, *paman itu*, *ibuku*, *bapaknya* — **Sebab:** kata kekerabatan berpewatas posesif/demonstrativa ditulis nonkapital (`PPN-002`, hlm. 60–61; EYD V).
+3. **Pola:** kapitalisasi kata sandang *Si* / *Sang* di tengah kalimat/judul bukan unsur Tuhan (*Teladan Si Kambing*, *Rumah Sang Harimau*) → **Perbaikan:** *si Kambing*, *sang Harimau* (kapital hanya untuk *Sang Pencipta* / *Sang Hyang*) — **Sebab:** *si* dan *sang* adalah kata tugas (`PPN-003`, hlm. 62–63).
+4. **Pola:** ungkapan terbata-bata memakai tanda hubung (*Si-si-siapa namamu?*) → **Perbaikan:** gunakan elipsis berspasi (*Si ... si ... siapa namamu?*) — **Sebab:** kaidah penyuntingan ungkapan terputus-putus (`PPN-004`, hlm. 65).
+5. **Pola:** unsur serapan dan gabungan tidak baku (*khromosom*, *rhetorika*, *thema*, *hidrolik*, *seyogyanya*, *fotocopy*, *transkip*, *ijasah*, *pas photo*, `CV.`/`UD.`/`PD.` bertitik) → **Perbaikan:** *kromosom*, *retorika*, *tema*, *hidraulik*, *seyogianya*, *fotokopi*, *transkrip*, *ijazah*, *pasfoto*, serta `CV`/`UD`/`PD` tanpa titik (`RSN-001`, `SLM-001`, `SLM-002`; Modul SMA XI–XII Kemendikbud 2020).
+
+---
+
+### CY. Pembakuan EYD V, KBBI & Peluluhan KTSP Lanjutan (`EYD-077`..`EYD-113`, Siklus 51–55)
+
+1. **Pola:** serapan dan ejaan tidak baku (*otentik*, *nomer*, *suri tauladan*, *tekhnologi*, *ma'af*, *barbekyu*, *objektifitas*, *subjektifitas*, *sportifitas*, *berfikir*, *selebriti*, *kadaluarsa*, *komersil*, *konsekwensi*, *milyar*, *moderen*, *penasehat*, *seksama*, *sintesa*, *responsip*, *ksatria*, *materai*, *telpon*, *intruksi*, *omset*, *cidera*, *handal*, *detergen*, *musium*, *jendral*, *konsleting*, *mubadzir*, *netto*, *perioda*, *rejeki*, *anugrah*, *hapal*) → **Perbaikan:** *autentik*, *nomor*, *suri teladan*, *teknologi*, *maaf*, *barbeku*, *objektivitas*, *subjektivitas*, *sportivitas*, *berpikir*, *selebritas*, *kedaluwarsa*, *komersial*, *konsekuensi*, *miliar*, *modern*, *penasihat*, *saksama*, *sintesis*, *responsif*, *kesatria*, *meterai*, *telepon*, *instruksi*, *omzet*, *cedera*, *andal*, *deterjen*, *museum*, *jenderal*, *korsleting*, *mubazir*, *neto*, *periode*, *rezeki*, *anugerah*, *hafal* (`EYD-077`..`085`, `EYD-088`..`113`, `SJR-002`; EYD V & KBBI Badan Bahasa).
+2. **Pola:** gagal luluh KTSP pada kata dasar berawalan *k-*/*p-* (*mengkonsumsi*, *mempesona*) → **Perbaikan:** *mengonsumsi*, *memesona* (`EYD-086`, `EYD-087`; EYD V & TBBBI).

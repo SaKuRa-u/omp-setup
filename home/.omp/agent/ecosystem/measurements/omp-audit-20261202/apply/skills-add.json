@@ -1,0 +1,119 @@
+[
+ {
+  "component": "skill:docx",
+  "from": null,
+  "to": "6e83444",
+  "source": "https://github.com/anthropics/skills@6e83444ffacecd38b93d1be8381967de84a427f6/skills/docx",
+  "backup": "ecosystem/backups/omp-audit-20261202/skills-add-src (pinned clones; no prior state, new installs)",
+  "verification": {
+   "command": "temp venv dummy-doc smoke + omp --mode rpc --no-session --no-title get_available_commands from temp cwd: skill:docx count=1, no duplicates (268 commands, 208 skill:*)",
+   "observed": "check-skills PASS. Scripts local-only (subprocess soffice, no network). Prereqs: python defusedxml/lxml; npm docx (SKILL says 'npm install docx' unpinned fallback - pin if used); pandoc, LibreOffice, poppler not installed. Smoke in temp venv: merge_runs, comment.py, validate.py PASSED on dummy docx. soffice.py/accept_changes.py unusable on native Windows Python (socket.AF_UNIX missing) and soffice absent - use WSL/Linux or skip."
+  },
+  "status": "applied",
+  "notes": "LICENSE.txt (Apache-2.0) kept; SOURCE.txt added; pptx/doc-coauthoring not installed"
+ },
+ {
+  "component": "skill:pdf",
+  "from": null,
+  "to": "6e83444",
+  "source": "https://github.com/anthropics/skills@6e83444ffacecd38b93d1be8381967de84a427f6/skills/pdf",
+  "backup": "ecosystem/backups/omp-audit-20261202/skills-add-src (pinned clones; no prior state, new installs)",
+  "verification": {
+   "command": "temp venv dummy-doc smoke + omp --mode rpc --no-session --no-title get_available_commands from temp cwd: skill:pdf count=1, no duplicates (268 commands, 208 skill:*)",
+   "observed": "check-skills PASS. Prereqs: pypdf (+pdfplumber/reportlab per REFERENCE.md), optional pytesseract/pdf2image+poppler/tesseract (not installed). Smoke in temp venv: pypdf text extraction + check_fillable_fields.py OK on dummy PDF."
+  },
+  "status": "applied",
+  "notes": "LICENSE.txt (Apache-2.0) kept; SOURCE.txt added; pptx/doc-coauthoring not installed"
+ },
+ {
+  "component": "skill:xlsx",
+  "from": null,
+  "to": "6e83444",
+  "source": "https://github.com/anthropics/skills@6e83444ffacecd38b93d1be8381967de84a427f6/skills/xlsx",
+  "backup": "ecosystem/backups/omp-audit-20261202/skills-add-src (pinned clones; no prior state, new installs)",
+  "verification": {
+   "command": "temp venv dummy-doc smoke + omp --mode rpc --no-session --no-title get_available_commands from temp cwd: skill:xlsx count=1, no duplicates (268 commands, 208 skill:*)",
+   "observed": "check-skills PASS. Prereqs: openpyxl, pandas, LibreOffice. Smoke: openpyxl creates dummy xlsx; recalc.py FAILS on native Windows Python (socket.AF_UNIX missing in office/soffice.py, soffice absent) - recalc unsupported here; vendor file not modified."
+  },
+  "status": "applied",
+  "notes": "LICENSE.txt (Apache-2.0) kept; SOURCE.txt added; pptx/doc-coauthoring not installed"
+ },
+ {
+  "component": "skill:fp-check",
+  "from": null,
+  "to": "149d7b2",
+  "source": "https://github.com/trailofbits/skills@149d7b21f4067765b82e67029730b42d228ef4b4/plugins/fp-check/skills/fp-check",
+  "backup": "ecosystem/backups/omp-audit-20261202/skills-add-src (pinned clones; no prior state, new installs)",
+  "verification": {
+   "command": "check-skills review + omp --mode rpc --no-session --no-title get_available_commands from temp cwd: skill:fp-check count=1, no duplicates (268 commands, 208 skill:*)",
+   "observed": "PASS. Plugin hooks.json (Stop prompt hooks), agents/ not installed; SKILL.md allowed-tools/Task* names mapped per P5b-7."
+  },
+  "status": "applied",
+  "notes": "CC-BY-SA-4.0 LICENSE + SOURCE.txt attribution kept; skill files unmodified"
+ },
+ {
+  "component": "skill:differential-review",
+  "from": null,
+  "to": "149d7b2",
+  "source": "https://github.com/trailofbits/skills@149d7b21f4067765b82e67029730b42d228ef4b4/plugins/differential-review/skills/differential-review",
+  "backup": "ecosystem/backups/omp-audit-20261202/skills-add-src (pinned clones; no prior state, new installs)",
+  "verification": {
+   "command": "check-skills review + omp --mode rpc --no-session --no-title get_available_commands from temp cwd: skill:differential-review count=1, no duplicates (268 commands, 208 skill:*)",
+   "observed": "PASS. plugin agents/commands not installed."
+  },
+  "status": "applied",
+  "notes": "CC-BY-SA-4.0 LICENSE + SOURCE.txt attribution kept; skill files unmodified"
+ },
+ {
+  "component": "skill:variant-analysis",
+  "from": null,
+  "to": "149d7b2",
+  "source": "https://github.com/trailofbits/skills@149d7b21f4067765b82e67029730b42d228ef4b4/plugins/variant-analysis/skills/variant-analysis",
+  "backup": "ecosystem/backups/omp-audit-20261202/skills-add-src (pinned clones; no prior state, new installs)",
+  "verification": {
+   "command": "check-skills review + omp --mode rpc --no-session --no-title get_available_commands from temp cwd: skill:variant-analysis count=1, no duplicates (268 commands, 208 skill:*)",
+   "observed": "PASS. Only skills/variant-analysis installed (references, resources); plugin evals/tests/workflows/variants.js not installed."
+  },
+  "status": "applied",
+  "notes": "CC-BY-SA-4.0 LICENSE + SOURCE.txt attribution kept; skill files unmodified"
+ },
+ {
+  "component": "skill:sharp-edges",
+  "from": null,
+  "to": "149d7b2",
+  "source": "https://github.com/trailofbits/skills@149d7b21f4067765b82e67029730b42d228ef4b4/plugins/sharp-edges/skills/sharp-edges",
+  "backup": "ecosystem/backups/omp-audit-20261202/skills-add-src (pinned clones; no prior state, new installs)",
+  "verification": {
+   "command": "check-skills review + omp --mode rpc --no-session --no-title get_available_commands from temp cwd: skill:sharp-edges count=1, no duplicates (268 commands, 208 skill:*)",
+   "observed": "PASS. agent definition outside skill not installed."
+  },
+  "status": "applied",
+  "notes": "CC-BY-SA-4.0 LICENSE + SOURCE.txt attribution kept; skill files unmodified"
+ },
+ {
+  "component": "skill:property-based-testing",
+  "from": null,
+  "to": "149d7b2",
+  "source": "https://github.com/trailofbits/skills@149d7b21f4067765b82e67029730b42d228ef4b4/plugins/property-based-testing/skills/property-based-testing",
+  "backup": "ecosystem/backups/omp-audit-20261202/skills-add-src (pinned clones; no prior state, new installs)",
+  "verification": {
+   "command": "check-skills review + omp --mode rpc --no-session --no-title get_available_commands from temp cwd: skill:property-based-testing count=1, no duplicates (268 commands, 208 skill:*)",
+   "observed": "PASS. evals not installed; dependency left to user per skill."
+  },
+  "status": "applied",
+  "notes": "CC-BY-SA-4.0 LICENSE + SOURCE.txt attribution kept; skill files unmodified"
+ },
+ {
+  "component": "skill:semgrep-rule-creator",
+  "from": null,
+  "to": "149d7b2",
+  "source": "https://github.com/trailofbits/skills@149d7b21f4067765b82e67029730b42d228ef4b4/plugins/semgrep-rule-creator/skills/semgrep-rule-creator",
+  "backup": "ecosystem/backups/omp-audit-20261202/skills-add-src (pinned clones; no prior state, new installs)",
+  "verification": {
+   "command": "check-skills review + omp --mode rpc --no-session --no-title get_available_commands from temp cwd: skill:semgrep-rule-creator count=1, no duplicates (268 commands, 208 skill:*)",
+   "observed": "REVIEW->accepted: SKILL.md step instructs WebFetch of 7 mutable raw.githubusercontent.com docs (semgrep-docs, trailofbits/testing-handbook) as reference facts, not tool instructions. Treat as facts only; semgrep 1.185.0 installed separately."
+  },
+  "status": "applied",
+  "notes": "CC-BY-SA-4.0 LICENSE + SOURCE.txt attribution kept; skill files unmodified"
+ }
+]

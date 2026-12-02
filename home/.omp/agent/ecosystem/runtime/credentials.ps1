@@ -1,6 +1,6 @@
 param(
   [Parameter(Mandatory=$true)][ValidateSet('set','prompt','get','status')][string]$Action,
-  [Parameter(Mandatory=$true)][ValidateSet('supermemory','context7','aicenter')][string]$Provider
+  [Parameter(Mandatory=$true)][ValidateSet('supermemory','context7','aicenter','scopus')][string]$Provider
 )
 # Interactive intake: -Action prompt -Provider aicenter; never put a key in command arguments.
 $ErrorActionPreference = 'Stop'

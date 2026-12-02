@@ -1,4 +1,18 @@
 {
+  "environmentApply20261117": {
+    "date": "2026-11-17",
+    "scope": "OMP default-profile plus explicitly approved shared host tools; not whole OS or dependencies in every project",
+    "approval": "User approved all audited candidates and explicit Windows UAC for Node/Git/GitHub CLI",
+    "supersedes": "Version pins and runtime routes in older dated entries for targets recorded by this wave",
+    "summary": "measurements/environment-apply-20261117/summary.json",
+    "usage": "measurements/environment-apply-20261117/USAGE.md",
+    "evidence": "measurements/environment-apply-20261117/",
+    "backup": "backups/environment-apply-20261117/",
+    "acceptance": "Read per-target results and final summary; candidate source directory alone is not acceptance",
+    "preserved": "Model/provider choices, DPAPI bridges, native memory off, privacy/isolation, explicit-only skill flags, host-managed stubs and other-host adapted skills",
+    "notEnabled": "New paid providers/accounts, hooks/watch/services, publishing, credential access, live project app migration or firewall/network changes",
+    "activation": "New OMP session required for fresh discovery; no hot-reload guarantee"
+  },
   "humanizerId20261110": {
     "date": "2026-11-10",
     "repository": "https://github.com/apissaj/humanizer-id",
@@ -959,5 +973,32 @@
     "globalExplicit": 10,
     "scope": "Automatic guide selection, not implicit execution/account/paid/upload permission; no source body or vendor flag edits.",
     "supersedes": "Historical activation labels in latestCandidateAdoption; provenance and runtime limitations unchanged."
+  },
+  "latestEnvironmentAudit20261117": {
+    "date": "2026-11-17",
+    "scope": "OMP default-profile; other runtimes/skills checked read-only, only HyperFrames updated",
+    "evidence": "measurements/environment-upgrade-20261117/",
+    "hyperframes": {
+      "version": "0.9.61",
+      "commit": "3599623f9285272af4842513d38c0fb57fcc0b4e",
+      "launcher": "runtime/hyperframes/0.9.61/hyperframes.cmd",
+      "skills": ["hyperframes", "hyperframes-cli", "hyperframes-registry"],
+      "source": "sources/hyperframes-3599623f9285272af4842513d38c0fb57fcc0b4e",
+      "rollback": "backups/hyperframes-upgrade-20261117/skills; runtime/hyperframes/0.9.28 retained",
+      "verification": "CLI version and telemetry-off verified; 48-frame 2-second MP4 rendered and decoded",
+      "knownFailure": "check --samples 3 failed net::ERR_ABORTED; --at 1.0 passed, not a multi-sample pass",
+      "boundaries": "Pinned OMP launcher overrides vendor dynamic npx helper; no extra skills/accounts/providers/cloud/services"
+    },
+    "observedWithoutUpdating": {
+      "omp": "18.22.0",
+      "node": "24.19.0",
+      "bun": "1.4.2",
+      "python": "3.14.4",
+      "ponytail": "5.3.3",
+      "context7Mcp": "4.5.1",
+      "rea": "6.5.0",
+      "semgrepRoute": "1.181.0"
+    },
+    "historicalPinsAbove": "Preserved as history; current audit records and actual config/package metadata supersede them"
   }
 }

@@ -1,13 +1,13 @@
 shellPath: C:\Program Files\Git\bin\bash.exe
 modelRoles:
-  default: openai-codex/gpt-6.2-sol
-  smol: openai-codex/gpt-6-luna:low
-  slow: openai-codex/gpt-6.2-astra:high
+  smol: anthropic/claude-haiku-5-5:low
+  slow: anthropic/claude-opus-5-5:high
   plan: "@slow"
-  task: openai-codex/gpt-6.2-sol:medium
+  task: anthropic/claude-sonnet-5-5:medium
   vision: "@default"
-  commit: "@default"
-  judge: openai-codex/gpt-6-luna
+  commit: "@smol"
+  judge: anthropic/claude-haiku-5-5
+  default: anthropic/claude-opus-5-5
 symbolPreset: ascii
 composer:
   shape: claude
@@ -25,7 +25,7 @@ tools:
   approval: {}
 bash:
   patterns: []
-defaultThinkingLevel: medium
+defaultThinkingLevel: auto
 models:
   noJudge: true
 retry:
@@ -34,7 +34,7 @@ retry:
 task:
   agentModelOverrides:
     sonic: "@smol:low"
-    scout: "@smol:low"
+    scout: "@task:low"
     reviewer: "@default:medium"
     security-reviewer: "@slow:high"
   showResolvedModelBadge: true
@@ -59,30 +59,20 @@ skills:
     - claude/codebase-design
     - agents/grilling
     - claude/grilling
+    - agency-document-generator
   customDirectories:
-    - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/sources/ars-f7da54e81b06da3e659c93f5309a1c0f98bd202a
+    - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/sources/ars-74453f859a4625954e5d2a7dd30c5d716842d060
     - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/obra-superpowers-22f0b463e7a5e579904dd6211a520321035526f7/skills
-    - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/mattpocock-skills-d1478fcb140db0b93c0c8df17bcfd311844749d0/skills/productivity
-    - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/mattpocock-skills-d1478fcb140db0b93c0c8df17bcfd311844749d0/skills/engineering
-    - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/addyosmani-retained-8bfcc1f9916f2eea55494d8c1fa7f4bde867dd9e/skills
+    - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/mattpocock-skills-fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity
+    - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/mattpocock-skills-fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering
+    - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/addyosmani-agent-skills-e997ac5b9a74eab332d5e9793bb38a38c8cfdd74/skills
     - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/ayghri-i-have-adhd-1ecea1993b7fce257ffbd686c070948b5e07eda6/skills
     - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/nidhinjs-prompt-master-49b3a72469b1e7287d66387004ccfcca90e5968a/skills
     - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/anthropic-mcp-server-dev-f75f5b25ae94f4332be4ff5f18435741d2589bdb/skills
-    - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/modern-web-guidance/1.0.1/package/skills
-    - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/addyosmani-complement-301b02b12bff98e4688e6984af6556802322bbde/skills
+    - C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/modern-web-guidance/1.0.3/package/skills
   manualSkills:
     - setup-matt-pocock-skills
     - i-have-adhd
-    - to-spec
-    - to-tickets
-    - handoff
-    - teach
-    - wait-what
-    - break
-    - explain-interface
-    - interface-review
-    - state-machine
-    - variant
 marketplace:
   autoUpdate: "off"
 codexResets:

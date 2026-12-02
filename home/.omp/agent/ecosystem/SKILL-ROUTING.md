@@ -1,8 +1,67 @@
 # Katalog routing seluruh skill OMP
 
-Routing aktif: [tambahan diagram 11 November](measurements/diagram-skills-20261111/USAGE.md), [Humanizer ID](measurements/humanizer-id-20261110/selection.json), dan [seleksi 10 November](measurements/skills-expansion-20261110/selection.json) melengkapi baseline [7 November](measurements/automatic-routing-20261107/REPORT.md), tanpa patch vendor incumbent. Inventory/hasil nyata ada pada laporan bertanggal masing-masing. Pengguna cukup menjelaskan kebutuhan; pilih satu lead sesuai tugas dan baca panduan relevan sebelum tugas spesialis, bukan semua workflow. Flag `disable-model-invocation: true` tetap eksplisit dan dapat ditawarkan saat relevan. Scope lintas proyek/sesi baru pada default-profile ini; override repository, batas izin dan AGENTS.md tetap berlaku. Ini bukan router executable/hook atau janji klasifikasi deterministik.
+## Tim skill — 2 Desember 2026 (berlaku, menang atas bagian lama di bawah)
 
-Pilih dari intent/tahap/artefak aktual dan persetujuan terdahulu, bukan keyword. Satu owner tahap dapat memakai panduan pendukung relevan; jangan ulang intake atau auto-chain reviewer. Invocation eksplisit-only tidak menjadi auto-trigger dari metadata/kutipan. Isi vendor tidak dipatch. Fixture baseline: `runtime/skill-routing-cases.json`; tambahan 13 skill dan guard CLI/MCP: `measurements/candidate-skills-20261113/routing-cases.json`. positiveAccept adalah kontrak label yang diizinkan, bukan hasil pengujian, dan near-miss menolak skill baris tersebut (guide lain atau null boleh relevan). Bukti aktual mengikuti laporan wave masing-masing, bukan asumsi bahwa seluruh fixture telah lulus inferensi.
+Hasil audit mandiri 199 skill: [laporan per skill](measurements/omp-audit-20261202/SKILL-AUDIT.md), [proposal yang disetujui](measurements/omp-audit-20261202/PROPOSAL-FINAL.md). Satu lead per tahap memutuskan; support menyumbang lensa. Konflik: brief pengguna → konvensi proyek → permission gate → lead → support. Semua skill otomatis menurut scope; pengguna tidak memanggil skill manual.
+
+### Lead dan support per tahap
+
+| Tahap | Lead | Support | Alasan lead (ringkas) |
+|---|---|---|---|
+| Ide terbuka → opsi | `brainstorming` | `search-first`, `domain-modeling` | Discovery terstruktur, play-back, sizing; dipakai menurut intent, tanpa commit dokumen otomatis |
+| Keputusan → konfirmasi | `grilling` (satu-satunya checkpoint) | `doubt-driven-development`, `codebase-design`, `api-and-interface-design` | Putaran frontier dengan rekomendasi; 2 KB |
+| Rencana | `writing-plans` | `mermaid-diagrams`, `to-tickets` (manual) | Interfaces, Review Focus, task right-sizing |
+| Eksekusi | `executing-plans` (inline) / `dispatching-parallel-agents` (fan-out via task) | baseline Ponytail | Completion contract per langkah |
+| Test-first | `test-driven-development` | `tdd` (seam), `property-based-testing` (baru) | Verify RED/GREEN wajib; `tdd` lebih tipis bukti |
+| Debug | `systematic-debugging` | `tdd`, `observability-and-instrumentation` | 4 fase, eskalasi setelah 3 fix gagal |
+| Review perubahan | `ponytail-review` | `code-review` (sumbu spec), `differential-review`/`fp-check` (baru, untuk diff berisiko keamanan), `receiving-code-review` | "No case, no finding", baca caller, read-only |
+| Gate selesai | `verification-before-completion` | — | Tanpa pesaing |
+| Docs library | `context7-docs` | `source-driven-development` | Privasi, batas panggilan, docs tak tepercaya |
+| Konsep visual greenfield | `frontend-design` | `better-colors/typography/layout`, `ui-ux-pro-max` (referensi), `theme-factory`, `hallmark` | Rencana token dua tahap + uji "default generik"; resmi Anthropic, dikalibrasi untuk Claude |
+| UI produk existing (shape/critique/polish/redesign) | `impeccable` (fallback manual, engine mati) | `better-*`, `emil-design-eng` (referensi), `unslop` | Mode Persuade/Operate/Read/Experience; refinement vs redesign; craft-floor |
+| Situs perusahaan berfoto dari nol | `design-taste-frontend` (bersyarat Node 22+/Chrome diizinkan) | `frontend-design` | Satu-satunya pipeline gate 1440–320 px + copy-lint; brief tetap menang atas house rules |
+| Microcopy UI | `better-writing` | `antislop-copywriting` | Label/error/empty/destruktif |
+| Review antarmuka | `better-interface` | `web-design-guidelines`, `interface-review` (manual), `agency-accessibility-auditor`, `antislop-layoutmobile` | Evidence-not-taste, rank by user impact, "Not reviewed" eksplisit |
+| Aksesibilitas | `better-accessibility` | `fixing-accessibility` | Wajib kutip kriteria WCAG, "Not verified" |
+| Metadata/SEO | `fixing-metadata` | `seo-schema`, `seo-hreflang` | |
+| Build per stack | `vercel-react-best-practices` / `modern-web-guidance` / `mobile-native` / `chrome-extensions` | `vercel-composition-patterns` | Dipilih oleh stack terbukti |
+| Motion: bangun | `animate` | `choreograph` (grup), mekanisme `gsap-core`(+react/timeline/scrolltrigger) atau `motion` sesuai stack | Gerbang frekuensi, "Cheapest tool that works" |
+| Motion: jank/review/audit | `animation-performance` / `review-animations` (manual) / `improve-animations` | `find-animation-opportunities`, `animation-vocabulary` | |
+| Video | `hyperframes` | `hyperframes-cli`, `hyperframes-registry` | Tanpa beacon/feedback telemetri |
+| Diagram | `mermaid-diagrams` (teks) / `diagram-design` (final HTML/SVG) / `stack-diagram` (logo) / `drawio-skill` (manual) / `teardown` (ilustrasi teknis) | `anatomy` (manual) | Dipilih menurut format output |
+| Verifikasi app | `webapp-testing` (cek live) / `e2e` (regresi berulang, standing authorization) | `break-ui` (manual), `agency-accessibility-auditor` | |
+| Keamanan | `security-audit` | `fp-check`, `differential-review`, `variant-analysis`, `sharp-edges`, `semgrep-rule-creator` (baru), `agency-security-*` | Batas+dampak wajib; mode guidance default |
+| Infra | sesuai artefak: HashiCorp, `docker-container-builds`, `kubernetes-manifest-operations`, `ansible-automation`, `supabase-postgres-best-practices` | `agency-database-reliability-engineer` | |
+| Reverse engineering | `reverse-engineer-anything` | — | Tool runtime (Frida/GDB/adb) tetap butuh izin |
+| MCP | `mcp-builder` | `build-mcp-server` | SDK v1 di build-mcp-* perlu revisi upstream |
+| Akademik | tahap ARS (`deep-research`, `academic-paper`, `-reviewer`, `-pipeline`, `sr-screener`) | `citation-management`, `scientific-critical-thinking`, `humanizer-id` | Gerbang integritas paling ketat; nonkomersial |
+| Prosa Indonesia | `humanizer-id` | `humanizer` (Inggris), `antislop-copywriting` | Satu-satunya EYD/KBBI dengan Delivery Gate |
+| Marketing | `copywriting` (baru) / `copy-editing` (edit) / `social` / `content-strategy` / `emails` / `revops` | `product-marketing` (konteks), `humanizer-id` | |
+| Riset terbaru | `last30days` | `agency-research-synthesist` | |
+| Dokumen | `docx`/`pdf`/`xlsx` Anthropic (baru) ; PPTX tetap DeckCraft CLI | — | Menggantikan `agency-document-generator` (2,3 KB, tanpa gerbang) |
+| Konteks/AGENTS/skill | `context-engineering` / `writing-for-agents` / `skill-creator` / `check-skills` | `prompt-master` | |
+| Memory | `supermemory-v5` | — | |
+
+### Skill tersembunyi flag vendor, batas efek, dan konfigurasi
+
+- **Revisi 2 Desember (pengguna tidak pernah memanggil skill manual):** tidak ada tambahan `manualSkills`. Semua skill aktif otomatis menurut scope; risiko ditangani oleh pagar efek (P5b + tabel di bawah), bukan dengan menyembunyikan skill.
+- Skill yang disembunyikan flag vendor `disable-model-invocation` (`break`, `drawio-skill`, `explain-interface`, `handoff`, `interface-review`, `review-animations`, `state-machine`, `teach`, `to-questionnaire`, `to-spec`, `to-tickets`, `variant`, `wait-what`) dipakai otomatis lewat **pointer routing** di `SKILL-ROUTING.md`: agen membaca `skill://<nama>` saat scope cocok (terverifikasi: `skill://drawio-skill` terbaca walau tersembunyi). File vendor tidak diubah. Ini menggantikan aturan lama "jangan membaca otomatis untuk melewati flag".
+- Tetap tidak otomatis: `setup-matt-pocock-skills` (bootstrap/config), `i-have-adhd` (mode gaya persisten), `grill-me` (alias `grilling`, sudah otomatis).
+- Pagar efek per skill berisiko (skill tetap otomatis):
+  - `anatomy`: hanya untuk figur isometrik/mekanisme interaktif; diagram biasa ke lead diagram.
+  - `remove-animations`: hanya saat diminta mengurangi motion; laporkan daftar yang dihapus.
+  - `graphify`: pakai runtime terpin, tanpa `pip install`.
+  - `constraint-driven-development`, `to-spec`, `to-tickets`: tulis AGENTS/hook/publikasi tracker butuh persetujuan; draf di chat boleh.
+  - `find-skills`, `cli-hub-meta-skill`, `cli-anything`, `build-mcp-app`, `build-mcpb`: install apa pun lewat pin + `check-skills`, tanpa `-g -y`/`@latest`.
+  - `antislop`: lensa anti-slop tanpa pertanyaan mode tiap sesi.
+  - `marketing-loops`: rancangan/simulasi otomatis; aktivasi jadwal butuh izin.
+  - `understand-*`: hanya bila `.understand-anything/` sudah ada; selain itu `graphify`/LSP.
+  - `agent-reach`: dicabut 2 Desember (permintaan pengguna); riset web memakai `last30days`, `context7-docs`, dan tool web native.
+- `ignoredSkills` tambah `agency-document-generator` setelah skill dokumen Anthropic terpasang.
+- `task.agentModelOverrides.scout`: `@smol:low` → `@task:low` (Sonnet 1M). Alasan: Haiku 5.5 hanya 100K, baseline prompt subagen ±45–55K token; `scout` membaca luas. `sonic` tetap Haiku.
+
+Bagian di bawah ini adalah katalog dan near-miss historis; aturan izin/batasnya tetap berlaku, tetapi pemilihan lead dan aturan explicit-only di atas menang.
+
 
 ## Kandidat global dan CLI-first hybrid — 13 November 2026
 

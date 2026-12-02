@@ -21,10 +21,10 @@ async function call(name, args, expectError = false) {
 try {
   await client.connect(transport);
   const tools = (await client.listTools()).tools;
-  assert.deepEqual(tools.map(tool => tool.name).sort(), ['pop_export', 'pop_search']);
+  assert.deepEqual(tools.map(tool => tool.name).sort(), ['pop_export', 'pop_search', 'scopus_search']);
   report.steps.push({ name: 'mcp-initialize-and-discovery', status: 'passed', tools: tools.map(tool => tool.name) });
   const invalid = await call('pop_search', { source: 'scopus', title: 'CRISPR' }, true);
-  report.steps.push({ name: 'paid-source-rejected', status: 'passed', result: invalid });
+  report.steps.push({ name: 'scopus-not-routed-through-pop-cli', status: 'passed', result: invalid });
   const query = { source: 'crossref', title: 'A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity',
     author: 'Jinek', year_from: 2012, year_to: 2012, max_results: 5 };
   const found = await call('pop_search', query);

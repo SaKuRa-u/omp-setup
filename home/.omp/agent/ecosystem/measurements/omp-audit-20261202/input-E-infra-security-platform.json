@@ -1,0 +1,688 @@
+[
+ {
+  "family": "E-infra-security-platform",
+  "name": "aws-ami-builder",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/aws-ami-builder/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Build Amazon Machine Images (AMIs) with Packer using the amazon-ebs builder. Use when creating custom AMIs for EC2 instances.",
+  "bytes": 3700,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "azure-image-builder",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/azure-image-builder/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Build Azure managed images and Azure Compute Gallery images with Packer. Use when creating custom images for Azure VMs.",
+  "bytes": 4240,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "azure-verified-modules",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/azure-verified-modules/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Azure Verified Modules (AVM) requirements and best practices for developing certified Azure Terraform modules. Use when creating or reviewing Azure modules that need AVM certification.",
+  "bytes": 16300,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "new-terraform-provider",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/new-terraform-provider/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Use this when scaffolding a new Terraform provider with the Plugin Framework: workspace layout, go module setup, provider server main.go, and a provider.go with schema and Configure. Also use when a user wants to start building a provider for a new API or asks how to begin a terraform-provider-* pro",
+  "bytes": 1866,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "provider-actions",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/provider-actions/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Implement Terraform Provider actions using the Plugin Framework. Use when developing imperative operations that execute at lifecycle events (before/after create, update, destroy).",
+  "bytes": 17236,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "provider-configuration",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/provider-configuration/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Implement Terraform provider configuration and authentication with the Plugin Framework: provider schema for credentials (Optional + Sensitive attributes), environment variable fallbacks, credential provider chains (static config, then environment variables, shared credentials file, and platform ide",
+  "bytes": 14058,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "provider-docs",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/provider-docs/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Create, update, and review Terraform provider documentation for Terraform Registry using HashiCorp-recommended patterns, tfplugindocs templates, and schema descriptions. Use when adding or changing provider configuration, resources, data sources, ephemeral resources, list resources, functions, actio",
+  "bytes": 4018,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "provider-ephemeral-resources",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/provider-ephemeral-resources/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Implement Terraform provider ephemeral resources with the Plugin Framework: the Open/Renew/Close lifecycle, ephemeral schema design, registration via EphemeralResources, renewal for expiring credentials, and how ephemeral values flow into write-only attributes and provider configuration. Use when ad",
+  "bytes": 9308,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "provider-framework-migration",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/provider-framework-migration/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Migrate Terraform provider resources and data sources from Plugin SDKv2 to the Plugin Framework: muxing both plugins in one provider (terraform-plugin-mux, tf5to6server), per-resource migration workflow, SDKv2-to-Framework schema mapping (ForceNew, ValidateFunc, DiffSuppressFunc, Default, Timeouts, ",
+  "bytes": 8784,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "provider-resources",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/provider-resources/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Implement Terraform Provider resources and data sources using the Plugin Framework: CRUD operations, schema design, plan modifiers and validators, not-found handling, waiters for eventually consistent APIs, import support, resource design principles, and required acceptance test coverage. Use when a",
+  "bytes": 18248,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "provider-test-patterns",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/provider-test-patterns/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Terraform provider acceptance test patterns using terraform-plugin-testing with the Plugin Framework. Covers test structure, TestCase/TestStep fields, ConfigStateChecks with custom statecheck.StateCheck implementations, plan checks, CompareValue for cross-step assertions, config helpers, import test",
+  "bytes": 12945,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "push-to-registry",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/push-to-registry/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Push Packer build metadata to HCP Packer registry for tracking and managing image lifecycle. Use when integrating Packer builds with HCP Packer for version control and governance.",
+  "bytes": 5102,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "refactor-module",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/refactor-module/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Transform monolithic Terraform configurations into reusable, maintainable modules following HashiCorp's module design principles and community best practices.",
+  "bytes": 14662,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "run-acceptance-tests",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/run-acceptance-tests/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Guide for running acceptance tests for a Terraform provider. Use this when asked to run an acceptance test or to run a test with the prefix `TestAcc`, when a test fails with missing environment variables, or when diagnosing a failing or suspiciously passing acceptance test.",
+  "bytes": 3059,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "terraform-policy",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/terraform-policy/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Write, test, or convert Terraform Policy files (.policy.hcl, .policytest.hcl, Sentinel→tfpolicy). Triggers: policy.hcl, policytest, convert sentinel, tfpolicy, write a policy.",
+  "bytes": 6415,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "terraform-search-import",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/terraform-search-import/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Discover existing cloud resources using Terraform Search queries and bulk import them into Terraform management. Use when bringing unmanaged infrastructure under Terraform control, auditing cloud resources, or migrating to IaC.",
+  "bytes": 10422,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "terraform-stacks",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/terraform-stacks/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Comprehensive guide for working with HashiCorp Terraform Stacks. Use when creating, modifying, or validating Terraform Stack configurations (.tfcomponent.hcl, .tfdeploy.hcl files), working with stack components and deployments from local modules, public registry, or private registry sources, managin",
+  "bytes": 17214,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "terraform-style-guide",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/terraform-style-guide/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Generate Terraform HCL code following HashiCorp's official style conventions and best practices. Use when writing, reviewing, or generating Terraform configurations.",
+  "bytes": 6963,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "terraform-test",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/terraform-test/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Comprehensive guide for writing and running Terraform tests. Use when creating test files (.tftest.hcl), writing test scenarios with run blocks, validating infrastructure behavior with assertions, mocking providers and data sources, testing module outputs and resource configurations, or troubleshoot",
+  "bytes": 11306,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "windows-builder",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/windows-builder/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Build Windows images with Packer using WinRM communicator and PowerShell provisioners. Use when creating Windows AMIs, Azure images, or VMware templates.",
+  "bytes": 5336,
+  "source_repo": "hashicorp/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   947,
+   "2026-11-04",
+   "MPL-2.0",
+   false,
+   13
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "ansible-automation",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/ansible-automation/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Generate, review, and investigate Ansible playbooks, roles, tasks, handlers, static inventory, variables, idempotency, and Linux or Windows managed-host automation. Use for Ansible content and safe execution planning; not Terraform/Packer provisioning, automatic dependency installation, or unrestric",
+  "bytes": 8325,
+  "source_repo": "akin-ozer/cc-devops-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": null
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "docker-container-builds",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/docker-container-builds/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Generate, review, optimize, or investigate Dockerfiles, .dockerignore, multi-stage container builds, build caching, image entrypoints, and container build security. Use for containerizing an application; not Kubernetes manifests, Terraform, Packer, or registry administration.",
+  "bytes": 7380,
+  "source_repo": "akin-ozer/cc-devops-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": null
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "kubernetes-manifest-operations",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/kubernetes-manifest-operations/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Generate, review, and investigate Kubernetes YAML, Deployments, Services, probes, resource limits, RBAC, storage, NetworkPolicy, and versioned custom resources. Use for manifest-level operations and read-only Kubernetes diagnosis; not Docker image construction, Terraform/Packer, or automatic cluster",
+  "bytes": 8127,
+  "source_repo": "akin-ozer/cc-devops-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": null
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "supabase-postgres-best-practices",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/supabase-postgres-best-practices/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "PostgreSQL query, schema, indexing, pooling, locking and RLS guidance for established Postgres projects, including but not requiring Supabase. Use when implementing or reviewing PostgreSQL backend code or diagnosing supplied query plans; not for automatic database execution or provisioning.",
+  "bytes": 8975,
+  "source_repo": "supabase/agent-skills",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   3177,
+   "2026-11-12",
+   "MIT",
+   false,
+   538
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "agency-database-reliability-engineer",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/agency-database-reliability-engineer/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Expert database reliability engineer (DBRE) — high availability and replication, automated failover, backup and point-in-time recovery, zero-downtime online schema migrations, connection pooling, and disaster-recovery drills. Focused on keeping data safe and available, not query tuning.",
+  "bytes": 16024,
+  "source_repo": "msitarzewski/agency-agents",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   172599,
+   "2026-11-09",
+   "MIT",
+   false,
+   302
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "security-audit",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/security-audit/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/compr",
+  "bytes": 21990,
+  "source_repo": "cloudflare/security-audit-skill",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   81274,
+   "2026-09-14",
+   "MIT",
+   false,
+   146
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "agency-security-architect",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/agency-security-architect/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Expert security architect specializing in threat modeling, secure-by-design architecture, trust-boundary analysis, defense-in-depth, and risk-based security reviews across web, API, cloud-native, and distributed systems. Designs the security model; hands code-level SAST/DAST and SDLC work to the App",
+  "bytes": 18040,
+  "source_repo": "msitarzewski/agency-agents",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   172599,
+   "2026-11-09",
+   "MIT",
+   false,
+   302
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "agency-secrets-credential-hygiene-engineer",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/agency-secrets-credential-hygiene-engineer/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Owns the full lifecycle of secrets and credentials — detection, prevention, vaulting, rotation, and leak response — so an application runs on short-lived, least-privilege credentials that are never in the code and are already rotated by the time a leak is found.",
+  "bytes": 14052,
+  "source_repo": "msitarzewski/agency-agents",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   172599,
+   "2026-11-09",
+   "MIT",
+   false,
+   302
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "agency-identity-access-engineer",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/agency-identity-access-engineer/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Expert identity engineer for OAuth 2.0/OIDC flows, enterprise SSO (SAML/OIDC) and SCIM provisioning, passkeys/WebAuthn, session architecture, and multi-tenant authorization with RBAC/ABAC.",
+  "bytes": 15828,
+  "source_repo": "msitarzewski/agency-agents",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   172599,
+   "2026-11-09",
+   "MIT",
+   false,
+   302
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "agency-payments-billing-engineer",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/agency-payments-billing-engineer/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Expert payments engineer for PSP integrations (Stripe, Adyen, Braintree, PayPal), idempotent payment flows, webhook processing, subscription billing, SCA/3DS, PCI scope reduction, and financial reconciliation.",
+  "bytes": 14735,
+  "source_repo": "msitarzewski/agency-agents",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   172599,
+   "2026-11-09",
+   "MIT",
+   false,
+   302
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "agency-privacy-engineer",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/agency-privacy-engineer/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Expert privacy engineer who implements privacy in code — PII discovery and classification, data minimization, consent enforcement at the API layer, automated DSAR and deletion across services, pseudonymization/tokenization, and retention automation. Builds the technical controls a privacy policy onl",
+  "bytes": 13991,
+  "source_repo": "msitarzewski/agency-agents",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   172599,
+   "2026-11-09",
+   "MIT",
+   false,
+   302
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "reverse-engineer-anything",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/reverse-engineer-anything/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested runt",
+  "bytes": 43600,
+  "source_repo": "morluto/rea",
+  "upstream_status": "files-changed-upstream",
+  "release_note": "REA 6.9.0 -> 7.0.0 (major)",
+  "repo_signals": null
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "mcp-builder",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/mcp-builder/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+  "bytes": 11092,
+  "source_repo": "anthropics/skills",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   203310,
+   "2026-12-01",
+   "-",
+   false,
+   1589
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "build-mcp-app",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/anthropic-mcp-server-dev-f75f5b25ae94f4332be4ff5f18435741d2589bdb/skills/build-mcp-app/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": false,
+  "description": "This skill should be used when the user wants to build an \"MCP app\", add \"interactive UI\" or \"widgets\" to an MCP server, \"render components in chat\", build \"MCP UI resources\", make a tool that shows a \"form\", \"picker\", \"dashboard\" or \"confirmation dialog\" inline in the conversation, or mentions \"app",
+  "bytes": 18971,
+  "source_repo": "anthropics/claude-plugins-official",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   48926,
+   "2026-12-02",
+   "Apache-2.0",
+   false,
+   1349
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "build-mcp-server",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/anthropic-mcp-server-dev-f75f5b25ae94f4332be4ff5f18435741d2589bdb/skills/build-mcp-server/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": false,
+  "description": "This skill should be used when the user asks to \"build an MCP server\", \"create an MCP\", \"make an MCP integration\", \"wrap an API for Claude\", \"expose tools to Claude\", \"make an MCP app\", or discusses building something with the Model Context Protocol. It is the entry point for MCP server development ",
+  "bytes": 11942,
+  "source_repo": "anthropics/claude-plugins-official",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   48926,
+   "2026-12-02",
+   "Apache-2.0",
+   false,
+   1349
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "build-mcpb",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/anthropic-mcp-server-dev-f75f5b25ae94f4332be4ff5f18435741d2589bdb/skills/build-mcpb/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": false,
+  "description": "This skill should be used when the user wants to \"package an MCP server\", \"bundle an MCP\", \"make an MCPB\", \"ship a local MCP server\", \"distribute a local MCP\", discusses \".mcpb files\", mentions bundling a Node or Python runtime with their MCP server, or needs an MCP server that interacts with the lo",
+  "bytes": 7793,
+  "source_repo": "anthropics/claude-plugins-official",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   48926,
+   "2026-12-02",
+   "Apache-2.0",
+   false,
+   1349
+  ]
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "cli-anything",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/cli-anything/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Use when the user wants Codex to build, refine, test, validate, or list CLI-Anything harnesses for GUI applications or source repositories. Adapts the full CLI-Anything methodology to Codex without changing the generated Python harness format.",
+  "bytes": 6005,
+  "source_repo": "HKUDS/CLI-Anything",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": null
+ },
+ {
+  "family": "E-infra-security-platform",
+  "name": "cli-hub-meta-skill",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/cli-hub-meta-skill/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Discover agent-native CLIs for professional software. Access the live catalog to find tools for creative workflows, productivity, AI, and more.",
+  "bytes": 5463,
+  "source_repo": "HKUDS/CLI-Anything",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": null
+ }
+]

@@ -1,7 +1,7 @@
 ---
 name: humanizer-id-wacana-retorika
 description: Use when fixing kohesi paragraf & retorika naskah.
-version: 2.4.5
+version: 2.6.0
 author: Hafizh Muzani / Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -169,4 +169,31 @@ Sub-kaidah Humanizer ID. Muat berkas ini setelah `humanizer-id` (induk) menentuk
 2. **Pola:** tertukarnya pasangan nomina relasional dan waktu: *langganan/pelanggan*, *jam/pukul*, *tiap-tiap/masing-masing*, *pemelajar/pembelajar*, *permukiman/pemukiman*, *persebaran/penyebaran* → **Perbaikan:** *langganan* (pihak penyedia/toko) vs *pelanggan* (konsumen pembeli); *jam* (rentang durasi, mis. *selama dua jam*) vs *pukul* (titik saat spesifik, mis. *pukul 14.00 WIB*); *tiap-tiap* (posisi awal anteseden nomina) vs *masing-masing* (distributif posisi akhir); *pemelajar* (orang yang belajar/siswa/mahasiswa) vs *pembelajar* (pengajar/instruktur yang membelajarkan); *permukiman* (kawasan tempat tinggal) vs *pemukiman* (proses memukimkan); *persebaran* (kondisi/peta tersebarnya objek) vs *penyebaran* (tindakan aktif menyebarkan) — **Sebab:** diferensiasi nomina relasional & waktu (Penerbit BRIN).
 3. **Pola:** *sangat sempurna sekali* / *luar biasa sempurna* / *kurang lebih sekitar* / *semata-mata hanya* / *misteri rahasia* / *seperti ..., dan lain-lain* → **Perbaikan:** *sempurna* / *kurang lebih* atau *sekitar* / *semata-mata* atau *hanya* / *misteri* atau *rahasia* / pilih satu (partitif atau enumeratif terbuka) — **Sebab:** pembersihan pleonasme leksikal ekstrem & kontaminasi partitif: frasa pembuka *seperti/di antaranya/misalnya* dilarang diakhiri *dan lain-lain/dan sebagainya* (Penerbit BRIN).
 4. **Pola:** *semua lahan-lahan* / *semua faktor-faktor* / *mulai Maret sampai Mei* / *diprioritas* / *menunjukkan bahwa pada persentase N sangat rendah* / *menyatakan, bahwa* / *menemukan, bahwa* → **Perbaikan:** *semua lahan* atau *lahan-lahan* / *dari Maret sampai Mei*, *sejak Maret hingga Mei*, atau *mulai Maret hingga Mei* / *diprioritaskan* (pasif *di-* dari *memprioritaskan*) / *menunjukkan bahwa persentase N sangat rendah* / *menyatakan bahwa* — **Sebab:** kaidah sintaksis & pembentukan kata ilmiah: pleonasme kuantor jamak pada kata ulang dilarang; pasif berawalan *di-* wajib mempertahankan sufiks *-kan*; preposisi pemblokir subjek pada komplemen *bahwa* dihapus; koma sebelum konjungsi komplementer *bahwa* dilarang (Kantor Bahasa Kaltim).
+
+---
+
+### BW. Tanda Tulisan AI (*WP:AISIGNS*) & Tipografi EYD V (`AIS-001`..`AIS-010`)
+
+Rujukan: *Wikipedia:Signs of AI writing* (*WP:AISIGNS*), EYD Edisi V (SK 0424/I/BS.00.01/2022), Gorys Keraf (*Diksi dan Gaya Bahasa*; *Komposisi*), dan Pamusuk Eneste (*Buku Pintar Penyuntingan Naskah*); uraian lengkap di `references/wp-aisigns-indonesia.md`.
+
+1. **Pola:** klausa ekor partisipial kosong di akhir kalimat (*..., menyoroti pentingnya...*, *..., menggarisbawahi peran vital...*, *..., memastikan integrasi yang mulus...*) → **Perbaikan:** hapus klausa ekor atau ganti dengan bukti konkret terukur — **Sebab:** analisis dangkal (*superficial `-ing` analyses*) hanya mengulang klaim umum tanpa data baru (`AIS-001`).
+2. **Pola:** atribusi kabur (*para ahli berpendapat*, *banyak pengamat menilai*, *laporan industri menunjukkan*) dan pengantar menggurui (*penting untuk dicatat bahwa*, *perlu diingat bahwa*, *tak dapat dipungkiri bahwa*) → **Perbaikan:** sebutkan peneliti/lembaga/tahun secara eksplisit dan hapus frasa pengantar penunda fakta — **Sebab:** atribusi anonim dan nada didaktis menurunkan kredibilitas ilmiah/jurnalistik (`AIS-002`, `AIS-003`).
+3. **Pola:** sisa percakapan asisten (*Tentu, berikut...*, *Pertanyaan yang bagus*, *Semoga membantu!*), inflasi signifikansi (*berdiri sebagai simbol*, *menandai tonggak bersejarah*), paralelisme negatif (*bukan sekadar X, melainkan sebuah Y*), dan templat tantangan/prospek (*Meskipun memiliki banyak kelebihan, X menghadapi sejumlah tantangan*) → **Perbaikan:** bersihkan artefak chatbot dan sajikan fakta serta keterbatasan secara denotatif-spesifik (`AIS-004`..`AIS-007`).
+4. **Pola:** tanda pisah em-dash berspasi khas LLM (` — `), *synonym cycling* (mengganti nomina entitas yang sama di tiap kalimat), rentang semu (*mulai dari inovasi teknologi hingga dampak sosial*), *rule of three* mekanis, daftar ber-**boldface** di tiap kepala butir, *Title Case* ala Inggris, atau emoji di naskah formal → **Perbaikan:** tulis tanda pisah EYD V **tanpa spasi** (`kata—kata`) atau ganti koma/kurung (`AIS-008`), jaga konsistensi istilah (`AIS-009`), dan ikuti kapitalisasi judul serta penebalan proporsional EYD V (`AIS-010`).
+
+---
+
+### BX. Kohesi Paragraf, Kritik Sastra/Ilmiah & Esai (`PRG-003`, `KRT-001`..`002`, Siklus 51–52)
+
+1. **Pola:** paragraf melompat antaride tanpa konjungsi transisi yang logis → **Perbaikan:** pastikan satu gagasan pokok per paragraf yang ditopang kalimat pengembang terpadu dan transisi antarkalimat logis (`PRG-003`, Seri Penyuluhan Paragraf Badan Bahasa).
+2. **Pola:** ulasan kritik berupa pujian/celaan emosional tanpa kriteria (*sangat bagus sekali dan wajib dibaca*), atau esai opini tanpa penopang logis → **Perbaikan:** kritik wajib memakai penilaian evaluatif objektif berbasis kriteria analitis dan bukti tekstual (`KRT-001`); esai memadukan pernyataan persuasif, verba mental, konjungsi kausalitas, dan kata rujukan terukur (`KRT-002`; Modul Kritik Sastra & Esai Kelas XII Kemendikbud 2020).
+
+---
+
+### BY. Kohesi Paragraf, Argumentasi, Narasi Data & Retorika Lanjutan (`ARG-001`..`002`, `OPN-001`, `KOH-004`, `KOH-006`, `MBI-001`, `DBT-001`, `TBL-001`, `PRS-001`)
+
+1. **Pola:** satu paragraf memuat dua ide pokok (`ARG-001`), pencampuran deduksi-induksi tidak padu (`ARG-002`), atau penumpukan urutan sebab-akibat pada konjungsi antarkalimat (`OPN-001`) → **Perbaikan:** batasi satu ide pokok per paragraf, jaga alur deduksi/induksi yang konsisten, dan luruskan urutan sebab-akibat konjungsi antarkalimat.
+2. **Pola:** repetisi leksikal monoton subjek/objek >3 kali berturut-turut (`KOH-004`), pelesapan nomina inti tidak konsisten pada perincian koordinatif (`KOH-006`), atau penumpukan formulaik penanda kutipan *menurut ... sedangkan menurut ...* (`MBI-001`) → **Perbaikan:** variasikan pengacuan secara alami, samakan pola elipsis nomina inti dalam perincian, dan sintesiskan kutipan tanpa formula paralel berulang.
+3. **Pola:** sanggahan debat menyerang personal (*ad hominem*) (`DBT-001`), narasi tabel/grafik menyalin seluruh sel mentah (`TBL-001`), atau ajakan pidato persuasif tanpa fakta penopang (`PRS-001`) → **Perbaikan:** ajukan sanggahan debat berbasis data/argumen logis; narasikan tabel/grafik berurutan (judul → tren umum → angka puncak/terendah); dan topang ajakan persuasif (*mari, ayo, -lah*) dengan bukti serta pronomina inklusif *kita*.
+
 

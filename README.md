@@ -1,12 +1,23 @@
 # Backup setup OMP: SaKuRa-u
 
-Snapshot konfigurasi dan sumber **OMP default-profile** di Windows, diperbarui **21 November 2026**. Snapshot ini memuat routing Sol/Luna/Astra, definisi Astra, konfigurasi subagen global, serta skill dan pin runtime terbaru yang dipilih. Ini backup teks selektif, bukan installer atau image sistem.
+Snapshot konfigurasi dan sumber **OMP default-profile** di Windows, diperbarui **2 Desember 2026**. Snapshot ini memuat routing ekosistem Claude (Opus 5.5 sebagai model utama), struktur panduan baru (AGENTS inti + `ACTIVE.md` + `SKILL-ROUTING.md` + `POLICY-DOMAINS.md`), hasil audit 199 skill, serta skill dan pin runtime terbaru. Ini backup teks selektif, bukan installer atau image sistem.
+
+## Yang baru — 2 Desember 2026
+
+- **Model:** jalur OpenAI Codex dihapus (Codex menolak `gpt-6.2-sol` untuk akun ChatGPT). Routing kini sepenuhnya Claude; lihat tabel di bawah.
+- **Panduan dirampingkan:** `AGENTS.md` dari 85 KB menjadi 5,6 KB inti. Versi aktif ada di satu tempat ([ACTIVE.md](home/.omp/agent/ecosystem/ACTIVE.md)), tim skill lead/support di [SKILL-ROUTING.md](home/.omp/agent/ecosystem/SKILL-ROUTING.md), aturan domain lama utuh di [POLICY-DOMAINS.md](home/.omp/agent/ecosystem/POLICY-DOMAINS.md).
+- **Audit 199 skill:** setiap skill dinilai pada panduan, gerbang bukti, kecocokan OMP/Windows, biaya konteks, dan kesegaran upstream; lead per tahap dipilih dari penilaian itu. [Laporan per skill](home/.omp/agent/ecosystem/measurements/omp-audit-20261202/SKILL-AUDIT.md) · [proposal yang disetujui](home/.omp/agent/ecosystem/measurements/omp-audit-20261202/PROPOSAL-FINAL.md) · [hasil eksekusi per slice](home/.omp/agent/ecosystem/measurements/omp-audit-20261202/apply/).
+- **Semua skill otomatis menurut scope.** Hanya `setup-matt-pocock-skills` dan `i-have-adhd` yang tetap manual; skill tersembunyi flag vendor dipakai lewat pointer routing.
+- **Tambahan:** `docx`, `pdf`, `xlsx` (Anthropic, Apache-2.0) dan `fp-check`, `differential-review`, `variant-analysis`, `sharp-edges`, `property-based-testing`, `semgrep-rule-creator` (Trail of Bits, CC-BY-SA-4.0). `agency-document-generator` diabaikan.
+- **Dicabut:** agent-reach (CLI, browser, sesi, skill). `motion` sengaja tetap versi lama karena upstream membuang panduan lokal demi MCP jarak jauh. Headroom ditahan.
+- **Memory:** wrapper Supermemory mencatat ID yang ditulis ke `memory-ids.json` (tanpa isi fakta; file itu tidak disnapshot); `bun ecosystem/runtime/memory.ts ids` menampilkannya.
+- **Setelah auto-update OMP:** `node ecosystem/runtime/post-update-check.mjs` membandingkan discovery skill dan tool MCP dengan [baseline](home/.omp/agent/ecosystem/measurements/post-update-baseline.json).
 
 ## Isi dan sumber kebenaran
 
 - `home/.omp/agent/AGENTS.md`: aturan global pengguna.
 - `home/.omp/agent/config.yml`, `models.yml`, `mcp.json`: konfigurasi OMP, custom model/provider yang sudah ada, dan empat MCP: Publish or Perish, Context7, REA, Semgrep. `models.yml` memuat konfigurasi aicenter serta perintah pengambilan credential melalui bridge DPAPI, bukan nilai credential; menyalinnya tidak menyiapkan credential atau membuktikan endpoint dapat diakses.
-- `home/.omp/agent/agents/astra-analyst.md`: subagen Astra khusus analisis read-only.
+- `home/.omp/agent/agents/deep-analyst.md`: subagen analisis read-only (`@slow`, Opus 5.5 high).
 - `home/.omp/agent/skills/`, `home/.agents/skills/`: skills OMP-only dan shared beserta file pendukung teks.
 - `home/.omp/agent/extensions/`: sumber ekstensi lokal, termasuk RTK dan integrasi Orca.
 - `home/.omp/plugins/`, `home/.omp/marketplaces.json`: registrasi dan sumber plugin Ponytail.
@@ -21,35 +32,28 @@ Waktu pembaruan UTC ada pada `updatedAt` di manifest. Catatan measurements berta
 
 ## Mulai sesi baru di Orca
 
-Buka terminal Orca dan mulai **sesi OMP baru** tanpa selector model/effort tambahan. Sesi biasa langsung memakai **GPT-6.2 Sol `medium`**; tidak perlu `/vibe`. OMP yang memilih model untuk role dan subagen saat dipanggil. Orca menyediakan terminal/worktree, bukan router model. Sesi yang di-resume atau konfigurasi proyek dapat memakai pilihan berbeda. Selector Sol dipin: versi Sol berikutnya tidak menggantinya otomatis.
+Buka terminal Orca dan mulai **sesi OMP baru**. Sesi biasa memakai **Claude Opus 5.5**; OMP memilih model untuk role dan subagen saat dipanggil. Sesi yang di-resume dapat mempertahankan model lamanya.
 
 | Jalur | Model dan effort |
 |---|---|
-| Sesi biasa, `@default`, worker `task`, `reviewer`, Vibe `good` | GPT-6.2 Sol `medium` |
-| `@smol`, `scout`, `sonic`, Vibe `fast` | GPT-6 Luna `low` |
-| `@slow`, `@plan`, `security-reviewer`, `astra-analyst` | GPT-6.2 Astra `high` |
-| `vision`, `commit` | `@default` |
-| `judge` | GPT-6 Luna via Codex, tanpa fallback chain `judge` |
+| Sesi biasa, `@default`, `vision`, `reviewer` | Claude Opus 5.5 (`reviewer` medium) |
+| Worker `task`, `scout` | Claude Sonnet 5.5 (`medium` / `low`) |
+| `@smol`, `sonic`, `commit`, `judge` | Claude Haiku 5.5 (`low`) |
+| `@slow`, `@plan`, `security-reviewer`, `deep-analyst` | Claude Opus 5.5 `high` |
 
-`astra-analyst` hanya mendapat `read`, `grep`, `glob`; induk tetap menangani keputusan, edit, dan verifikasi. Routing model worker otomatis **setelah dispatch**, tetapi delegasi bukan wajib untuk setiap prompt. `/vibe` mengubah alur kerja ke Vibe; Plan dapat beralih ke Astra dan kembali ke Sol saat dipause. Effort `high` atau `auto` pada sesi induk adalah pilihan sesi, bukan perubahan global atau pengganti effort worker yang dipin. Pertahankan `medium` sebagai baseline; `high` dapat menambah waktu atau pemakaian.
-
-`task.maxConcurrency: 4` membatasi worker native `task`, bukan seluruh sesi Orca atau Orca Orchestration. `composer.predictions: false` mematikan prediksi ketikan, bukan kemampuan Sol menjawab. Badge menunjukkan model worker yang dipilih; `tier.subagent: none` tidak meminta tier premium untuk worker. `models.noJudge: true` menonaktifkan jalur native Decisions; role `judge` berbasis prompt tetap dikonfigurasi ke Luna. Ini bukan jaminan fitur Find tersedia atau semua panggilan latar memakai Luna.
-
-[Ringkasan pilot dan cara memeriksa routing](home/.omp/agent/ecosystem/measurements/model-routing-20261121/PUBLIC-RESULTS.md) · [Prompt riset](home/.omp/agent/ecosystem/measurements/model-routing-20261121/PROMPT.md) · [Peta dokumentasi OMP](home/.omp/agent/ecosystem/measurements/model-routing-20261121/OMP-DOCS-MAP.md).
+Setiap role diuji dengan satu tugas pendek saat cutover (Haiku 3,3 dtk, Sonnet 4,9 dtk, Opus membaca config dengan benar). `scout` memakai Sonnet karena konteks Haiku 5.5 hanya 100K. `task.maxConcurrency: 4` membatasi worker native `task`.
 
 ## Versi dan riwayat baseline
 
-Baseline 21 Oktober 2026 memakai OMP `18.12.5`, Node `24.19.0` dan Bun `1.4.2`. Pembaruan 22 Oktober menambahkan subset Agency Agents; wave routing 24 Oktober mencatat 90 skill. Pembaruan 31 Oktober mencatat OMP `18.14.1` dan 96 skill global (93 metadata terlihat, tiga eksplisit). Angka dan hasil smoke Oktober tetap **historis**, bukan keadaan terkini.
+Baseline 21 Oktober 2026 memakai OMP `18.12.5`; angka dan smoke Oktober–November tetap **historis**.
 
-Host asal: OMP `19.0.1`, Orca `1.4.266`, Node `24.22.3`, Bun `1.4.4` dan Python `3.14.10`. Pin aktif mencakup Ponytail `5.3.3`, RTK `1.2.0`, Context7 MCP `4.7.3`, Semgrep `1.185.0`, REA `6.9.0` (skill 62), Supermemory SDK `5.1.2`, ARS `3.24.3`, dan Modern Web Guidance `1.0.1`. [Catatan cutover runtime](home/.omp/agent/ecosystem/measurements/environment-apply-20261117/USAGE.md) membedakan versi, bukti, dan prasyarat. Snapshot ini tidak meng-upgrade runtime.
+Host asal 2 Desember: OMP `19.4.1` (auto-update aktif), Node `24.23.0`, Bun `1.4.5`, Git `2.56.1.windows.1`, gh `2.106.0`, Python `3.14.10`. Pin aktif: Ponytail `5.3.3`, RTK `1.3.0`, Context7 MCP `4.9.2`, Semgrep `1.187.0`, REA `7.0.0` (Evidence format 2), Supermemory SDK `5.1.2`, ARS `3.24.5`, Impeccable `4.13.0`, Humanizer ID `2.6.0`, HyperFrames `0.10.7`, last30days `4.8.1`, Graphify `0.9.124`, Spec Kit `1.4.6`, Modern Web Guidance `1.0.3`. Daftar lengkap: [ACTIVE.md](home/.omp/agent/ecosystem/ACTIVE.md) dan `versions` di manifest.
 
-[Katalog discovery 21 November](home/.omp/agent/ecosystem/measurements/model-routing-20261121/SKILL-KATALOG.md) mencatat **199 command skill global** dan **215 pada Onboarding** dengan ekstensi dimatikan untuk probe. Jumlah tersebut bukan jumlah workflow yang diuji, bukan klaim discovery restore, dan tidak mencakup command tambahan dari plugin/ekstensi. Catatan 13 November (191 global) tetap historis.
-
-Ledger atau laporan lama dapat menyebut pin/hasil sebelumnya. Cocokkan konfigurasi aktif dan acceptance per komponen; keberadaan source kandidat upgrade tidak berarti versi itu aktif. Tidak ada klaim seluruh skill cocok byte dengan upstream terbaru atau semua integrasi diuji ulang pada tanggal snapshot.
+Discovery native 2 Desember: **206 command skill global**; MCP `publish_or_perish` 3, `context7` 2, `rea` 274, `semgrep` 3 tool. Ini bukan jumlah workflow yang diuji atau klaim restore berhasil.
 
 ## Skill dan routing saat ini
 
-Indeks penggunaan: [katalog skill](home/.omp/agent/ecosystem/measurements/model-routing-20261121/SKILL-KATALOG.md) dan [aturan pemilihan](home/.omp/agent/ecosystem/SKILL-ROUTING.md). Prompt natural memilih lead sesuai tugas; metadata tidak membuktikan workflow atau memberi izin eksekusi. Skill OMP lokal, shared, source terpin, dan plugin discovery tidak selalu menghasilkan nama yang sama di setiap workspace.
+Indeks penggunaan: [tim skill per tahap](home/.omp/agent/ecosystem/SKILL-ROUTING.md) dan [laporan audit per skill](home/.omp/agent/ecosystem/measurements/omp-audit-20261202/SKILL-AUDIT.md). Bagian bertanggal di bawah ini adalah riwayat; bila bertentangan, tim skill 2 Desember menang.
 
 Delapan skill marketing baru: `social`, `content-strategy`, `copywriting`, `product-marketing`, `copy-editing`, `revops`, `emails`, `marketing-loops` (Marketing Skills `2.14.25`, MIT). Bedakan penulisan baru dari penyuntingan copy; scope CRM, email, dan loop adalah panduan/rancangan, bukan izin mengirim, menjadwalkan, atau mengaktifkan otomasi. Tambahan dan pembaruan lain mencakup SEO schema/hreflang, REA, Orca, Impeccable `4.9.1`, Humanizer ID `2.4.5`, humanizer `4.0.0`, Stack Diagram `0.6.0`, dan kontrak E2E `e2e@0.23.1` + `@e2e-dev/web@0.16.0` untuk setup proyek baru yang diotorisasi. [FigCraft `0.18.1`](home/.omp/agent/ecosystem/measurements/figcraft-install-20261117/USAGE.md) terdokumentasi sebagai CLI resmi portable; binary tidak disalin dan tidak ada skill komunitas FigCraft yang diaktifkan.
 
@@ -174,7 +178,7 @@ Verifier menolak path absolut/traversal, nama tidak portable untuk Windows, dupl
 
 `--self-test` memakai fixture in-memory untuk byte/hash berubah, missing/unlisted, duplikat, traversal, path terlarang, metadata sumber, UTF-8/NUL dan header biner; tidak membuat fixture di disk. Perintah normal memvalidasi format kedua hash tetapi hanya membandingkan hash backup (`sha256`), bukan `sourceSha256` terhadap instalasi asal yang tidak tersedia pada clone. Hash sumber berbeda sah untuk metadata yang dire­daksi. Manifest harus berasal dari sumber tepercaya: hash yang cocok bukan autentikasi penerbit, scan secret, validasi isi semua kode, atau bukti restore berhasil.
 
-Host asal memakai Node `24.22.3`; kompatibilitas Node lama dan restore lintas OS belum diverifikasi. Payload menyertakan launcher Windows, ketergantungan DPAPI, dan path absolut Windows. Dukungan long paths tetap diperlukan. `.gitattributes` mempertahankan byte `home/**`. Jalankan verifier pada checkout yang tidak sedang dimutasi; verifier bukan sandbox.
+Host asal memakai Node `24.23.0`; kompatibilitas Node lama dan restore lintas OS belum diverifikasi. Payload menyertakan launcher Windows, ketergantungan DPAPI, dan path absolut Windows. Dukungan long paths tetap diperlukan. `.gitattributes` mempertahankan byte `home/**`. Jalankan verifier pada checkout yang tidak sedang dimutasi; verifier bukan sandbox.
 
 ## Tidak disertakan
 
@@ -187,11 +191,11 @@ Login OMP/GitHub dan credential integrasi yang dibutuhkan harus disiapkan ulang 
 ## Pemulihan manual yang aman
 
 1. Clone repositori. Pada Windows, gunakan `git -c core.longpaths=true clone https://github.com/SaKuRa-u/omp-setup.git` untuk path sumber yang panjang. Tinjau README, manifest, dan verifier; jalankan pemeriksaan luring di atas. Backup konfigurasi mesin tujuan terlebih dahulu.
-2. Pasang hanya OMP, Node/Bun, Git dan tool yang dipilih dari distribusi resmi. Untuk pin dan prasyarat Windows, baca [catatan cutover aktif](home/.omp/agent/ecosystem/measurements/environment-apply-20261117/USAGE.md). Semgrep aktif memakai `ecosystem/runtime/semgrep/1.185.0/`; binary dan venv tidak tersedia di backup. Jangan menjalankan installer massal dari skill atau laporan historis.
+2. Pasang hanya OMP, Node/Bun, Git dan tool yang dipilih dari distribusi resmi. Untuk pin dan prasyarat Windows, baca [catatan cutover aktif](home/.omp/agent/ecosystem/measurements/environment-apply-20261117/USAGE.md). Semgrep aktif memakai `ecosystem/runtime/semgrep/1.187.0/`; binary dan venv tidak tersedia di backup. Jangan menjalankan installer massal dari skill atau laporan historis.
 3. Hentikan OMP. Pilih dan salin berkas `home/` ke direktori home pengguna tujuan secara manual; jangan mengganti seluruh profil atau menimpa konfigurasi host lain. Pertahankan struktur `.omp`/`.agents`, sumber yang dirujuk, notices dan lisensi. Tidak ada restore otomatis.
 4. Path absolut masih menunjuk `C:/Users/Indrimeilla-PC`. Sesuaikan salinan konfigurasi aktif, path discovery skill/shared, registrasi plugin, launcher, policy, serta executable mesin tujuan. Jangan melakukan search/replace massal pada manifest, measurements, hash, atau sumber vendor. Verifier berlaku pada clone asli sebelum migrasi, bukan salinan aktif yang sudah Anda ubah.
 5. Tinjau `config.yml`, `models.yml`, `mcp.json`, source provider, ekstensi dan plugin **sebelum memulai OMP**. Pengguna mempertahankan `tools.approvalMode: yolo` dan `dev.autoqaConsent: granted`; pilih ulang kebijakan persetujuan mesin tujuan dengan sadar. Memory tetap `off`. Custom model aicenter memakai bridge `ecosystem/runtime/credentials.ps1` dan credential DPAPI lokal yang harus disiapkan ulang; periksa path PowerShell/bridge tanpa menjalankan perintah credential hanya untuk meninjau snapshot. Ini provider existing, bukan akun atau credential yang dibundel. Nonaktifkan MCP/provider/ekstensi yang belum ditinjau atau belum siap. Startup dapat menjalankan kode dengan hak akun pengguna; konfigurasi bukan izin baru untuk audit berbayar, cloud, deploy atau capture memory.
-6. Pulihkan dependency selektif dari rilis dan lockfile terpin setelah meninjau lifecycle scripts. Pakai `rea-agents@6.9.0`; jangan campur schema/bundle Evidence dengan REA 6.5. Peroleh PoP CLI vendor `8.19.5300` lalu cocokkan signature/hash. Pulihkan indeks dan aset runtime Modern Web Guidance `1.0.1`, distribusi lengkap ARS `3.24.3` jika diperlukan, serta dependensi HyperFrames `0.9.61` (browser nonprofil-user dan FFmpeg/ffprobe). Launcher dan lockfile bukan instalasi siap jalan.
+6. Pulihkan dependency selektif dari rilis dan lockfile terpin setelah meninjau lifecycle scripts. Pakai `rea-agents@7.0.0` (Evidence format 2); jangan campur bundle Evidence lama. Peroleh PoP CLI vendor `8.19.5300` lalu cocokkan signature/hash. Pulihkan indeks dan aset runtime Modern Web Guidance `1.0.3`, distribusi lengkap ARS `3.24.5` jika diperlukan, serta dependensi HyperFrames `0.10.7` (browser nonprofil-user dan FFmpeg/ffprobe). Launcher dan lockfile bukan instalasi siap jalan.
 7. Buat ulang state/cache/temp yang benar-benar dirujuk launcher. Semgrep memerlukan konfigurasi `state/settings.yml`, log/cache dan `state/tmp`; state asli sengaja tidak dibackup. Periksa telemetry/metrics sebelum menjalankan tool. Membuat direktori saja tidak menggantikan konfigurasi state yang diperlukan.
 8. Buat credential baru melalui alur DPAPI yang disetujui. Jangan menaruh secret pada berkas tracked, argumen CLI, environment global, atau chat. DPAPI dari mesin lama tidak portable. Token yang pernah terekspos harus dicabut, bukan dipakai ulang.
 9. Pasang RTK resmi sesuai pin bila diperlukan; executable tidak disertakan. Salin konfigurasi `home/AppData/Roaming/rtk/config.toml` secara selektif ke `%APPDATA%/rtk/config.toml`, sesuaikan path database/PATH, dan periksa telemetry. Ekstensi Orca memerlukan aplikasi/integrasi Orca yang sesuai; aplikasinya tidak disertakan. Pulihkan aset/font/template nonteks yang benar-benar dirujuk hanya dari sumber resmi dan setelah memeriksa hak penggunaannya; omission dapat membuat render atau contoh gagal meski hash snapshot cocok.

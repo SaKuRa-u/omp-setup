@@ -330,6 +330,66 @@
           "asing": "marketplace",
           "baku": "lokapasar",
           "catatan": "Buku Siswa Kelas XII (Kemendikbudristek, hlm. 146)."
+        },
+        {
+          "asing": "airworthy",
+          "baku": "laik terbang",
+          "catatan": "Padanan resmi Pusat Bahasa (BPBI 2 Istilah)."
+        },
+        {
+          "asing": "vacuum cleaner",
+          "baku": "pengisap debu",
+          "catatan": "Padanan resmi Pusat Bahasa (BPBI 2 Istilah)."
+        },
+        {
+          "asing": "basement",
+          "baku": "basemen / ruang bawah tanah",
+          "catatan": "Padanan resmi Pusat Bahasa (BPBI 2 Istilah)."
+        },
+        {
+          "asing": "online",
+          "baku": "daring / dalam jaringan",
+          "catatan": "Padanan kreasi resmi Badan Bahasa (Baharman, UNM, hlm. 12, 14)."
+        },
+        {
+          "asing": "email",
+          "baku": "pos-el / surat elektronik (surel)",
+          "catatan": "KBBI & Yahya dkk. (KREDO UMK 2018, hlm. 63)."
+        },
+        {
+          "asing": "download",
+          "baku": "unduh",
+          "catatan": "Padanan resmi Badan Bahasa bidang TI (Zaim, UNP 2018, hlm. 2)."
+        },
+        {
+          "asing": "upload",
+          "baku": "unggah",
+          "catatan": "Padanan resmi Badan Bahasa bidang TI (Zaim, UNP 2018, hlm. 2)."
+        },
+        {
+          "asing": "offline",
+          "baku": "luring / luar jaringan",
+          "catatan": "Lawan dari daring (Zaim, UNP 2018, hlm. 2)."
+        },
+        {
+          "asing": "mouse",
+          "baku": "tetikus",
+          "catatan": "Perangkat keras penunjuk (Zaim, UNP 2018, hlm. 2)."
+        },
+        {
+          "asing": "spreadsheet",
+          "baku": "lembar lajur / lembar sebar",
+          "catatan": "Perangkat lunak pengolah data tabel berbasis baris dan kolom (Pengindonesiaan Ed. 2, Pusat Bahasa 2005)."
+        },
+        {
+          "asing": "developer",
+          "baku": "pengembang",
+          "catatan": "Perancang/pembangun perangkat lunak atau kawasan properti (Pengindonesiaan Ed. 2, Pusat Bahasa 2005, hlm. 2)."
+        },
+        {
+          "asing": "timer",
+          "baku": "pengatur waktu",
+          "catatan": "Peranti pengatur nyala-mati perangkat otomatis (Oktavia, Karenisa dkk., Bahan Ajar Pengayaan Bahasa Indonesia, Badan Bahasa 2017, hlm. 77)."
         }
       ]
     },
@@ -385,6 +445,61 @@
           "asing": "subpoena",
           "baku": "surat panggilan pengadilan",
           "catatan": "Perintah resmi menghadap pengadilan."
+        },
+        {
+          "asing": "addendum",
+          "baku": "adendum / lampiran tambahan",
+          "catatan": "Ketentuan atau pasal tambahan yang mengubah atau melengkapi kontrak pokok (KBBI & PASTI)."
+        },
+        {
+          "asing": "affidavit",
+          "baku": "afidavit / surat pernyataan bersumpah",
+          "catatan": "Pernyataan tertulis di bawah sumpah yang digunakan sebagai alat bukti (KBBI & PASTI)."
+        },
+        {
+          "asing": "amicus curiae",
+          "baku": "sahabat pengadilan",
+          "catatan": "Pihak ketiga yang tidak berperkara tetapi menyampaikan pendapat hukum bagi majelis hakim (PASTI)."
+        },
+        {
+          "asing": "bailout",
+          "baku": "dana talangan",
+          "catatan": "Bantuan keuangan darurat untuk menyelamatkan lembaga dari kepailitan (KBBI & PASTI)."
+        },
+        {
+          "asing": "class action",
+          "baku": "gugatan perwakilan kelompok",
+          "catatan": "Gugatan yang diajukan satu orang atau lebih yang mewakili kepentingan kelompok (PERMA No. 1/2002 & PASTI)."
+        },
+        {
+          "asing": "disclaimer",
+          "baku": "sangkalan / pernyataan pelepasan tanggung jawab",
+          "catatan": "Pernyataan hukum untuk membatasi atau melepaskan tanggung jawab atas isi dokumen/layanan (PASTI)."
+        },
+        {
+          "asing": "injunction",
+          "baku": "putusan sela / perintah larangan pengadilan",
+          "catatan": "Perintah pengadilan untuk menghentikan atau mewajibkan suatu tindakan hukum (PASTI)."
+        },
+        {
+          "asing": "jurisprudence",
+          "baku": "yurisprudensi",
+          "catatan": "Ajaran hukum yang tersusun dari dan dalam peradilan yang berkekuatan hukum tetap (KBBI)."
+        },
+        {
+          "asing": "power of attorney",
+          "baku": "surat kuasa",
+          "catatan": "Dokumen pemberian wewenang hukum dari pemberi kuasa kepada penerima kuasa (PASTI)."
+        },
+        {
+          "asing": "whistleblower",
+          "baku": "pelapor pelanggaran",
+          "catatan": "Pihak internal atau eksternal yang melaporkan dugaan pelanggaran hukum atau etika (PASTI & LPSK)."
+        },
+        {
+          "asing": "forensic linguistics",
+          "baku": "linguistik forensik",
+          "catatan": "Kajian kebahasaan untuk pembuktian hukum, BAP, dan persidangan (Juknis KKLP Pembinaan dan Bahasa Hukum, Badan Bahasa 2022, hlm. 20)."
         }
       ]
     },
@@ -425,6 +540,111 @@
           "asing": "stand up comedy",
           "baku": "komedi tunggal",
           "catatan": "Buku Siswa Kelas XII (Kemendikbudristek, hlm. 201)."
+        },
+        {
+          "asing": "commuter line",
+          "baku": "kereta komuter",
+          "catatan": "Padanan pers resmi (Baharman, UNM, hlm. 13)."
+        },
+        {
+          "asing": "busway",
+          "baku": "jalur bus",
+          "catatan": "Padanan istilah transportasi publik (Baharman, UNM, hlm. 13)."
+        },
+        {
+          "asing": "reshuffle",
+          "baku": "perombakan",
+          "catatan": "Mis. perombakan kabinet dalam berita politik (Baharman, UNM, hlm. 13-14)."
+        },
+        {
+          "asing": "selfie",
+          "baku": "swafoto",
+          "catatan": "Padanan kreasi KBBI (Baharman, UNM, hlm. 13-14)."
+        },
+        {
+          "asing": "rising star",
+          "baku": "bintang baru",
+          "catatan": "Atau 'bintang yang bersinar' (Baharman, UNM, hlm. 13)."
+        },
+        {
+          "asing": "public figure",
+          "baku": "figur publik / tokoh masyarakat",
+          "catatan": "DiSastra (2021) & KBBI."
+        },
+        {
+          "asing": "storyteller",
+          "baku": "pencerita / penutur cerita",
+          "catatan": "Komunikasi Perusahaan BRIN (2022, hlm. 30)."
+        },
+        {
+          "asing": "content creator",
+          "baku": "pencipta konten / kreator konten",
+          "catatan": "Pinjam terjemah baku (Buletin MABBIM Vol. 15, 2024, hlm. 19)."
+        },
+        {
+          "asing": "anchorman",
+          "baku": "penyiar utama / pembawa berita utama",
+          "catatan": "Pemandu utama program berita televisi atau radio (KBBI & PASTI)."
+        },
+        {
+          "asing": "byline",
+          "baku": "baris nama penulis",
+          "catatan": "Baris kredit yang mencantumkan nama wartawan atau penulis artikel (PASTI)."
+        },
+        {
+          "asing": "deadline",
+          "baku": "tenggat",
+          "catatan": "Batas waktu penyerahan naskah atau penayangan berita (KBBI & Pedoman Bahasa Pers)."
+        },
+        {
+          "asing": "embargo",
+          "baku": "larangan siar sementara",
+          "catatan": "Kesepakatan menunda penyiaran berita hingga waktu yang ditentukan narasumber (PASTI)."
+        },
+        {
+          "asing": "feature",
+          "baku": "karangan khas",
+          "catatan": "Tulisan jurnalistik bernuansa mendalam dan humanis di luar berita lempang (KBBI & PASTI)."
+        },
+        {
+          "asing": "headline",
+          "baku": "tajuk utama / kepala berita",
+          "catatan": "Judul berita utama halaman muka surat kabar atau portal berita (KBBI & PASTI)."
+        },
+        {
+          "asing": "infographic",
+          "baku": "infografik",
+          "catatan": "Penyajian data atau berita dalam bentuk visual grafis terpadu (KBBI)."
+        },
+        {
+          "asing": "live streaming",
+          "baku": "siaran langsung daring",
+          "catatan": "Penyiaran audio-video secara waktu nyata melalui jaringan internet (PASTI)."
+        },
+        {
+          "asing": "press release",
+          "baku": "siaran pers",
+          "catatan": "Keterangan tertulis resmi lembaga yang diedarkan kepada media massa (KBBI & PASTI)."
+        },
+        {
+          "asing": "prime time",
+          "baku": "jam tayang utama",
+          "catatan": "Rentang waktu penyiaran dengan jumlah pemirsa tertinggi (PASTI)."
+        },
+        {
+          "asing": "doorstop interview",
+          "baku": "wawancara cegat",
+          "catatan": "Wawancara singkat mendadak terhadap narasumber/pejabat saat keluar ruangan (Ridho dkk., Menjadi Jurnalis Milenial, Kemendikbudristek 2021, hlm. 32 & PASTI)."
+        },
+        {
+          "asing": "mass rapid transit (MRT)",
+          "baku": "moda raya terpadu",
+          "catatan": "Padanan baku sistem angkutan cepat massal pada bahasa pers (Baharman, UNM, Repositori ID 11100, hlm. 13-14 & KBBI)."
+        },
+        {
+          "asing": "light rail transit (LRT)",
+          "baku": "lintas rel terpadu",
+          "catatan": "Padanan baku kereta ringan perkotaan pada bahasa pers dan dokumen publik (Baharman, UNM, Repositori ID 11100, hlm. 13 & Kemenhub)."
         }
       ],
       "kaidah_ekonomi_kata": [
@@ -677,6 +897,121 @@
           "asing": "outsourcing",
           "baku": "alih daya",
           "catatan": "Buku Siswa Kelas XII (Kemendikbudristek, hlm. 201)."
+        },
+        {
+          "asing": "after-sales service",
+          "baku": "layanan pascajual",
+          "catatan": "Padanan resmi Pusat Bahasa (BPBI 2 Istilah)."
+        },
+        {
+          "asing": "customer service",
+          "baku": "layanan pelanggan / layanan nasabah",
+          "catatan": "Padanan resmi Pusat Bahasa (BPBI 2 Istilah)."
+        },
+        {
+          "asing": "cash flow",
+          "baku": "arus kas",
+          "catatan": "Padanan resmi Pusat Bahasa (BPBI 2 Istilah)."
+        },
+        {
+          "asing": "overbooking",
+          "baku": "tempah lajak",
+          "catatan": "Padanan resmi Pusat Bahasa (BPBI 2 Istilah)."
+        },
+        {
+          "asing": "due diligence",
+          "baku": "uji tuntas / kecermatpatutan",
+          "catatan": "Padanan resmi Pusat Bahasa (BPBI 2 Istilah)."
+        },
+        {
+          "asing": "site plan",
+          "baku": "rencana tapak",
+          "catatan": "Padanan resmi Pusat Bahasa (BPBI 2 Istilah)."
+        },
+        {
+          "asing": "master plan",
+          "baku": "rencana induk",
+          "catatan": "Padanan resmi Pusat Bahasa (BPBI 2 Istilah)."
+        },
+        {
+          "asing": "standby loan",
+          "baku": "pinjaman siaga",
+          "catatan": "Padanan resmi Pusat Bahasa (BPBI 2 Istilah)."
+        },
+        {
+          "asing": "showroom",
+          "baku": "ruang pamer / ruang peraga",
+          "catatan": "Padanan resmi Pusat Bahasa (BPBI 2 Istilah)."
+        },
+        {
+          "asing": "boarding pass",
+          "baku": "pas naik",
+          "catatan": "Padanan resmi Pusat Bahasa (BPBI 2 Istilah)."
+        },
+        {
+          "asing": "community relation",
+          "baku": "hubungan masyarakat",
+          "catatan": "Padanan penerjemahan (Baharman, UNM, hlm. 12 Tabel 2)."
+        },
+        {
+          "asing": "year to date",
+          "baku": "sejauh tahun ini",
+          "catatan": "Istilah laporan kinerja keuangan (Baharman, UNM, hlm. 13 Tabel 2)."
+        },
+        {
+          "asing": "month to month",
+          "baku": "bulan ke bulan",
+          "catatan": "Pembandingan periode bulanan (Baharman, UNM, hlm. 13 Tabel 2)."
+        },
+        {
+          "asing": "hard copy",
+          "baku": "salinan cetak / naskah cetak",
+          "catatan": "Komunikasi Perusahaan BRIN (2022, hlm. 20)."
+        },
+        {
+          "asing": "cottage",
+          "baku": "pondok",
+          "catatan": "Padanan usaha akomodasi wisata (Yayuk, Semiloka 2019, hlm. 272)."
+        },
+        {
+          "asing": "food and beverage",
+          "baku": "makanan dan minuman",
+          "catatan": "Padanan sektor perhotelan/usaha kuliner (Yayuk, Semiloka 2019, hlm. 271)."
+        },
+        {
+          "asing": "joint venture",
+          "baku": "usaha patungan",
+          "catatan": "Kerja sama dua perusahaan atau lebih dalam proyek/badan usaha bersama (Pengindonesiaan Kata dan Ungkapan Asing Ed. 2, Pusat Bahasa 2005)."
+        },
+        {
+          "asing": "franchise",
+          "baku": "waralaba",
+          "catatan": "Hak khusus menjual produk/layanan dengan merek dan sistem bisnis pemberi lisensi (Pengindonesiaan Ed. 2, Pusat Bahasa 2005)."
+        },
+        {
+          "asing": "turnover",
+          "baku": "perputaran / omzet",
+          "catatan": "Tingkat perputaran modal, penjualan, atau pergantian tenaga kerja (Pengindonesiaan Ed. 2, Pusat Bahasa 2005)."
+        },
+        {
+          "asing": "down payment",
+          "baku": "uang muka",
+          "catatan": "Pembayaran awal sebagian harga sebagai tanda jadi transaksi (Pengindonesiaan Ed. 2, Pusat Bahasa 2005)."
+        },
+        {
+          "asing": "wholesale",
+          "baku": "grosir / perdagangan besar",
+          "catatan": "Penjualan barang dalam jumlah besar kepada pengecer atau distributor (Pengindonesiaan Ed. 2, Pusat Bahasa 2005)."
+        },
+        {
+          "asing": "broker",
+          "baku": "pialang",
+          "catatan": "Perantara perdagangan saham, valuta, properti, atau komoditas (Pengindonesiaan Ed. 2, Pusat Bahasa 2005)."
+        },
+        {
+          "asing": "track record",
+          "baku": "rekam jejak",
+          "catatan": "Riwayat kinerja atau pengalaman seseorang/lembaga (Oktavia, Karenisa dkk., Badan Bahasa 2017, hlm. 92)."
         }
       ]
     },
@@ -767,6 +1102,56 @@
           "asing": "dangling modifier",
           "baku": "pewatas tergantung",
           "catatan": "Frasa penjelas yang tidak memiliki acuan subjek yang jelas."
+        },
+        {
+          "asing": "library research",
+          "baku": "penelitian kepustakaan / kajian pustaka",
+          "catatan": "DE_JOURNAL (2023) & KBBI."
+        },
+        {
+          "asing": "discourse",
+          "baku": "wacana",
+          "catatan": "Padanan resmi (Kridalaksana, Daftar Istilah Linguistik 1979, hlm. 12)."
+        },
+        {
+          "asing": "deep structure",
+          "baku": "struktur batin",
+          "catatan": "Bukan 'struktur dalam' (Kridalaksana 1979, hlm. 20; DIL-008)."
+        },
+        {
+          "asing": "surface structure",
+          "baku": "struktur lahir",
+          "catatan": "Bukan 'struktur luar/permukaan' (Kridalaksana 1979, hlm. 28)."
+        },
+        {
+          "asing": "paraphrase",
+          "baku": "parafrase",
+          "catatan": "Adaptasi baku KBBI (Kridalaksana 1979, hlm. 28)."
+        },
+        {
+          "asing": "ambiguity",
+          "baku": "ketaksaan / ambiguitas",
+          "catatan": "Padanan resmi (Kridalaksana 1979, hlm. 2)."
+        },
+        {
+          "asing": "redundancy",
+          "baku": "kelimpahan / kelewahan",
+          "catatan": "Atau kelewahan dalam analisis wacana (Kridalaksana 1979, hlm. 33)."
+        },
+        {
+          "asing": "colloquialism",
+          "baku": "ragam tak resmi",
+          "catatan": "Padanan resmi (Kridalaksana 1979, hlm. 8)."
+        },
+        {
+          "asing": "metalanguage",
+          "baku": "metabahasa",
+          "catatan": "Padanan resmi (Kridalaksana 1979, hlm. 24)."
+        },
+        {
+          "asing": "tautology",
+          "baku": "tautologi",
+          "catatan": "Adaptasi baku (Kridalaksana, Daftar Istilah Linguistik 1979, hlm. 40; DIL-018)."
         }
       ]
     }

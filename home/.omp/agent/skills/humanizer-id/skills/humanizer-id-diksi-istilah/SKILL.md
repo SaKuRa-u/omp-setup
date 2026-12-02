@@ -1,7 +1,7 @@
 ---
 name: humanizer-id-diksi-istilah
 description: Use when fixing diksi, pleonasme, dan padanan istilah.
-version: 2.4.5
+version: 2.6.0
 author: Hafizh Muzani / Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -165,3 +165,52 @@ Catatan penelitian (Kobak dkk., 2025): Studi 15,1 juta abstrak PubMed membuktika
 
 1. **Pola:** *tempat di mana mahasiswa berdiskusi* → **Perbaikan:** *tempat mahasiswa berdiskusi* — **Sebab:** relatif lokatif kalke 'place where/waar': frasa tanya *di mana* dilarang jadi penghubung relatif penjelas tempat (UIN-009) (hlm. 125).
 2. **Pola:** *zaman dahulu kala* → **Perbaikan:** *zaman dahulu* atau *dahulu kala* — **Sebab:** pleonasme temporal rangkap tiga: *zaman, dahulu, kala* sama-sama menandai waktu lampau (UIN-010) (hlm. 125).
+
+---
+
+### CD. Diksi Resmi, Ungkapan Kenegaraan & Padanan Istilah (Winarti dkk. 2009 & BPBI 2)
+
+1. **Pola:** *mengacuh pada, hidup-hidupan, membahas dan membicarakan, lain di samping itu, pada antara tahun* → **Perbaikan:** *mengacu pada, hidup-hidup, membahas (atau membicarakan), di samping itu, pada tahun (atau antara tahun)* — **Sebab:** *acuh* bermakna 'peduli' bukan 'merujuk'; akhiran *-an* pada *hidup-hidupan* keliru; *membahas dan membicarakan* sinonim ganda; *lain di samping itu* dan *pada antara tahun* menumpuk penghubung/preposisi mubazir (TMS-046) (Winarti dkk. 2009, hlm. 78–87).
+2. **Pola:** *dirgahayu HUT RI ke-79, dirgahayu RI ke-79, HUT RI ke-79, BBWI* → **Perbaikan:** *Dirgahayu RI / Dirgahayu Republik Indonesia, HUT ke-79 RI, WIB* — **Sebab:** *dirgahayu* sudah bermakna 'berumur panjang' sehingga dilarang digabung dengan *HUT* atau *ke-N*; bilangan tingkat menerangkan *HUT*, bukan *RI*; singkatan wilayah waktu resmi ialah *WIB*, *Wita*, dan *WIT* (BPBI-008) (BPBI 2 Bahasa).
+3. **Pola:** istilah Inggris bisnis/teknis dibiarkan mentah (*after-sales service, cash flow, overbooking, due diligence, site plan, master plan, standby loan, boarding pass, airworthy, vacuum cleaner*) → **Perbaikan:** *layanan pascajual, arus kas, tempah lajak, uji tuntas, rencana tapak, rencana induk, pinjaman siaga, pas naik, laik terbang, pengisap debu* — **Sebab:** padanan resmi Pusat Bahasa dalam `data/glosarium-lintas-bidang.json` (BPBI 2 Istilah).
+
+
+---
+
+### CG. Urutan Penyebutan Istilah & Padanan Leksikon Formal (Baharman, UNM; Yahya dkk. 2018; TBBBI Ed. 4)
+
+1. **Pola:** *exposure (paparan risiko)* / *commuter line (kereta komuter)* → **Perbaikan:** *paparan risiko (exposure)* / *kereta komuter (commuter line)* — **Sebab:** `[telaah]` bila padanan Indonesia sudah tersedia, bentuk bahasa Indonesia wajib disebutkan lebih dulu baru diikuti istilah asing bercetak miring dalam tanda kurung (`TMS-048`) (Baharman, UNM, hlm. 9).
+2. **Pola:** *tapi, udah, cuma* (di naskah ilmiah/berita) → **Perbaikan:** *tetapi, sudah, hanya* — **Sebab:** kata ragam lisan atau cakapan tidak baku dalam karangan formal wajib diganti bentuk bakunya (`JSK-010`) (Yahya dkk. 2018 hlm. 58, 63; TBBBI Ed. 4 2017, hlm. 523).
+3. **Pola:** *gara-gara, mentang-mentang* (di laporan formal) → **Perbaikan:** *akibat, karena, disebabkan oleh* — **Sebab:** penanda sebab ragam lisan tidak baku tidak layak dipakai di tulisan ilmiah atau dinas (`TBB-035`) (TBBBI Ed. 4 2017, hlm. ~437).
+4. **Padanan media/ekonomi/TI tambahan (`glosarium-lintas-bidang.json` 150 → 160):** *commuter line* → **kereta komuter**; *busway* → **jalur bus**; *reshuffle* → **perombakan**; *selfie* → **swafoto**; *rising star* → **bintang baru**; *community relation* → **hubungan masyarakat**; *year to date* → **sejauh tahun ini**; *month to month* → **bulan ke bulan**; *online* → **daring / dalam jaringan**; *email* → **pos-el / surat elektronik (surel)**.
+
+---
+
+### CJ. Ragam Cakap `pastinya` & Padanan Jurnalistik/Riset (DiSastra 2021; BRIN 2022; DE_JOURNAL 2023)
+
+1. **Pola:** *pastinya* (di karangan ilmiah/laporan resmi) → **Perbaikan:** *tentu, niscaya*, atau hapus bila penguat mubazir — **Sebab:** ragam cakapan merusak objektif register ilmiah (`JSK-016`) (Uswati & Mardikantoro, *DiSastra* 2021, hlm. 66).
+2. **Padanan tambahan (`glosarium-lintas-bidang.json` 160 → 164):** *public figure* → **figur publik / tokoh masyarakat**; *storyteller* → **pencerita / penutur cerita**; *library research* → **penelitian kepustakaan / kajian pustaka**; *hard copy* → **salinan cetak / naskah cetak**.
+
+---
+
+### CM. Padanan Istilah TI Mutakhir (Zaim, UNP 2018, hlm. 2)
+
+- **Padanan tambahan (`glosarium-lintas-bidang.json` 164 → 168):** *download* → **unduh**; *upload* → **unggah**; *offline* → **luring / luar jaringan**; *mouse* → **tetikus** (`teknologi_dan_rekayasa`).
+
+---
+
+### CO. Padanan Sektor Usaha & Perhotelan (Semiloka 2019, hlm. 271–272)
+
+- **Padanan tambahan (`glosarium-lintas-bidang.json` 168 → 170):** *cottage* → **pondok**; *food and beverage* → **makanan dan minuman** (`bisnis_dan_manajemen`).
+
+---
+
+### CR. Padanan Linguistik Baku (Kridalaksana, *Daftar Istilah Linguistik*, 1979)
+
+- **Padanan tambahan (`glosarium-lintas-bidang.json` 170 → 178):** *discourse* → **wacana**; *deep structure* → **struktur batin**; *surface structure* → **struktur lahir**; *paraphrase* → **parafrase**; *ambiguity* → **ketaksaan / ambiguitas**; *redundancy* → **kelimpahan / kelewahan**; *colloquialism* → **ragam tak resmi**; *metalanguage* → **metabahasa** (`linguistik_dan_ilmu_bahasa`).
+
+---
+
+### CU. Padanan Konten Digital & Wacana MABBIM/Kridalaksana (Siklus 35–36)
+
+- **Padanan tambahan (`glosarium-lintas-bidang.json` 178 → 180):** *content creator* → **pencipta konten / kreator konten** (*Buletin MABBIM* Vol. 15, 2024, hlm. 19; `jurnalistik_dan_media`); *tautology* → **tautologi** (Kridalaksana 1979, hlm. 40; `linguistik_dan_ilmu_bahasa`).

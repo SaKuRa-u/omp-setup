@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { childEnvironment, exportSearch, recordsSchema, searchSchema, exportSchema } from './pop.mjs';
 
-test('paid sources, arbitrary paths, raw CLI flags and credentials are rejected', () => {
+test('sources outside the PoP CLI contract, paths, raw flags and credentials are rejected', () => {
   for (const source of ['scopus', 'wos', 'lens', 'openalex', 'semscholar', 'crossref --scopus']) {
     assert.equal(searchSchema.safeParse({ source, title: 'CRISPR' }).success, false);
   }

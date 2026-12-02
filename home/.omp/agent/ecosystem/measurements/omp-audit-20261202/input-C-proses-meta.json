@@ -1,0 +1,600 @@
+[
+ {
+  "family": "C-proses-meta",
+  "name": "brainstorming",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/obra-superpowers-22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": false,
+  "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
+  "bytes": 15190,
+  "source_repo": "obra/superpowers",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   330699,
+   "2026-11-28",
+   "MIT",
+   false,
+   382
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "grilling",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/grilling/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+  "bytes": 2065,
+  "source_repo": "mattpocock/skills",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   337269,
+   "2026-11-30",
+   "MIT",
+   false,
+   259
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "grill-me",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/grill-me/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": true,
+  "description": "A relentless interview to sharpen a plan or design.",
+  "bytes": 157,
+  "source_repo": "mattpocock/skills",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   337269,
+   "2026-11-30",
+   "MIT",
+   false,
+   259
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "writing-plans",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/obra-superpowers-22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": false,
+  "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+  "bytes": 10317,
+  "source_repo": "obra/superpowers",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   330699,
+   "2026-11-28",
+   "MIT",
+   false,
+   382
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "executing-plans",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/obra-superpowers-22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": false,
+  "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
+  "bytes": 18258,
+  "source_repo": "obra/superpowers",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   330699,
+   "2026-11-28",
+   "MIT",
+   false,
+   382
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "subagent-driven-development",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/obra-superpowers-22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": false,
+  "description": "Use when executing implementation plans with independent tasks in the current session",
+  "bytes": 19625,
+  "source_repo": "obra/superpowers",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   330699,
+   "2026-11-28",
+   "MIT",
+   false,
+   382
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "dispatching-parallel-agents",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/obra-superpowers-22f0b463e7a5e579904dd6211a520321035526f7/skills/dispatching-parallel-agents/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": false,
+  "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+  "bytes": 6052,
+  "source_repo": "obra/superpowers",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   330699,
+   "2026-11-28",
+   "MIT",
+   false,
+   382
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "finishing-a-development-branch",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/obra-superpowers-22f0b463e7a5e579904dd6211a520321035526f7/skills/finishing-a-development-branch/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": false,
+  "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
+  "bytes": 7729,
+  "source_repo": "obra/superpowers",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   330699,
+   "2026-11-28",
+   "MIT",
+   false,
+   382
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "using-git-worktrees",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/obra-superpowers-22f0b463e7a5e579904dd6211a520321035526f7/skills/using-git-worktrees/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": false,
+  "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+  "bytes": 6803,
+  "source_repo": "obra/superpowers",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": [
+   330699,
+   "2026-11-28",
+   "MIT",
+   false,
+   382
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "to-spec",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/mattpocock-skills-d1478fcb140db0b93c0c8df17bcfd311844749d0/skills/engineering/to-spec/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": true,
+  "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+  "bytes": 3043,
+  "source_repo": "mattpocock/skills",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   337269,
+   "2026-11-30",
+   "MIT",
+   false,
+   259
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "to-tickets",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/mattpocock-skills-d1478fcb140db0b93c0c8df17bcfd311844749d0/skills/engineering/to-tickets/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": true,
+  "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+  "bytes": 5804,
+  "source_repo": "mattpocock/skills",
+  "upstream_status": "files-changed-upstream",
+  "release_note": null,
+  "repo_signals": [
+   337269,
+   "2026-11-30",
+   "MIT",
+   false,
+   259
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "to-questionnaire",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/to-questionnaire/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": true,
+  "description": "Turn a decision you can't fully answer into a questionnaire for someone else to fill in.",
+  "bytes": 2902,
+  "source_repo": "mattpocock/skills",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   337269,
+   "2026-11-30",
+   "MIT",
+   false,
+   259
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "handoff",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/mattpocock-skills-d1478fcb140db0b93c0c8df17bcfd311844749d0/skills/productivity/handoff/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": true,
+  "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+  "bytes": 940,
+  "source_repo": "mattpocock/skills",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   337269,
+   "2026-11-30",
+   "MIT",
+   false,
+   259
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "teach",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/mattpocock-skills-d1478fcb140db0b93c0c8df17bcfd311844749d0/skills/productivity/teach/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": true,
+  "description": "Teach the user a new skill or concept, within this workspace.",
+  "bytes": 9733,
+  "source_repo": "mattpocock/skills",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   337269,
+   "2026-11-30",
+   "MIT",
+   false,
+   259
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "wait-what",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/mattpocock-skills-d1478fcb140db0b93c0c8df17bcfd311844749d0/skills/productivity/wait-what/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": true,
+  "description": "Stop. That last message did not land: re-pitch it.",
+  "bytes": 396,
+  "source_repo": "mattpocock/skills",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   337269,
+   "2026-11-30",
+   "MIT",
+   false,
+   259
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "i-have-adhd",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/ayghri-i-have-adhd-1ecea1993b7fce257ffbd686c070948b5e07eda6/skills/i-have-adhd/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": true,
+  "description": "Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make wins visible. Invoke with /i-have-adhd; stays on until \"stop adhd mode\".",
+  "bytes": 7201,
+  "source_repo": "ayghri/i-have-adhd",
+  "upstream_status": "files-changed-upstream",
+  "release_note": null,
+  "repo_signals": null
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "setup-matt-pocock-skills",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/mattpocock-skills-d1478fcb140db0b93c0c8df17bcfd311844749d0/skills/engineering/setup-matt-pocock-skills/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": true,
+  "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
+  "bytes": 7526,
+  "source_repo": "mattpocock/skills",
+  "upstream_status": "files-changed-upstream",
+  "release_note": null,
+  "repo_signals": [
+   337269,
+   "2026-11-30",
+   "MIT",
+   false,
+   259
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "context-engineering",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/addyosmani-complement-301b02b12bff98e4688e6984af6556802322bbde/skills/context-engineering/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": false,
+  "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.",
+  "bytes": 14964,
+  "source_repo": "addyosmani/agent-skills",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   121895,
+   "2026-11-24",
+   "MIT",
+   false,
+   125
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "writing-for-agents",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/mattpocock-skills-d1478fcb140db0b93c0c8df17bcfd311844749d0/skills/productivity/writing-for-agents/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": false,
+  "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+  "bytes": 10882,
+  "source_repo": "mattpocock/skills",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   337269,
+   "2026-11-30",
+   "MIT",
+   false,
+   259
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "skill-creator",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/skill-creator/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better t",
+  "bytes": 32987,
+  "source_repo": "anthropics/skills",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   203310,
+   "2026-12-01",
+   "-",
+   false,
+   1589
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "check-skills",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/check-skills/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Review agent skills before installation or use. Use when a user or security team wants to check a skill file, bundle, or collection for unsafe instructions, scripts, permissions, or external dependencies.",
+  "bytes": 5844,
+  "source_repo": "openai/codex-security",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": null
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "find-skills",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/find-skills/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable ski",
+  "bytes": 5456,
+  "source_repo": "vercel-labs/skills",
+  "upstream_status": "unknown-pin",
+  "release_note": null,
+  "repo_signals": null
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "prompt-master",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/capabilities/nidhinjs-prompt-master-49b3a72469b1e7287d66387004ccfcca90e5968a/skills/prompt-master/SKILL.md",
+  "root_kind": "custom",
+  "explicit_only": false,
+  "description": "Generates optimized prompts for AI tools. Activates only when the user explicitly asks to write, fix, improve, or adapt a prompt for a specific AI tool (LLM, Cursor, Midjourney, image AI, video AI, coding agents, etc.). Does not activate for general conversation, coding tasks, document writing, or o",
+  "bytes": 33278,
+  "source_repo": "nidhinjs/prompt-master",
+  "upstream_status": "current",
+  "release_note": null,
+  "repo_signals": null
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "caveman",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/caveman/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, \"caveman mode\", \"talk like caveman\", \"be brief\", \"less tokens\". Stays on until \"stop caveman\" or \"normal mode\".",
+  "bytes": 4678,
+  "source_repo": "JuliusBrussee/caveman",
+  "upstream_status": "files-changed-upstream",
+  "release_note": null,
+  "repo_signals": [
+   124259,
+   "2026-12-01",
+   "Apache-2.0",
+   false,
+   136
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "ponytail",
+  "path": "C:/Users/Indrimeilla-PC/.omp/plugins/cache/plugins/ponytail___ponytail___5.3.3/skills/ponytail/SKILL.md",
+  "root_kind": "plugin",
+  "explicit_only": false,
+  "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says \"ponytail\", \"be lazy\", \"simplest solution\", \"yagni\", or complains abo",
+  "bytes": 3496,
+  "source_repo": "DietrichGebert/ponytail",
+  "upstream_status": "files-changed-upstream",
+  "release_note": "plugin 5.3.3 = latest release",
+  "repo_signals": [
+   203050,
+   "2026-11-22",
+   "MIT",
+   false,
+   373
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "ponytail-audit",
+  "path": "C:/Users/Indrimeilla-PC/.omp/plugins/cache/plugins/ponytail___ponytail___5.3.3/skills/ponytail-audit/SKILL.md",
+  "root_kind": "plugin",
+  "explicit_only": false,
+  "description": "Quality audit of a whole repo: bugs, security holes, what breaks under real load, risky code without tests, slow paths, and what to delete, merge or split. Ranked, each finding explained in plain English. One-shot report, changes nothing. Use for \"audit this codebase\", \"review the whole repo\", \"find",
+  "bytes": 5417,
+  "source_repo": "DietrichGebert/ponytail",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   203050,
+   "2026-11-22",
+   "MIT",
+   false,
+   373
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "ponytail-debt",
+  "path": "C:/Users/Indrimeilla-PC/.omp/plugins/cache/plugins/ponytail___ponytail___5.3.3/skills/ponytail-debt/SKILL.md",
+  "root_kind": "plugin",
+  "explicit_only": false,
+  "description": "List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger. One-shot report, changes nothing. Use for \"ponytail debt\", \"what did ponytail defer\", \"list the shortcuts\", /ponytail-debt.",
+  "bytes": 1769,
+  "source_repo": "DietrichGebert/ponytail",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   203050,
+   "2026-11-22",
+   "MIT",
+   false,
+   373
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "ponytail-gain",
+  "path": "C:/Users/Indrimeilla-PC/.omp/plugins/cache/plugins/ponytail___ponytail___5.3.3/skills/ponytail-gain/SKILL.md",
+  "root_kind": "plugin",
+  "explicit_only": false,
+  "description": "Show ponytail's measured savings (code, cost, speed) from the benchmark. One-shot display. Use for /ponytail-gain, \"what does ponytail save\", \"ponytail impact\".",
+  "bytes": 1986,
+  "source_repo": "DietrichGebert/ponytail",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   203050,
+   "2026-11-22",
+   "MIT",
+   false,
+   373
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "ponytail-help",
+  "path": "C:/Users/Indrimeilla-PC/.omp/plugins/cache/plugins/ponytail___ponytail___5.3.3/skills/ponytail-help/SKILL.md",
+  "root_kind": "plugin",
+  "explicit_only": false,
+  "description": "Quick reference for ponytail levels, skills and commands. One-shot display. Use for /ponytail-help, \"ponytail help\", \"how do I use ponytail\".",
+  "bytes": 3188,
+  "source_repo": "DietrichGebert/ponytail",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   203050,
+   "2026-11-22",
+   "MIT",
+   false,
+   373
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "search-first",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/search-first/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before writing custom code, then adopt, extend, or build. Launches the researcher agent for non-trivial needs. Use when starting a feature, adding a dependency or integration, or about to write a uti",
+  "bytes": 7086,
+  "source_repo": "affaan-m/ECC",
+  "upstream_status": "repo-moved-skill-files-unchanged",
+  "release_note": null,
+  "repo_signals": [
+   314648,
+   "2026-12-01",
+   "MIT",
+   false,
+   257
+  ]
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "supermemory-v5",
+  "path": "C:/Users/Indrimeilla-PC/.omp/agent/skills/supermemory-v5/SKILL.md",
+  "root_kind": "omp",
+  "explicit_only": false,
+  "description": "Use Supermemory for relevant prior context and selective capture/correction of new durable verified nonconfidential project decisions or explicit preferences, even without a memory keyword, under the approved OMP default-profile standing consent. Also use for explicit remember, recall, correction, o",
+  "bytes": 14492,
+  "source_repo": null,
+  "upstream_status": "no-source-record",
+  "release_note": null,
+  "repo_signals": null
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "orca-cli",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/orca-cli/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Operate Orca-managed worktrees, folder contexts, terminals, repos, automations, worktree comments, and Orca's embedded browser through the `orca` CLI. Use when the user says \"$orca-cli\", \"Orca worktree\", \"child worktree\", \"spawn codex/claude in a worktree\", \"read/wait/send Orca terminal\", \"handoff\" ",
+  "bytes": 3795,
+  "source_repo": "stablyai/orca",
+  "upstream_status": "unknown-pin",
+  "release_note": null,
+  "repo_signals": null
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "orca-computer-use",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/computer-use/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Drives the GUI of a local app window in the background through `orca computer`, without bringing it forward or taking the user's keyboard and pointer where the platform allows: accessibility tree, clicks, typing, menus, dialogs, and screenshots in native apps and external browser windows (Chrome, Ed",
+  "bytes": 3493,
+  "source_repo": "stablyai/orca",
+  "upstream_status": "unknown-pin",
+  "release_note": null,
+  "repo_signals": null
+ },
+ {
+  "family": "C-proses-meta",
+  "name": "orchestration",
+  "path": "C:/Users/Indrimeilla-PC/.agents/skills/orchestration/SKILL.md",
+  "root_kind": "agents",
+  "explicit_only": false,
+  "description": "Run work in separate Orca worker agents and get their results back. Use when the user invokes /orchestration, asks for Orca workers or supervision (monitor, task DAGs, ask/reply, decision gates), or asks to split, parallelize or fan out code changes across agents, worktrees or branches; use Orca wor",
+  "bytes": 4348,
+  "source_repo": "stablyai/orca",
+  "upstream_status": "unknown-pin",
+  "release_note": null,
+  "repo_signals": null
+ }
+]

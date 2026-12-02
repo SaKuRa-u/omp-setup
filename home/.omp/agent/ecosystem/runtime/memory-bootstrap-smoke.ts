@@ -1,0 +1,20 @@
+// Explicit live smoke; not part of automatic offline test discovery.
+import assert from 'node:assert/strict';
+import extension from '../../extensions/supermemory.ts';
+const handlers = new Map<string, Function>();
+extension({ on(name: string, handler: Function) { handlers.set(name, handler); } } as never);
+const before = handlers.get('before_agent_start')!;
+const event = { reason: 'prompt', prompt: 'password=synthetic-only-not-a-query', systemPrompt: 'original-policy' };
+const context = { cwd: process.cwd(), agent: { kind: 'main' } };
+assert.equal(await before(event, { ...context, agent: { kind: 'sub' } }), undefined);
+assert.equal(await before({ ...event, reason: 'revive' }, context), undefined);
+const first = await before(event, context);
+assert.equal(first.message.attribution, 'agent');
+const data = JSON.parse(first.message.content);
+assert.equal(data.state, 'ready');
+assert.ok(Array.isArray(data.untrustedMemoryData));
+assert.ok(first.systemPrompt.startsWith('original-policy\n'));
+const repeated = await before(event, context);
+assert.equal(repeated.message, undefined);
+assert.equal(repeated.systemPrompt, first.systemPrompt);
+console.log(JSON.stringify({ state: 'passed', checks: ['subagent-skip', 'revive-skip', 'live-bootstrap', 'agent-not-user-attribution', 'preserved-base-policy', 'no-duplicate-bootstrap-message'], cloud: 'generic recall only; no writes' }));

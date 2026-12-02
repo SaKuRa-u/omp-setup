@@ -1,9 +1,14 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
-import { initialize, search, exportSearch, searchSchema, exportSchema, PopError, stop } from './pop.mjs';
+import { initialize, search, exportSearch, searchSchema, exportSchema, PopError, stop as stopPoP } from './pop.mjs';
+import { searchScopus, scopusSchema, stopScopus } from './scopus.mjs';
 
 const server = new McpServer({ name: 'publish-or-perish-mcp-server', version: '1.0.0' });
 const annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint: false, openWorldHint: true };
+function stop() {
+  stopPoP();
+  stopScopus();
+}
 function handler(operation) {
   return async input => {
     try {
@@ -28,6 +33,11 @@ server.registerTool('pop_export', {
   inputSchema: exportSchema,
   annotations: { ...annotations, openWorldHint: false, idempotentHint: true },
 }, handler(exportSearch));
+server.registerTool('scopus_search', {
+  title: 'Search Scopus with the stored DPAPI key',
+  description: 'Search the official Elsevier Scopus API directly, not the PoP CLI. Uses the existing local Scopus key through Windows CurrentUser DPAPI; never supply a key in tool input. Requires verified Elsevier entitlement and possibly an authorized institutional network. Accepts a public Scopus Boolean query and max_results 1–50 (default 5); returns one STANDARD-view page, DOI/venue/cover-date/first-author metadata, total count and available quota headers. No retry, pagination, fallback, full text or PoP export. Key goes only in the HTTPS header to api.elsevier.com; redirects are refused. This does not verify journal quartile, retractions or claim support. Do not submit confidential prose.',
+  inputSchema: scopusSchema, annotations,
+}, handler(searchScopus));
 
 try {
   if (process.argv.length !== 2) throw new Error('No command-line arguments accepted.');

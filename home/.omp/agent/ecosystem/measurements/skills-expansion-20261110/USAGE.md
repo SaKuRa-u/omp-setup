@@ -6,21 +6,23 @@ Seleksi aktual: [selection.json](selection.json). Source vendor asli tidak diedi
 
 - Hover/focus/drawer/scroll interaktif: reuse CSS/native, Emil, GSAP atau Motion existing sesuai stack, brief dan reduced-motion. Jangan memilih Hyperframes hanya karena kata motion.
 - Video/motion graphics/aset video untuk website: baca `hyperframes` dahulu, `hyperframes-cli` untuk operasi dan `hyperframes-registry` untuk komponen. Satu pemilik motion/visual per tahap; reuse token brand yang sudah disetujui.
-- CLI resmi tersedia melalui `C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/hyperframes/0.9.28/hyperframes.cmd`. Launcher hanya menetapkan environment anak lalu menjalankan package upstream asli; bukan adapter engine. Tidak ditambahkan ke PATH global. Jalankan dari direktori project video yang dipilih.
+- CLI resmi aktif sejak 17 November tersedia melalui `C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/hyperframes/0.9.61/hyperframes.cmd`; 0.9.28 dipertahankan untuk rollback. Launcher hanya menetapkan environment anak lalu menjalankan package upstream asli; bukan adapter engine. Tidak ditambahkan ke PATH global. Jalankan dari direktori project video yang dipilih.
 
 ```powershell
-& 'C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/hyperframes/0.9.28/hyperframes.cmd' --version
-& 'C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/hyperframes/0.9.28/hyperframes.cmd' check --json
-& 'C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/hyperframes/0.9.28/hyperframes.cmd' render --quality draft --workers 1 -o ./renders/output.mp4
+& 'C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/hyperframes/0.9.61/hyperframes.cmd' --version
+& 'C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/hyperframes/0.9.61/hyperframes.cmd' check --json
+& 'C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/runtime/hyperframes/0.9.61/hyperframes.cmd' render --quality draft --workers 1 -o ./renders/output.mp4
 ```
 
-Periksa `--help` versi terkunci untuk operasi lain. Scaffold project hanya dalam scope yang diminta; gunakan `init <dir> --skip-skills`, jangan installer `skills update` yang menulis integrasi host lain. CLI 0.9.28 dipasangkan dengan source tag v0.9.28 / 58686a74c6a82c13cec05c67a76cc7555cea509b. npm lifecycle scripts dilewati; dependency tepat dan SRI ada di package-lock.json. Update pin bukan side effect pemakaian.
+Periksa `--help` versi terkunci untuk operasi lain. Scaffold project hanya dalam scope yang diminta; gunakan `init <dir> --skip-skills`, jangan installer `skills update` yang menulis integrasi host lain. CLI 0.9.61 dipasangkan dengan source tag v0.9.61 / 3599623f9285272af4842513d38c0fb57fcc0b4e. npm lifecycle scripts dilewati; dependency tepat dan SRI ada di package-lock.json. Update pin bukan side effect pemakaian. Launcher terpin OMP ini mengalahkan instruksi vendor `Running the CLI`/`plugin-cli.mjs`: helper standalone vendor memilih rentang versi melalui npx dan tidak dijalankan otomatis.
 
 Launcher menetapkan HYPERFRAMES_NO_TELEMETRY=1, DO_NOT_TRACK=1, HYPERFRAMES_NO_UPDATE_CHECK=1, HYPERFRAMES_NO_AUTO_INSTALL=1, CI=1 dan config/cache lokal. CI menonaktifkan warm-check worker persisten. Browser existing yang dipilih: Chromium Playwright chromium-1243, bukan profil pengguna; FFmpeg/ffprobe existing dipakai. Jika browser tersebut dipindahkan/hilang, laporkan prasyarat; jangan mengambil profil login atau mengunduh pengganti diam-diam. `--workers 1` mengurangi konsumsi memori pada host ini, bukan benchmark kualitas/performa.
 
+Acceptance 17 November: versi dan telemetry-off terverifikasi; render MP4 640×360, 24 fps, 48 frame/2 detik berhasil dan frame terdekode diperiksa. `check --samples 3` gagal dengan `net::ERR_ABORTED`; `check --at 1.0` berhasil pada runtime/layout/contrast dan craft. Jangan menyebut pemeriksaan multi-sampel lulus atau menyembunyikan kegagalan itu dengan retry. Hubungan dengan dua browser paralel adalah hipotesis, bukan akar sebab terbukti. Bukti dan batas: `ecosystem/measurements/environment-upgrade-20261117/`.
+
 **Lokal tidak berarti offline.** Render smoke mengambil font Inter publik dari Google Fonts walau HTML fixture tidak memuat URL eksternal. Compiler dapat mengambil font; registry add mengambil source/aset dari jaringan. Tidak ada sandbox/no-egress OS yang dibuktikan. Gunakan aset/font lokal yang berlisensi dan periksa request/source bila konten rahasia. Telemetry status terbukti disabled; tidak ada klaim pemantauan seluruh trafik.
 
-Instruksi vendor untuk `events`, `feedback`, `usage`, auth/cloud/publish, capture URL, desktop-app promotion, atau media provider bukan izin menjalankannya. Jangan kirim feedback/bug report/publish otomatis. Tidak ada akun/HeyGen/voice/music/image generation/model/download/provider/credits dalam pemasangan ini. `media-use`, `reverse-any-video`, `style-sampling`, `figma`, `slideshow`, `remotion-to-hyperframes` tetap source-only, bukan kapabilitas aktif; lihat source tree terpin bila hanya perlu membaca referensi. Jalur relatif yang menunjuk sibling tidak aktif harus di-resolve pada full source tree `ecosystem/sources/skills-expansion-20261110/heygen-com-hyperframes-58686a74c6a82c13cec05c67a76cc7555cea509b/skills/`, bukan dianggap tool terpasang.
+Instruksi vendor untuk `events`, `feedback`, `usage`, auth/cloud/share/publish, capture URL, desktop-app promotion, atau media provider bukan izin menjalankannya. Jangan kirim feedback/bug report/publish otomatis. Tidak ada akun/HeyGen/voice/music/image generation/model/download/provider/credits dalam pemasangan ini. `media-use`, `reverse-any-video`, `style-sampling`, `figma`, `slideshow`, `remotion-to-hyperframes` tetap source-only, bukan kapabilitas aktif; lihat source tree terpin bila hanya perlu membaca referensi. Jalur relatif yang menunjuk sibling tidak aktif harus di-resolve pada full source tree `ecosystem/sources/hyperframes-3599623f9285272af4842513d38c0fb57fcc0b4e/skills/`, bukan dianggap tool terpasang.
 
 ## Desain dan diagram
 

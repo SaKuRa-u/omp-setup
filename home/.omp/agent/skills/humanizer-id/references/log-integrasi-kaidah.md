@@ -103,3 +103,83 @@ Sumber: bedah 3 dokumen resmi baru: *Pedoman Penulisan Jurnal Pendidikan dan Keb
 - Matcher: 4 regex baru di `CUSTOM_RULES` untuk keluarga bentuk terikat (pra-, ekstra-/extra-, anti-, multi-).
 - Blok baru `BW` di `skills/humanizer-id-ejaan-morfologi/SKILL.md` + tabel rujukan penyesuaian ejaan sufiks/prefiks. Blok `BV2` diperbaiki: butir 4-7 sebelumnya tergabung tanpa Perbaikan/Sebab.
 - Total kaidah 611 (165+15+93+338); versi 2.4.4; pytest 45 passed; uji `work/uji-pupi.md` 12 salah tertangkap / 12 benar lolos.
+
+---
+
+## Integrasi Siklus 20–22: EYD Edisi V Lengkap, Ejaan v2, Winarti (2009) 2.3.3–2.11, BPBI 2, & Sasangka/Suladi (2026-11-18)
+
+- **Sumber:** `books/eyd_edisi_5_2022.pdf` (75 hlm.), `books/seri_penyuluhan_ejaan_badanbahasa_v2.pdf` (118 hlm.), `books/kesalahan_berbahasa_terbitan_ilmiah_kaltim.pdf` (hlm. 38–137), `Buku_Praktis_Bahasa_Indonesia_2/{Bahasa,Istilah,Kalimat}` (Wikisource), `books/seri_penyuluhan_kalimat_2015_sasangka.pdf` (hlm. 72–96), dan `books/seri_penyuluhan_paragraf_2015_suladi.pdf` (hlm. 55).
+- **Referensi baru:** `references/eyd-v-2022-lengkap.md`, `references/seri-penyuluhan-ejaan-v2-badan-bahasa.md`, `references/kaltim-2009-jurnal-mahakam-sospol-ekonomi.md`, `references/bpbi-2-bahasa-istilah-kalimat.md`, dan `references/kalimat-efektif-sasangka-2015.md`.
+- **18 entri baru (670 -> 688):** `EYD-065`..`EYD-073` (9 entri, 1 `[telaah]`), `TMS-043`..`TMS-046` (4 entri), `SPK-014`..`SPK-016` (3 entri, 1 `[telaah]`), dan `BPBI-008`..`BPBI-009` (2 entri); perluasan `TMS-038` (`sejak ... sampai`) dan penyempurnaan `BAK-012` (pengecualian *antar jemput*/*antar barang*).
+- **13 istilah glosarium baru (137 -> 150):** 10 ranah bisnis & manajemen, 3 ranah teknologi & rekayasa dari BPBI 2 Istilah.
+- **Sub-skill diperbarui:** blok `BZ` & `CA` di `humanizer-id-ejaan-morfologi`, blok `CB` & `CC` di `humanizer-id-sintaksis`, blok `CD` di `humanizer-id-diksi-istilah`, serta tabel rute `SKILL.md`.
+
+
+---
+
+## Integrasi Siklus 23–25: Baharman (UNM), Kompilasi 3 Jurnal Empiris Skripsi/BIPA, & TBBBI Edisi IV (2026-11-18)
+
+- **Sumber:** `books/penguatan_penyerapan_pemadanan_istilah.pdf` (Baharman UNM, 22 hlm.), `books/jurnal_iain_curup_kesalahan_eyd_skripsi.pdf` (Ummul Khair, *ESTETIK* 2018, hlm. 33–53), `books/jurnal_unnes_kesalahan_sintaksis_skripsi.pdf` (Saputra & Alber, *JSI* UNNES 2021, hlm. 215–226), `books/jurnal_umk_kesalahan_diksi_kalimat.pdf` (Yahya dkk., *KREDO* UMK 2018, hlm. 53–69), dan `books/tata_bahasa_baku_bahasa_indonesia_edisi_4_2017.pdf` (Bab VII–X, hlm. 337–523).
+- **Referensi baru:** `references/baharman-penyerapan-pemadanan-istilah.md`, `references/jurnal-curup-unnes-umk-kesalahan-skripsi.md`, dan `references/tbbbi-edisi-4-2017-lanjutan.md`.
+- **12 entri baru (688 -> 700):** `TMS-047`..`TMS-048` (1 aktif, 1 `[telaah]`), `JSK-007`..`JSK-011` (4 aktif, 1 `[telaah]`), dan `TBB-032`..`TBB-036` (4 aktif, 1 `[telaah]`).
+- **10 istilah glosarium baru (150 -> 160):** 5 ranah `jurnalistik_dan_media` (7 -> 12), 3 ranah `bisnis_dan_manajemen` (54 -> 57), dan 2 ranah `teknologi_dan_rekayasa` (62 -> 64).
+- **Sub-skill diperbarui:** blok `CE` (`humanizer-id-ejaan-morfologi`), blok `CF` (`humanizer-id-sintaksis`), blok `CG` (`humanizer-id-diksi-istilah`), pembaruan butir B/D pada `humanizer-id-skripsi-kampus` & `humanizer-id-jurnalistik-media`, serta tabel rute `SKILL.md`.
+
+---
+
+## Integrasi Siklus 26–28: *Beberapa Permasalahan Pemakaian Bahasa Indonesia* & Mekanisasi Lanjutan `JSK-012`..`JSK-018` (2026-11-18)
+
+- **Sumber:** `books/beberapa_permasalahan_pemakaian_bahasa_indonesia.pdf` (*Nur Bety*, hlm. 81–85; *Mardi Nugroho*, hlm. 121–123), `books/komunikasi_perusahaan_melalui_tulisan_brin.pdf` (hlm. 17, 20), serta kompilasi jurnal skripsi (`KIBASP` 2026, `JURRIBAH` 2026, `DEIKTIS` 2026, `DiSastra` 2021, `DE_JOURNAL`/`UNDHARI` 2023, `UNIMAL`, `BB Unmuh Jember` 2020).
+- **Referensi baru:** `references/beberapa-permasalahan-pemakaian-lanjutan.md` dan `references/kompilasi-jurnal-skripsi-undhari-unimal-lanjutan.md`.
+- **12 entri baru (700 -> 712):** `TMS-049`..`TMS-051` (3 aktif), `EYD-074`..`EYD-075` (2 aktif), `JSK-012`..`JSK-018` (6 aktif, 1 `[telaah]`).
+- **4 istilah glosarium baru (160 -> 164):** `public figure`, `storyteller`, `library research`, `hard copy`.
+- **Sub-skill diperbarui:** blok `CH` (`humanizer-id-ejaan-morfologi`), `CI` (`humanizer-id-sintaksis`), `CJ` (`humanizer-id-diksi-istilah`), butir 7 `humanizer-id-skripsi-kampus`, serta tabel rute `SKILL.md`.
+
+---
+
+## Integrasi Siklus 29–30: *Seri Penyuluhan 9 EYD*, *Kalimat Edisi v2* (Badan Bahasa), & Padanan TI Zaim (2026-11-18)
+
+- **Sumber:** `books/seri_penyuluhan_9_eyd.pdf` (hlm. 38–44), `books/seri_penyuluhan_kalimat_badanbahasa_v2.pdf` (hlm. 25–32, 75–80), `books/prosiding_semiloka_bahasa_negara_2019.pdf`, dan `books/serapan_istilah_ti_2018.pdf` (Zaim, UNP 2018, hlm. 2).
+- **Referensi baru:** `references/seri-penyuluhan-9-eyd-dan-kalimat-v2.md`.
+- **8 entri baru (712 -> 720):** `E9L-026`..`E9L-027` (2 aktif), `EYD-076` (1 aktif), `SPK-017`..`SPK-021` (3 aktif, 2 `[telaah]`).
+- **4 istilah glosarium baru (164 -> 168):** `download`, `upload`, `offline`, `mouse` (`teknologi_dan_rekayasa` 64 -> 68).
+- **Sub-skill diperbarui:** blok `CK` (`humanizer-id-ejaan-morfologi`), `CL` (`humanizer-id-sintaksis`), `CM` (`humanizer-id-diksi-istilah`), serta tabel rute `SKILL.md`.
+
+---
+
+## Integrasi Siklus 31–32: *Pedoman Penerbitan Buku LIPI Press*, Modul Opini KD 3.11, & *Media Luar Ruang / Semiloka 2019* (2026-11-18)
+
+- **Sumber:** `books/pedoman_penerbitan_buku_lipi_press.pdf` (hlm. 60, 67), `books/modul_kelas_XII_artikel_opini.pdf` (hlm. 31), `books/buku_saku_istilah_media_luar_ruang_2015.pdf` (hlm. 22–89, 110–124), serta `books/kumpulan_makalah_semiloka_2019.pdf` (hlm. 241, 271–272).
+- **Referensi baru:** `references/pedoman-lipi-press-dan-media-luar-ruang-lanjutan.md`.
+- **5 entri baru (720 -> 725):** `BRN-005`..`BRN-007` (3 aktif), `PSB-035`..`PSB-036` (1 aktif, 1 `[telaah]`).
+- **2 istilah glosarium baru (168 -> 170):** `cottage`, `food and beverage` (`bisnis_dan_manajemen` 58 -> 60).
+- **Sub-skill diperbarui:** blok `CN` (`humanizer-id-ejaan-morfologi`), `CO` (`humanizer-id-diksi-istilah`), serta tabel rute `SKILL.md`.
+
+---
+
+## Integrasi Siklus 33–34: *Latihan Kemahiran Berbahasa Indonesia* (2016) & *Daftar Istilah Linguistik* Kridalaksana (1979) (2026-11-18)
+
+- **Sumber:** `books/latihan_kemahiran_berbahasa_indonesia.pdf` (Kaniah dkk., Badan Bahasa 2016, hlm. 12–23 / 70–84), `books/daftar_istilah_linguistik_asing_indonesia.pdf` (Kridalaksana 1979), dan Modul Karya Ilmiah SMA Kemdikbud (`MSA-002`).
+- **Referensi baru:** `references/latihan-kemahiran-dan-istilah-linguistik-lanjutan.md`.
+- **5 entri baru (725 -> 730):** `LKB-048`..`LKB-052` (4 aktif, 1 `[telaah]`).
+- **8 istilah glosarium baru (170 -> 178):** `discourse`, `deep structure`, `surface structure`, `paraphrase`, `ambiguity`, `redundancy`, `colloquialism`, `metalanguage` (`linguistik_dan_ilmu_bahasa` 18 -> 26).
+- **Sub-skill diperbarui:** blok `CP` (`humanizer-id-ejaan-morfologi`), `CQ` (`humanizer-id-sintaksis`), `CR` (`humanizer-id-diksi-istilah`), serta tabel rute `SKILL.md`.
+
+---
+
+## Integrasi Siklus 35–36: *Surat-Menyurat* (1991), *Cerdas Cergas Kelas XI*, *Diklat KTI/PTK*, & *Buletin MABBIM* Vol. 15 (2026-11-18)
+
+- **Sumber:** *Surat-Menyurat dalam Bahasa Indonesia* (Pusat Bahasa 1991, hlm. 17–18, 36), *Cerdas Cergas Bahasa Indonesia Kelas XI* (hlm. 12, 255–261), *Modul Diklat KTI/PTK* (hlm. 99–148), dan *Buletin MABBIM* Vol. 15 (2024, hlm. 16–19).
+- **Referensi baru:** `references/mekanisasi-surat-kti-kelasxi-mabbim.md`.
+- **6 entri baru (730 -> 736):** `SMD-003`..`SMD-004` (2 aktif), `BSXI-001`..`BSXI-003` (3 aktif), `KTI-001` (1 `[telaah]`).
+- **2 istilah glosarium baru (178 -> 180):** `content creator` (`jurnalistik_dan_media` 14 -> 15) dan `tautology` (`linguistik_dan_ilmu_bahasa` 26 -> 27).
+- **Sub-skill diperbarui:** blok `CS` (`humanizer-id-ejaan-morfologi`), `CT` (`humanizer-id-sintaksis`), `CU` (`humanizer-id-diksi-istilah`), serta tabel rute `SKILL.md`.
+
+---
+
+## Integrasi Siklus 37–38: *Tata Naskah Dinas* (2025) & Buku Ajar PT (Halimah 2020, Ifnaldi 2021, UNJA) (2026-11-18)
+
+- **Sumber:** Kity Karenisa dkk. (*Tata Naskah Dinas*, Badan Bahasa 2025, hlm. 27, 30, 46–47), Andi Halimah dkk. (UIN Alauddin 2020, hlm. 61, 110–111), Ifnaldi (IAIN Curup 2021, hlm. 36), dan Eko Kuntarto (UNJA, hlm. 51).
+- **Referensi baru:** `references/tnd-2025-dan-buku-ajar-pt-lanjutan.md`.
+- **4 entri aktif baru (736 -> 740):** `DIN-010`, `TMS-052`, `RGM-002`, `UIN-011`.
+- **Sub-skill diperbarui:** blok `CV` (`humanizer-id-ejaan-morfologi`), `CW` (`humanizer-id-sintaksis`), serta tabel rute `SKILL.md`.

@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Local non-commercial Publish or Perish connector for free scholarly search and citation exports",
+  "description": "Local non-commercial PoP connector with separate DPAPI-backed official Scopus API search",
   "engines": { "node": ">=24.8.0" },
   "scripts": {
     "start": "node server.mjs",
-    "test": "node --test test.mjs",
+    "test": "node --test test.mjs scopus.test.mjs",
     "smoke": "node smoke.mjs"
   },
   "dependencies": {

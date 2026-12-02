@@ -1,7 +1,7 @@
 ---
 name: humanizer-id-sintaksis
 description: Use when fixing sintaksis & kalimat efektif Indonesia.
-version: 2.4.5
+version: 2.6.0
 author: Hafizh Muzani / Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -217,3 +217,90 @@ Kutipan: footnote nama pengarang tidak dibalik (berbeda dari daftar pustaka); ha
 2. **Pola:** *hingga ... maupun* → **Perbaikan:** *baik ... maupun ...* — **Sebab:** kontaminasi korelatif: preposisi rentang tak boleh dipadukan konjungsi aditif (JRN-012) (Jurnal Lazuardi 2024, hlm. 58).
 3. **Pola:** *bertujuan untuk menganalisis* → **Perbaikan:** *bertujuan menganalisis* — **Sebab:** pleonasme frasa verba bertujuan: *bertujuan* sudah mengandung 'mempunyai tujuan' (JRN-013) (ILEAL 2018, hlm. 6).
 4. **Pola:** *Sehingga biaya membengkak.* (awal kalimat) → **Perbaikan:** *..., sehingga biaya membengkak.* atau *Oleh karena itu, / Akibatnya,* — **Sebab:** pemenggalan klausa subordinatif: *sehingga* penanda klausa akibat intrakalimat (JRN-014) (Jurnal Kande 2021, hlm. 155).
+
+---
+
+### BY. Penyusunan Kalimat Terbitan Ilmiah & Preposisi Gabungan (Winarti dkk., *Kesalahan Berbahasa Indonesia dalam Terbitan Ilmiah Perguruan Tinggi di Kalimantan Timur*, Pusat Bahasa, 2009)
+
+1. **Pola:** *Sementara itu pertumbuhan ekonomi melambat.* → **Perbaikan:** *Sementara itu, pertumbuhan ekonomi melambat.* — **Sebab:** penghubung antarkalimat dua kata wajib diikuti koma; pola satu kata sudah dijaga SPE-003 (TMS-034).
+2. **Pola:** *mulai Maret sampai Mei 2024, dari Senin sampai Kamis* → **Perbaikan:** *mulai Maret sampai dengan Mei 2024, dari Senin sampai dengan Kamis* — **Sebab:** preposisi gabungan dipakai berpasangan; *sampai* tanpa *dengan* memutus pasangan (TMS-038).
+3. **Pola:** *Menurut Kim H. Tan (1991), bahwa Al yang dilepaskan dijerap kompleks liat.* → **Perbaikan:** *Menurut Kim H. Tan (1991), Al yang dilepaskan dijerap kompleks liat.* — **Sebab:** subjek tidak boleh didahului penghubung *bahwa*; koma sebelum *bahwa* pun berlebihan (SPK-012).
+4. **Pola:** *Berdasarkan hasil penelitian menunjukkan bahwa perlakuan berbeda nyata.* → **Perbaikan:** *Hasil penelitian menunjukkan bahwa perlakuan berbeda nyata.* — **Sebab:** frasa *Berdasarkan X* adalah keterangan, bukan subjek; vokal berkoma seperti *Berdasarkan hasil penelitian, tingkat erosi rendah* tetap sah (SPK-013).
+5. **Pola:** *, di mana hal ini menunjukkan peningkatan* → **Perbaikan:** *, hal ini menunjukkan peningkatan* atau *, yang menunjukkan peningkatan* — **Sebab:** *di mana* sebagai penghubung relatif adalah residu ragam asing; klausa relatif sah tetap lolos (BDD-009).
+6. **Pola:** *bila melapuk maka tidak bisa diserap tanaman* → **Perbaikan:** *bila melapuk, tidak bisa diserap tanaman* — **Sebab:** konjungsi syarat dan *maka* tidak dipakai bersamaan dalam satu kalimat majemuk; daftar konjungsi syarat mencakup *jika, kalau, apabila, bila* (SPK-001).
+
+---
+
+### CB. Kerancuan Preposisi, Konjungsi Harapan & Penghubung Antarkalimat (BPBI 2, Sasangka 2015, Suladi 2015)
+
+1. **Pola:** *sejak bulan Januari sampai November 1998* → **Perbaikan:** *sejak bulan Januari hingga November 1998* (atau *dari ... sampai dengan ...*) — **Sebab:** preposisi gabungan dipakai berpasangan selaras (TMS-038 diperluas; Winarti dkk. 2009, hlm. 105).
+2. **Pola:** *Menurut pada pakar..., mengamanatkan kepada badan..., menyimpulkan tentang temuan* → **Perbaikan:** *Menurut pakar..., mengamanatkan [objek] kepada badan..., menyimpulkan temuan* — **Sebab:** kerancuan preposisi ganda setelah *menurut* dan penyisipan preposisi sebelum objek langsung verba aktif transitif (SPK-014) (Winarti 2009 hlm. 56; Sasangka 2015 hlm. 77).
+3. **Pola:** *menganjurkan bahwa / mengharapkan bahwa / mengimbau bahwa / memohon bahwa* → **Perbaikan:** *menganjurkan agar / mengharapkan agar / mengimbau agar / memohon agar* (atau *supaya*) — **Sebab:** predikat harapan atau anjuran menuntut konjungsi tujuan *agar/supaya*, bukan *bahwa* yang dipakai untuk verba penegasan (BPBI-009) (BPBI 2 Kalimat).
+4. **Pola:** *Oleh sebab itu / Meskipun demikian / Walaupun demikian / Sehubungan dengan itu* (di awal kalimat tanpa koma) → **Perbaikan:** beri tanda koma setelah ungkapan penghubung antarkalimat tersebut — **Sebab:** penghubung antarkalimat bersifat ekstraklausal sehingga wajib dipisahkan koma dari induk kalimat (SPK-015) (Suladi 2015, hlm. 55).
+
+---
+
+### CC. Kalimat Efektif & Kalimat Partisipial (Sasangka, *Seri Penyuluhan Kalimat*, 2015, hlm. 72–96)
+
+1. **Pola:** *Berbicara kepada media kemarin, dia mengatakan... / Melihat situasi mulai memanas, petugas... / Ditemani pengacaranya, dia...* → **Perbaikan:** *Ketika berbicara kepada media..., / Saat melihat situasi..., / Dengan ditemani pengacaranya...* — **Sebab:** `[telaah]` kalimat partisipial meniru struktur *participle* Inggris; bahasa Indonesia baku melarang frasa verbal mengawali kalimat kompleks tanpa konjungsi/preposisi penanda subordinatif (SPK-016) (hlm. 92–96).
+2. **Pola:** *dalam rangka peningkatan mutu, mendorong produktivitas, serta menjamin layanan* → **Perbaikan:** *dalam rangka meningkatkan mutu, mendorong produktivitas, serta menjamin layanan* — **Sebab:** `[telaah]` rincian koordinatif harus sejajar kategori frasanya (semua FV atau semua FN) (hlm. 88–91).
+
+
+---
+
+### CF. Kaidah Pronomina, Kalimat Tanya, & Diatesis TBBBI Edisi IV (2017) & Fragmen Skripsi
+
+1. **Pola:** *Yang dibeli Yusyanti apakah?* / *Yang menulis laporan ini siapakah?* → **Perbaikan:** *Apakah yang dibeli Yusyanti?* / *Yang dibeli Yusyanti apa?* — **Sebab:** dalam kalimat tanya berurutan S-P yang subjeknya diawali *yang*, partikel *-kah* dilarang diletakkan di belakang predikat tanya (`TBB-032`) (TBBBI Ed. 4 2017, hlm. 346–348).
+2. **Pola:** *Tetapi, kita harus tetap waspada.* (mengawali kalimat baru) → **Perbaikan:** *Akan tetapi, kita harus tetap waspada.* / *Namun, kita harus tetap waspada.* — **Sebab:** konjungsi koordinatif intrakalimat *tetapi* dalam bahasa baku tidak memulai kalimat baru (`TBB-033`) (TBBBI Ed. 4 2017, hlm. 397–398).
+3. **Pola:** *para anak, para orang, para manusia* → **Perbaikan:** *anak-anak, orang-orang, umat manusia* — **Sebab:** artikula *para* hanya mengiringi nomina manusia yang memiliki kesamaan peran, pekerjaan, atau kedudukan (*para guru, para ilmuwan*) (`TBB-034`) (TBBBI Ed. 4 2017, hlm. 401).
+4. **Pola:** *\*Istri ia baru diwisuda* / *\*Dia ditugaskan pekerjaan itu* / *\*Orang pintar dianggap dia oleh saya* → **Perbaikan:** *Istrinya / istri dia*, *Dia ditugasi pekerjaan itu* (atau *Pekerjaan itu ditugaskan kepadanya*), *Dia saya anggap orang pintar* — **Sebab:** `[telaah]` *ia* tidak boleh menyatakan milik, dan diatesis pasif verba *-i* vs *-kan* membedakan subjek penerima vs objek sasaran (`TBB-036`) (TBBBI Ed. 4 2017, hlm. 337, ~467).
+5. **Pola:** *Yang disebabkan oleh kurangnya latihan.* / *Dan rubrik tersebut...* / *pengetahuan kemampuan* → **Perbaikan:** lengkapi subjek–predikat induk (*Hal itu disebabkan...*, *Selain itu, rubrik tersebut...*) dan benahi urutan diterangkan–menerangkan (*kemampuan pengetahuan*) — **Sebab:** `[telaah]` fragmen tanpa subjek/induk kalimat dan pembalikan hukum DM-MD di korpus skripsi & BIPA (`JSK-011`) (Saputra & Alber 2021; Yahya dkk. 2018 hlm. 61).
+
+---
+
+### CI. Kutipan Kurung Bersubjek `Menurut (Nama Tahun)` (DiSastra 2021)
+
+1. **Pola:** *Menurut (Mulyana 2005:21) menyatakan bahwa konteks merupakan...* → **Perbaikan:** *Mulyana (2005:21) menyatakan bahwa konteks merupakan...* — **Sebab:** apabila nama pengarang berperan sebagai subjek sebelum verba pelaporan (*menyatakan, mengungkapkan, menjelaskan*), preposisi *menurut* dihilangkan dan nama penulis ditempatkan di luar tanda kurung (`JSK-017`) (Uswati & Mardikantoro, *DiSastra* 2021, Kasus 6).
+
+---
+
+### CL. Objek Verba Transitif, Pemasifan Takgramatikal & Kesejajaran Klausa (Seri Penyuluhan Kalimat v2, hlm. 25–32, 75–80)
+
+1. **Pola:** *mengharap atas kehadiran... / membangun daripada infrastruktur...* → **Perbaikan:** *mengharap kehadiran... / membangun infrastruktur...* — **Sebab:** verba transitif aktif menuntut objek nomina langsung tanpa disisipi preposisi *atas* atau *daripada* (`SPK-017`) (hlm. 25–26).
+2. **Pola:** *Tanggung jawab itu dijadi beban kerja / usulan tersebut dirupakan saran belaka* → **Perbaikan:** *Beban kerja itu menjadi tanggung jawab... / usulan tersebut merupakan saran belaka* — **Sebab:** verba intransitif/kopulatif tidak dapat dipasifkan (`SPK-018`) (hlm. 30).
+3. **Pola:** *Ini Sari melaporkan dari Makassar* → **Perbaikan:** *Demikian(lah) laporan Sari dari Makassar* — **Sebab:** kalke siaran berbahasa Inggris *This is X reporting from Y* harus dialihkan ke konstruksi nominal laporan (`SPK-019`) (hlm. 28).
+4. **Pola:** `[telaah]` *Cara beternak belut diajari orang itu kepada adik saya* / *Buku itu dibuat oleh Badan Bahasa dan Gramedia yang menerbitkannya* / *Jaksa menghadirkan Ø* → **Perbaikan:** lengkapi objek/pelengkap wajib, larang pemasifan pelengkap, dan sejajarkan pola klausa koordinatif (`SPK-020`, `SPK-021`) (hlm. 25, 30–32, 79–80).
+
+---
+
+### CQ. Konstruksi Larangan/Waktu & Klausa Pewatas Pasif (Latihan Kemahiran Badan Bahasa 2016)
+
+1. **Pola:** *untuk jangan datang terlambat* / *berapa pukul acara dimulai* → **Perbaikan:** *agar tidak datang terlambat* / *pukul berapa acara dimulai* — **Sebab:** larangan taklangsung formal memakai *agar tidak* dan pertanyaan waktu baku berurutan DM *pukul berapa* (`LKB-050`) (Kaniah dkk. 2016, Soal 21 & 31).
+2. **Pola:** `[telaah]` *memenuhi ketentuan disyaratkan...* / *mengganggu kesehatan dan kerusakan disebabkan...* / rujukan *ibid./op.cit./loc.cit.* → **Perbaikan:** *memenuhi ketentuan yang disyaratkan*, *mengganggu ... dan menyebabkan ...*, serta sitasi nama-tahun APA (`LKB-052`) (Kaniah dkk. 2016, Soal 38–39; Modul Karya Ilmiah SMA, hlm. 41–52).
+
+---
+
+### CT. Klise Surat Kuno, Kontaminasi `maka` & Struktur KTI/PTK (Siklus 35–36)
+
+1. **Pola:** *Bersama ini kami kabarkan..., Demikianlah harap maklum* → **Perbaikan:** *Melalui surat ini kami memberitahukan...* / *Demikian surat pemberitahuan ini kami sampaikan.* — **Sebab:** rumus klise surat kuno diganti kalimat langsung yang informatif (`SMD-004`) (Pusat Bahasa 1991, hlm. 36).
+2. **Pola:** *Dengan alasan inilah maka... / Atas dasar itulah maka...* → **Perbaikan:** *Oleh karena itu, ...* — **Sebab:** kontaminasi frasa keterangan kausal dengan *maka* (`BSXI-003`) (*Cerdas Cergas Kelas XI*, hlm. 12).
+3. **Pola:** `[telaah]` rumusan masalah KTI tidak berupa kalimat tanya operasional, penyembunyian limitasi penelitian, serta pembalikan seluruh marga penulis di daftar pustaka (`Sayektiningsih, Tri dan Ma'ruf, Amir`) → **Perbaikan:** hanya balik nama penulis pertama (`Sayektiningsih, Tri dan Amir Ma'ruf`), susun rumusan masalah sebagai kalimat tanya, dan paparkan keterbatasan secara objektif (`KTI-001`) (*Diklat KTI/PTK*, hlm. 99–148; Kelas XI, hlm. 255).
+
+---
+
+### CW. Penghubung Surat Dinas Kontaminatif `Maka dengan ini` (Karenisa dkk., Badan Bahasa 2025, hlm. 46–47)
+
+1. **Pola:** *Maka dengan ini kami mengharapkan...* / *Menindaklanjuti surat..., maka dengan ini kami...* → **Perbaikan:** *Oleh karena itu, kami mengharapkan...* / langsung *... kami ...* — **Sebab:** *maka dengan ini* merupakan penghubung antarkalimat surat dinas tidak baku (`DIN-010`).
+
+---
+
+### CX. Kelogisan Kalimat, Kopula, Pemasifan Objek Ganda & Konstruksi Buntung (`TBBX-002`, `CX-001`, `PT-003`..`004`, `SNT-002`, `KAO-001`)
+
+1. **Pola:** *Hal ini karena...* / *Hal tersebut karena...* di awal kalimat tanpa predikat verba (`KAO-001`) → **Perbaikan:** *Kondisi ini terjadi karena...* / *Hal ini disebabkan oleh...* — **Sebab:** konstruksi buntung tanpa predikat melanggar keefektifan kalimat (Modul SMA Kemendikbud 2020).
+2. **Pola:** gagasan ganda dalam satu kalimat (`PT-003`), ketaklogisan semantik (`PT-004`), tertukarnya kopula kategori *adalah* vs *merupakan* (`CX-001`), ketimpangan hierarki kata umum-khusus (`TBBX-002`), atau pemasifan keliru pada kalimat berobjek ganda resipien vs benefaktif (`SNT-002`) → **Perbaikan:** pecah gagasan ganda menjadi kalimat terpisah, pastikan subjek-predikat bernalar logis, bedakan definisi identitas (*adalah*) dari keanggotaan/bagian (*merupakan*), urutkan kata umum-khusus secara logis, dan pasifkan objek resipien/benefaktif sesuai aturan verba dwitransitif.
+
+---
+
+### CY. Kemasan Informasi, Topikalisasi Takrif & Pengingkaran Baku (`KLM-001`, Seri Penyuluhan Kalimat v2, Bab 6.5 & VII)
+
+1. **Pola:** topikalisasi keterangan tak takrif di awal kalimat (*Di sebuah desa warga...*) atau tertukarnya kata ingkar *tidak* vs *bukan* (*warga bukan memahami...*) → **Perbaikan:** tempatkan informasi lama mendahului fokus baru, pastikan nomina pada keterangan yang dikedepankan bersifat takrif (*Di desa itu...*), serta gunakan *tidak/tak* untuk predikat verbal/adjektival/numeral/preposisional dan *bukan* untuk predikat nominal (`KLM-001`, hlm. 54–60).

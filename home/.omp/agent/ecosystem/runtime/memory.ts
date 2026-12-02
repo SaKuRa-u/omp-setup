@@ -2,7 +2,7 @@ import { Supermemory, SupermemoryTimeoutError } from 'supermemory';
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash, randomUUID } from 'node:crypto';
 import { createInterface } from 'node:readline/promises';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { setTimeout as delay } from 'node:timers/promises';
 import { readSecret } from './lib/secrets.ts';
 import { assertNoSecrets } from './lib/secret-filter.ts';
@@ -19,6 +19,7 @@ Run: bun <runtime>/memory.ts COMMAND [flags] from your mapped project cwd.
   forget-apply --manifest FILE [--approval RECEIPT]
   delete-doc --id ID --manifest NEW_FILE      creates local review manifest only
   delete-doc --manifest FILE [--approval RECEIPT]        applies reviewed IDs
+  ids                                       local registry of IDs written by this wrapper (no fact text, no network)
   usage                                     verified billing console/API guidance, no key
 Scope: default canonical cwd mapping in memory-policy.json; --global is explicit;
 --selftest permits only omp_selftest (never project/global). Project writes default
@@ -96,6 +97,23 @@ async function approve(manifest: Manifest, receiptPath?: string): Promise<void> 
   try {
     if (await terminal.question(`Human only: type APPROVE ${manifest.digest}: `) !== `APPROVE ${manifest.digest}`) throw new Error('Not approved.');
   } finally { terminal.close(); }
+}
+// Local index of written IDs so corrections can target the exact stable ID; holds no fact text.
+export const REGISTRY = fileURLToPath(new URL('./memory-ids.json', import.meta.url));
+export type RegistryAction = 'capture' | 'update' | 'delete-doc';
+export async function readRegistry(path = REGISTRY): Promise<Record<string, { id: string; namespace: string; action: RegistryAction; at: string }>> {
+  try { return JSON.parse(await readFile(path, 'utf8')); }
+  catch (error) { if (error && typeof error === 'object' && 'code' in error && error.code === 'ENOENT') return {}; throw error; }
+}
+// Returns a status instead of throwing: a registry failure must not mask a completed remote write.
+export async function recordIds(namespace: string, ids: string[], action: RegistryAction, path = REGISTRY, at = new Date().toISOString()): Promise<'recorded' | 'skipped' | 'failed'> {
+  if (namespace === 'omp_selftest') return 'skipped';
+  try {
+    const entries = await readRegistry(path);
+    for (const docId of ids) entries[`${namespace}/${docId}`] = { id: docId, namespace, action, at };
+    await writeFile(path, JSON.stringify(entries, null, 2) + '\n');
+    return 'recorded';
+  } catch { return 'failed'; }
 }
 
 // Narrow typed seam for main-agent offline error simulation; never accepts base URLs.
@@ -194,13 +212,13 @@ export class MemoryService {
     this.scope.canWrite(action);
     const manifest = validateManifest(JSON.parse(await readFile(path, 'utf8')), this.scope, action);
     await approve(manifest, receipt);
-    if (!manifest.ids.length) return { count: 0, applied: false };
+    if (!manifest.ids.length) return { count: 0, applied: false, ids: [] };
     const client = await this.client({ ids: manifest.ids });
     const result = action === 'forget'
       ? await client.memories.forget(manifest.namespace, { ids: manifest.ids })
       : await client.documents.delete(manifest.namespace, { ids: manifest.ids });
     if (result.errors.length || result.count !== manifest.ids.length) throw new Error('Partial destructive result; inspect approved IDs before any retry.');
-    return { count: result.count, applied: true };
+    return { count: result.count, applied: true, ids: manifest.ids };
   }
 }
 
@@ -210,6 +228,7 @@ export function safeFailure(error: unknown): { error: string; statusCode?: numbe
 }
 export async function main(args = process.argv.slice(2)): Promise<number> {
   if (args[0] === 'usage' && args.length === 1) { console.log(USAGE); return 0; }
+  if (args[0] === 'ids' && args.length === 1) { console.log(JSON.stringify(await readRegistry(), null, 2)); return 0; }
   if (!args.length || args[0] === '--help' || args[0] === 'help') { console.log(HELP); return 0; }
   try {
     const [command, ...tokens] = args;
@@ -233,7 +252,10 @@ export async function main(args = process.argv.slice(2)): Promise<number> {
     const required = (flag: string) => { const value = values.get(flag); if (!value) throw new Error('Required flag missing.'); return value; };
     const service = new MemoryService(await loadScope({ selftest: toggles.has('--selftest'), global: toggles.has('--global') }));
     let result: unknown;
-    if (command === 'capture' || command === 'update') result = await service[command](required('--id'), JSON.parse(await readFile(required('--fact-file'), 'utf8')));
+    if (command === 'capture' || command === 'update') {
+      const written = await service[command](required('--id'), JSON.parse(await readFile(required('--fact-file'), 'utf8')));
+      result = { ...written, registry: await recordIds(service.scope.namespace, [written.id], command) };
+    }
     else if (command === 'recall') result = await service.recall(await readFile(required('--query-file'), 'utf8'), Number(values.get('--budget') ?? 2000));
     else if (command === 'status' || command === 'wait') {
       const seconds = command === 'wait' ? Number(values.get('--deadline') ?? 300) : 0;
@@ -244,7 +266,10 @@ export async function main(args = process.argv.slice(2)): Promise<number> {
     else if (values.has('--id')) {
       if (values.has('--approval')) throw new Error('Preview cannot apply.');
       result = await service.manifest('delete-doc', [required('--id')], required('--manifest'));
-    } else result = await service.apply('delete-doc', required('--manifest'), values.get('--approval'));
+    } else {
+      const applied = await service.apply('delete-doc', required('--manifest'), values.get('--approval'));
+      result = applied.applied ? { ...applied, registry: await recordIds(service.scope.namespace, applied.ids, 'delete-doc') } : applied;
+    }
     console.log(JSON.stringify(result));
     return result && typeof result === 'object' && 'state' in result && result.state === 'pending' ? 2 : 0;
   } catch (error) { console.error(JSON.stringify(safeFailure(error))); return 1; }

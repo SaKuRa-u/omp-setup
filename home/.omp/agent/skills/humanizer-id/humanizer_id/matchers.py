@@ -106,8 +106,8 @@ CUSTOM_RULES = [
     (lambda p: 'antara lain lalu ditutup' in p, [re.compile('\\b(misalnya|seperti|contohnya|umpamanya|antara lain)\\b[^.!?]{4,120}?\\b(dan\\s+lain-lain|dan\\s+sebagainya|dan\\s+seterusnya)\\b', re.IGNORECASE)]),
     (lambda p: 'bentuk ulang resiprokal' in p, [re.compile('\\bsaling\\s+(\\w+)-(\\w+)\\b', re.IGNORECASE), re.compile('\\bsaling\\s+ber\\w+an\\b', re.IGNORECASE)]),
     (lambda p: 'penyalahgunaan dan sebagainya' in p, [re.compile('\\b(sesi\\s+\\w+,\\s*sesi\\s+\\w+|pertama,\\s*\\w+,\\s*kedua)[^.!?]{0,60}\\bdan\\s+lain-lain\\b', re.IGNORECASE)]),
-    (lambda p: 'ungkapan idiomatis dihilangkan' in p, [re.compile('\\b(sesuai|berkaitan|sehubungan)\\s+(?!dengan\\b)(?=(tidak|kurang|konteks|hal|masalah|perkara|ketentuan|aturan))', re.IGNORECASE), re.compile('\\b(bergantung|tergantung)\\s+(?!pada\\b)(?=(hasil|kondisi|keputusan|situasi|tingkat))', re.IGNORECASE)]),
-    (lambda p: 'makna asal/sumber/penjelasan' in p, [re.compile('\\bterbuat\\s+daripada\\b|\\btujuan\\s+daripada\\b|\\bmaksud\\s+daripada\\b|\\bterbuat\\s+\\w*\\s*daripada\\b', re.IGNORECASE)]),
+    (lambda p: 'ungkapan idiomatis dihilangkan' in p, [re.compile('\\b(sesuai|berkaitan|sehubungan)\\s+(?!dengan\\b)(?=(tidak|kurang|konteks|hal|masalah|perkara|ketentuan|aturan))', re.IGNORECASE), re.compile('\\b(bergantung|tergantung)\\s+(?!pada\\b)(?=(hasil|kondisi|keputusan|situasi|tingkat|cuaca|anggaran|penilaian|kesepakatan|hasil survei|dukungan))', re.IGNORECASE)]),
+    (lambda p: 'makna asal/sumber/penjelasan' in p, [re.compile('\\b(?:terbuat|berasal|terbentuk|tersusun)\\s+daripada\\b|\\btujuan\\s+daripada\\b|\\bmaksud\\s+daripada\\b|\\bterbuat\\s+\\w*\\s*daripada\\b', re.IGNORECASE)]),
     (lambda p: 'menggugurkan konsonan akhir' in p, [re.compile('\\b(dominant|informant|tolerant|relevant|optimist|realist|nationalist|manifest|latent|konsultan?\\w*ant)\\b', re.IGNORECASE)]),
     (lambda p: 'istilah klasik/generik dijauhkan' in p, [re.compile('\\bzat\\s+lemas\\b|\\bzat\\s+air\\b|\\bzat\\s+asam\\b|\\billmu\\s+pasti\\b|\\billmu\\s+pisah\\b|\\bsaran\\s+diri\\b', re.IGNORECASE)]),
     (lambda p: 'awalan non- dipertahankan mentah' in p, [re.compile('\\bnon-\\s?\\w+|\\bnon\\s\\w+', re.IGNORECASE)]),
@@ -128,12 +128,12 @@ CUSTOM_RULES = [
     (lambda p: 'preposisi titik waktu tidak baku' in p, [re.compile('\\bdi\\s+(?:tahun|periode|era|dekade)\\s+\\d{4}\\b|\\bdi\\s+(?:awal|tengah|akhir)\\s+(?:tahun|bulan|pekan|minggu)\\s+\\d{4}\\b|\\bdi\\s+(?:saat|kala)\\b|\\bdi\\s+(?:Senin|Selasa|Rabu|Kamis|Jumat|Sabtu|Minggu|Januari|Februari|Maret|April|Mei|Juni|Juli|Agustus|September|Oktober|November|Desember)\\b|\\bdi\\s+hari\\s+(?:Senin|Selasa|Rabu|Kamis|Jumat|Sabtu|Minggu)\\b', re.IGNORECASE)]),
     (lambda p: 'pleonasme preposisi majemuk' in p, [re.compile('\\bselain\\s+daripada\\b|\\bselain\\s+dari\\s+(itu|pada|laporan|biaya|data|hal|aspek|faktor)\\b', re.IGNORECASE)]),
     (lambda p: 'preposisi arah/lokasi ditulis serangkai tanpa spasi' in p, [re.compile('\\b(didalam|kedalam|diatas|keatas|dibawah|kebawah|didepan|kedepan|dibelakang|kebelakang|disamping|kesamping)\\b', re.IGNORECASE)]),
-    (lambda p: 'konjungsi syarat berkorelasi mubazir' in p, [re.compile('\\b(jika|kalau|apabila)\\b[^.!?]*\\b,?\\s*maka\\b', re.IGNORECASE)]),
+    (lambda p: 'konjungsi syarat berkorelasi mubazir' in p, [re.compile('\\b(jika|kalau|apabila|bila)\\b[^.!?]*\\b,?\\s*maka\\b', re.IGNORECASE)]),
     (lambda p: 'objek verba transitif disisipi preposisi' in p, [re.compile('\\b(memerintahkan|menugaskan|menganjurkan|mempersilakan)\\s+kepada\\b', re.IGNORECASE)]),
     (lambda p: 'penghubung bertentangan rangkap tiga' in p, [re.compile('\\b(walaupun|meskipun|sungguhpun|sekalipun)\\b[^.!?]*\\b(namun|tetapi)\\b[^.!?]*\\b,?\\s*maka\\b', re.IGNORECASE)]),
-    (lambda p: 'pemakaian jam alih-alih pukul' in p, [re.compile('\\b(pada|sejak|hingga|sampai)\\s+jam\\b|\\bjam\\s+\\d{1,2}[.:]\\d{2}\\b', re.IGNORECASE)]),
-    (lambda p: 'verba kopula predikat definisi' in p, [re.compile('\\b\\w+\\s+yaitu\\s+(suatu|sebuah|metode|metoda|algoritma|teknik|proses|istilah|model|sistem|bentuk|cara|konsep|sifat|fungsi|keadaan|aktivitas)\\b', re.IGNORECASE)]),
-    (lambda p: 'kata bekas untuk mengacu pada manusia' in p, [re.compile('\\bbekas\\s+(rektor|presiden|gubernur|wali|bupati|mayor|menteri|kepala|ketua|direk|anggota|dosen|guru|kades|pejabat|jenderal|komandan|panglima|wakil)\\w*\\b', re.IGNORECASE)]),
+    (lambda p: 'pemakaian jam alih-alih pukul' in p, [re.compile('\\b(pada|sejak|hingga|sampai)\\s+jam\\b|\\bjam\\s+\\d{1,2}[.:]\\d{2}\\b|\\bjam\\s*:\\s*\\d{1,2}[.:]\\d{2}', re.IGNORECASE)]),
+    (lambda p: 'verba kopula predikat definisi' in p, [re.compile('\\b\\w+\\s+yaitu\\s+(suatu|sebuah|benda|alat|metode|metoda|algoritma|teknik|proses|istilah|model|sistem|bentuk|cara|konsep|sifat|fungsi|keadaan|aktivitas)\\b', re.IGNORECASE)]),
+    (lambda p: 'kata bekas untuk mengacu pada manusia' in p, [re.compile('\\bbekas\\s+(rektor|camat|lurah|presiden|gubernur|wali|bupati|mayor|menteri|kepala|ketua|direk|anggota|dosen|guru|kades|pejabat|hakim|jaksa|sekretaris|duta|jenderal|komandan|panglima|wakil)\\w*\\b', re.IGNORECASE)]),
     (lambda p: 'perincian tuntas berbilangan pasti' in p, [re.compile('\\b(dua|tiga|empat|lima)\\s+\\w+\\b[^.!?]*\\b(misalnya|antara lain)\\b', re.IGNORECASE)]),
     (lambda p: 'referensi kataforis dengan pronomina persona' in p, [re.compile('^(Dengan begitu|Dengan demikian|Karena itu|Setelah menyelidikinya)\\b[^.!?]*\\b(itu|ini|ia|dia)\\b')]),
     (lambda p: 'penomoran ordinal perincian tidak berurutan' in p, [re.compile('\\bPertama\\b[^P]{0,80}?Kedua\\b[^K]{0,80}?Ketiga\\b[^P]{0,80}?Ketiga\\b')]),
@@ -205,7 +205,7 @@ CUSTOM_RULES.extend([
      [re.compile(r'\b(bikin\s+bingung|banget\b)|(\s+kok\s*(?=[.!?]))|(\s+sih\s*(?=[.!?]))', re.IGNORECASE)]),
     # MBI-004: identitas responden berdigit tanpa anonimisasi (Istiqomah 2020)
     (lambda p: 'data mentah identitas subjek' in p,
-     [re.compile(r'\b(?:NIK|NIP|No\.?\s*KTP)\s*[:=]?\s*\d{4,}\b', re.IGNORECASE)]),
+     [re.compile(r'\b(?:NIK|No\.?\s*KTP)\s*[:=]?\s*\d{4,}\b', re.IGNORECASE)]),
 ])
 
 
@@ -847,3 +847,896 @@ CUSTOM_RULES.append((lambda p: p == "pra sekolah", [re.compile(r"\bpra\s+(?:seko
 CUSTOM_RULES.append((lambda p: p == "ekstra kurikuler", [re.compile(r"\b(?:ekstra|extra)\s+(?:kurikuler|kulikuler|kampus)\b", re.IGNORECASE)]))
 CUSTOM_RULES.append((lambda p: p == "anti korupsi", [re.compile(r"\banti\s+(?:korupsi|komunis|virus|oksidan|sosial|narkoba)\b", re.IGNORECASE)]))
 CUSTOM_RULES.append((lambda p: p == "multi disiplin", [re.compile(r"\bmulti\s+(?:disiplin|disipliner|fungsi|media|nasional|kultural|budaya)\b", re.IGNORECASE)]))
+# --- Kaidah Kata Baku-Tidak Baku Buku Praktis Bahasa Indonesia 1 (BPBI-001..002, Badan Bahasa) ---
+# Sumber: Buku Praktis Bahasa Indonesia 1, Bab Kata (id.wikisource.org). Tabel 32 + 21 pasang.
+# Catatan: baud->baut, sutra->sutera, lembab->lembap TIDAK diaktifkan (makna teknis/akademik/umum yang sah).
+CUSTOM_RULES.append((
+    lambda p: "erobik / akountan / arkhais" in p,
+    [re.compile(r"(?i)\b(?:erobik|akountan|arkhais|gladi|hirarki|karir|kuatir|konggres|kurve|nahkoda|perangko|setasiun|sahdu|trampil|trotoir|wakap|wassalam)\b")],
+))
+CUSTOM_RULES.append((
+    lambda p: "antri / atlit / ajimat" in p,
+    [re.compile(r"(?i)\b(?:antri|atlit|ajimat|faksimil|filem|ijin|joang|khabar|kangker|kongkrit|tentram|jiarah)\b")],
+))
+
+CUSTOM_RULES.append((
+    lambda p: "karenanya / makanya" in p,
+    [re.compile(r"(?i)\b(?:karenanya|makanya)\b")],
+))
+
+# --- Kaidah Kata Baku-Tidak Baku Buku Praktis Bahasa Indonesia 2 (BPBI-004, Badan Bahasa) ---
+# Sumber: Buku Praktis Bahasa Indonesia 2, bagian 1-30 & 31-60 (id.wikisource.org).
+# hisap->isap dan himbau->imbau TIDAK diaktifkan (kontroversial dalam pemakaian modern).
+CUSTOM_RULES.append((
+    lambda p: "dekret / azas / hutang" in p,
+    [re.compile(r"(?i)\b(?:dekret|azas|hutang|maghrib|atmosfir|eksim|apotik|kridit)\b")],
+))
+
+# --- Pleonasme penghubung contoh Buku Praktis Bahasa Indonesia 2 (BPBI-005, Badan Bahasa) ---
+# Melengkapi RML-004 (seperti misalnya). Sumber: BPBI2 61-90.
+CUSTOM_RULES.append((
+    lambda p: "contohnya seperti / umpamanya seperti" in p,
+    [re.compile(r"(?i)\b(?:contohnya seperti|umpamanya seperti)\b")],
+))
+
+# --- Kaidah Buku Praktis Bahasa Indonesia 1 / Lain-lain & Sastra (BPBI-006, Badan Bahasa) ---
+# 'dilola' salah bentukan (di- + kelola -> dikelola); 'sanjak' dihindari, dipakai 'sajak'.
+CUSTOM_RULES.append((
+    lambda p: "dilola / sanjak" in p,
+    [re.compile(r"(?i)\b(?:dilola|sanjak)\b")],
+))
+
+
+# --- Bentuk tidak lazim BPBI2 (BPBI-007, Badan Bahasa) ---
+# 'pirsawan' -> 'pemirsa'; 'debet' -> 'debit'; 'voucher' -> 'voucer'.
+CUSTOM_RULES.append((
+    lambda p: "pirsawan / debet / voucher" in p,
+    [re.compile(r"(?i)\b(?:pirsawan|debet|voucher)\b")],
+))
+
+
+# --- Ejaan serapan Taktis Menyunting (TMS-001, BRIN 2019) ---
+# Tabel 5.1 & 5.16: bentuk serapan salah eja pada naskah.
+CUSTOM_RULES.append((
+    lambda p: p.startswith("frustasi / negoisasi"),
+    [re.compile(r"(?i)\b(?:frustasi|negoisasi|interprestasi|konkrit|komoditi|horisontal|infantri|marjin|dirijen|otobiografi|pondasi|birahi|minimun|orisinil|quantum|malpraktik)\b")],
+))
+
+
+# --- Bentuk tidak baku Taktis Menyunting (TMS-002, BRIN 2019) ---
+# telanjur->terlanjur, nampak->tampak, cindera mata->cendera mata.
+CUSTOM_RULES.append((
+    lambda p: p.startswith("telanjur / perduli"),
+    [re.compile(r"(?i)\b(?:telanjur|perduli|autodidak|trend|goncang|inagurasi|rubuh|men?contek|nampak|juridis|propemerintah|cindera\s+mata|cenderamata)\b"), re.compile(r"(?i)\bqori'")],
+))
+
+
+# --- Kesalahan leksikal pada terbitan ilmiah Kaltim (TBI-001, Pusat Bahasa 2009) ---
+# propesional->profesional, ketrampilan->keterampilan, tergantung dari->bergantung pada.
+CUSTOM_RULES.append((
+    lambda p: p.startswith("propesional / kerampilan"),
+    [re.compile(r"(?i)\b(?:propesional|kerampilan|ketrampilan|mengkomunikasikan|mendiskritkan|tehnologi|mengasilkan|prosentasi|nampaknya)\b"), re.compile(r"(?i)\btergantung\s+dari\b")],
+))
+
+
+# --- TMS-003: bentuk terikat ditulis serangkai (Taktis Menyunting 2019, Tabel 5.18) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("antar golongan"),
+    [re.compile(r"(?i)\b(?:antar\s+golongan|multi\s+lateral|purna\s+wirawan|nara\s+hubung|pra\s+jabatan|sapta\s+krida)\b")],
+))
+
+# --- TMS-004: gabungan kata padu ditulis serangkai (Taktis Menyunting 2019, Tabel 5.20) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("acap kali"),
+    [re.compile(r"(?i)\b(?:acap\s+kali|sedia\s+kala|kaca\s+mata|karya\s+wisata|kasat\s+mata|suka\s+cita|kosa\s+kata|syah\s+bandar|mata\s+hari|olah\s+raga|peri\s+bahasa|duka\s+cita|puspa\s+warna)\b")],
+))
+
+
+# --- TMS-005: bentuk lewah (Taktis Menyunting 2019, Tabel 5.6, hlm. 102-103) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("sangat sempurna sekali"),
+    [re.compile(r"(?i)\b(?:sangat\s+sempurna\s+sekali|sangat\s+jauh\s+sekali|banyak\s+buku\-buku|beberapa\s+pendapat\-pendapat|melakukan\s+penangkapan|melakukan\s+pembinaan|melakukan\s+perubahan|menyatakan\s+pendapat|menggabungkan\s+menjadi\s+satu|saling\s+salip\-menyalip|menanyakan\s+pertanyaan|berencana\s+akan|maka\s+daripada\s+itu|maju\s+ke\s+depan)\b")],
+))
+
+# --- TMS-006: ungkapan idiomatik (Taktis Menyunting 2019, Tabel 5.8, hlm. 105-106) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("berdasarkan atas"),
+    [re.compile(r"(?i)\b(?:berdasarkan\s+atas|bergantung\s+kepada|terjadi\s+atas)\b")],
+))
+
+
+# --- TMS-007: partikel pun ditulis serangkai (Taktis Menyunting 2019, Tabel 5.21, hlm. 119) ---
+# adapun, ataupun, walaupun, meskipun; 'apa pun' dan 'terlambat pun' tetap terpisah.
+CUSTOM_RULES.append((
+    lambda p: p.startswith("ada pun"),
+    [re.compile(r"(?i)\b(?:ada|jika|andai|kalau|atau|kendati|sungguh|bagaimana|walau|biar|meski|sementang)\s+pun\b")],
+))
+
+# --- TMS-008: angka + akhiran -an wajib bertanda hubung (Tabel 5.23, hlm. 122) ---
+# 1980an -> 1980-an, Rp2.000an -> Rp2.000-an.
+CUSTOM_RULES.append((
+    lambda p: p.startswith("tahun 1980an"),
+    [re.compile(r"(?i)\b(?:19|20)\d{2}an\b"),
+     re.compile(r"(?i)\bRp\s?\d[\d.]*an\b")],
+))
+
+
+# --- TMS-009: spasi keliru pada tanda baca (Taktis Menyunting 2019, hlm. 124) ---
+# 'kata .', 'kata ,', '( kata', 'kata )', 'namun,mungkin'. Titik dua sudah di JRN-008.
+CUSTOM_RULES.append((
+    lambda p: p.startswith("kata . / kata ,"),
+    [re.compile(r"(?<=\S)\s+[.,;!?](?!\.)"),
+     re.compile(r"[\(“\u2018]\s+"),
+     re.compile(r"\s+[)\)”\u2019]"),
+     re.compile(r",(?=[A-Za-z])")],
+))
+
+# --- TMS-010: koma/tanya kalimat langsung harus di dalam tanda petik (Tabel 5.25, hlm. 125) ---
+# '“ini”, kata' -> '“ini,” kata'; '“ini”? tanya' -> '“ini?” tanya'.
+CUSTOM_RULES.append((
+    lambda p: p.startswith("'ini', kata"),
+    [re.compile(r"[\u201d\u201c\"]\s*,\s+(?=(?:kata|ujar|tanya|tutur|jelas|ujarnya|katanya|sambung|lanjut|jawab|tegas|tambah|imbuh|pinta|minta|tandas|sahut|ucap)\b)"),
+     re.compile(r"[\u201d\u201c\"]\s*\?(?=[\s,.;:])")],
+))
+
+# --- TMS-011: elipsis wajib berspasi (Taktis Menyunting 2019, hlm. 126) ---
+# 'sedang...buku' -> 'sedang ... buku'; 'mereka....' -> 'mereka ....'.
+CUSTOM_RULES.append((
+    lambda p: p.startswith("sedang...buku"),
+    [re.compile(r"(?<=[A-Za-z])\.{3,}(?=[A-Za-z])"),
+     re.compile(r"(?<=[A-Za-z])\.{3,}(?=\s+[A-Za-z])")],
+))
+
+# --- TMS-012: tanda pisah en dash untuk rentang waktu (hlm. 126) ---
+# 'pukul 09:00-10:00' dan 'tanggal 10-11 November' -> en dash.
+CUSTOM_RULES.append((
+    lambda p: p.startswith("pukul 09:00-10:00"),
+    [re.compile(r"\b\d{1,2}[:.]\d{2}\s*-\s*\d{1,2}[:.]\d{2}\b"),
+     re.compile(r"\b\d{1,2}\s*-\s*\d{1,2}\s+(?:Januari|Februari|Maret|April|Mei|Juni|Juli|Agustus|September|Oktober|November|Desember)\b")],
+))
+
+
+# --- TMS-013: konjungsi korelatif berpasangan, tapi juga tidak baku (Tabel 5.29, hlm. 128) ---
+# 'tidak hanya ... tapi juga' -> '..., tetapi juga'; 'bukan hanya ... tapi juga' -> '..., melainkan juga'.
+CUSTOM_RULES.append((
+    lambda p: p.startswith("tidak hanya ..., tapi juga"),
+    [re.compile(r"(?i)\b(?:tidak|bukan)\s+hanya\b[^.!?\n]{0,120}?\btapi\s+juga\b")],
+))
+
+# --- TMS-014: kalimat tidak sepadan, subjek didahului preposisi (Tabel 5.32, hlm. 130) ---
+# 'Kepada pengendara mobil diharap ...' -> 'Pengendara mobil diharap ...'.
+CUSTOM_RULES.append((
+    lambda p: p.startswith("Kepada pengendara mobil diharap"),
+    [re.compile(r"(?i)\b(?:kepada|bagi)(?!\s+hasil\b)\s+[A-Za-z][^.,;:!?\n]{2,50}?\s+(?<!yang )(?:diharap|diharapkan|diminta|dipersilakan)\b")],
+))
+
+
+# --- TMS-015: bentuk padu keliru pada istilah media (Zaim 2018) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("media masa / nara blog"),
+    [re.compile(r"(?i)\bmedia\s+masa\b"), re.compile(r"(?i)\bnara\s+blog\b")],
+))
+
+# --- TMS-016: kekeliruan bentuk kata naskah akademik (Sihombing dkk. 2024) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("impelementasi / pelaksaan"),
+    [re.compile(r"(?i)\b(?:impelementasi|pelaksaan)\b"),
+     re.compile(r"(?i)\binstrument\b(?=\s+(?:penelitian|peneliti)\b)")],
+))
+
+# --- TMS-017: kata depan di serangkai dengan nomina (Rahman, BRIN 2022) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("dimasa / diinternet"),
+    [re.compile(r"(?i)\bdi(?:masa|internet|rumah|kantor|lapangan|sekolah|kampus)\b")],
+))
+
+# --- TMS-018: imbuhan terpisah spasi dari bentuk dasar (Rahman, BRIN 2022) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("memudah kan / menumbuh kembangkan"),
+    [re.compile(r"(?i)\b(?:mem(?!ang\b)|men|meng|meny)[a-z]{2,}\s+(?:kan|lah|nya)\b"),
+     re.compile(r"(?<![A-Za-z])(?:men|mem|meng|meny)\s+[a-z]{4,}\b"),
+     re.compile(r"(?i)\bmenumbuh\s+kembangkan\b")],
+))
+
+# --- TMS-019: nama bahasa berhuruf kecil (EYD; contoh Rahman, BRIN 2022) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("bahasa inggris / bahasa indonesia"),
+    [re.compile(r"\b(?:ber)?bahasa\s+(?:inggris|indonesia|arab|jepang|belanda|prancis|mandarin|jawa|sunda|korea)\b")],
+))
+
+# --- TMS-020: gabungan kata bentuk bebas diserangkai (BP2, Bahasa Indonesia untuk Pejabat Pemerintah) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("sumberdaya / tatausaha"),
+    [re.compile(r"(?i)\b(?:sumberdaya|tatausaha|dayacipta|peranserta|jurutulis|serahterima)\b"),
+     re.compile(r"(?i)\b(?:sumber|tata|daya|peran|juru|serah)-(?:daya|usaha|cipta|serta|tulis|terima)\b")],
+))
+
+# --- TMS-021: unsur terikat ditulis terpisah (BP2, Bahasa Indonesia untuk Pejabat Pemerintah) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("non migas / antar daerah"),
+    [re.compile(r"(?i)\b(?:non[ -]migas|antar[ -]daerah|purna[ -]jual|pra[ -]sejarah|catur[ -]warga)\b"),
+     re.compile(r"(?i)\b(?:tri[ -]tunggal|dwi[ -]fungsi|eka[ -]darma|sapta[ -]pesona|sub[ -]sistem)\b")],
+))
+
+
+# --- TMS-023: singkatan jalan dan telepon pada alamat surat ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("Jl. / Jln. / Telp. / Tip."),
+    [re.compile(r"\bJl\.\s*(?=[A-Z0-9])"),
+     re.compile(r"\bJln\.\s*"),
+     re.compile(r"(?i)\bTelp\.\s*(?=[0-9(])"),
+     re.compile(r"(?i)\bTip\.\s*(?=[0-9(])")],
+))
+
+# --- TMS-024: format tanggal surat dinas ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("Tanggal 25 Bulan Juni Tahun 2015"),
+    [re.compile(r"(?i)\btanggal\s+\d{1,2}\s+bulan\s+[a-z]+\s+tahun\s+\d{4}\b"),
+     re.compile(r"\b\d{1,2}\s+(?:Jan|Feb|Mar|Apr|Mei|Jun|Jul|Agu|Sep|Okt|Nov|Des)\s*'\d{2}\b"),
+     re.compile(r"(?<![\d-])\d{1,2}-\d{2}-\d{4}(?![\d-])"),
+     re.compile(r"\b0\d\s+(?:Januari|Februari|Maret|April|Mei|Juni|Juli|Agustus|September|Oktober|November|Desember)\b")],
+))
+
+# --- TMS-025: penulisan jumlah lampiran surat dinas ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("Lampiran: 5 (lima) lembar"),
+    [re.compile(r"(?i)\blampiran\s*:\s*(?:\d+\s*\([a-z]+\)|[a-z]+\s*\(\d+\))"),
+     re.compile(r"(?i)\blampiran\s*:\s*-\s*$"),
+     re.compile(r"(?i)\blamp(?:iran)?\.\s*(?=\d)")],
+))
+
+# --- TMS-026: nomor surat dinas diakhiri titik atau titik-hubung ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("Nomor: 3546/F8/C.11/2015."),
+    [re.compile(r"(?i)\bnomor\s*:\s*\S+\s*\.-?\s*$")],
+))
+
+# --- TMS-022: alamat surat "Kepada Yth." / "Kepada Yang terhormat" (BP2, 2016) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("Kepada Yth /"),
+    [re.compile(r"(?i)\bkepada\s+(?:yth\.?(?!\s+(?:bapak|ibu|sdr|saudara)\b)|yang\s+terhormat)(?=\s|$)")],
+))
+
+
+# --- TMS-027: singkatan NIP berkapitalisasi campur atau diberi spasi kelompok (BP2, 2016, hlm. 71) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("Nip 195900071989031003"),
+    [re.compile(r"\bNip(?=\s*\d)"),
+     re.compile(r"\bNIP\s+\d{1,6}(?:\s+\d{1,6})+\b")],
+))
+
+# --- TMS-028: pihak pemberi tembusan didahului "Yth." atau diikuti "sebagai laporan" (BP2, 2016, hlm. 72) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("Tembusan: Yth."),
+    [re.compile(r"(?i)\btembusan\s*:[^\n]{0,60}?\byth\."),
+     re.compile(r"(?i)\btembusan\s*:[^\n]*\bsebagai\s+laporan\b")],
+))
+
+
+
+
+# --- TMS-029: adjektiva pembanding diikuti "dari" alih-alih "daripada" (Mustakim 2019, hlm. 79) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("lebih besar dari /"),
+    [re.compile(r"(?i)\b(?:lebih|kurang)\s+(?:besar|tinggi|jauh|banyak|kecil|berat|panjang|pendek|cepat|"
+                r"lambat|murah|mahal|baik|pandai|luas|sempit|dalam|dangkal|rendah|dekat|sedikit|kuat|lemah|"
+                r"muda|tua|mahir|efisien|efektif|kompleks|rumit|sulit|mudah|produktif|signifikan)\s+dari\b"
+                r"(?!\s+\d)")],
+))
+
+# --- BAK-002: me-/di- + rubah alih-alih ubah (Pusat Bahasa 2009, hlm. 49) ---
+CUSTOM_RULES.append((
+    lambda p: p == "merubah",
+    [re.compile(r"(?i)\b(?:me|di)rubah\w*\b")],
+))
+
+# --- BAK-004: mentargetkan alih-alih menargetkan (Pusat Bahasa 2009, hlm. 47) ---
+CUSTOM_RULES.append((
+    lambda p: p == "mentargetkan",
+    [re.compile(r"(?i)\bmentarget\w*\b")],
+))
+
+# --- BPK-044: penanggungjawab diserangkai (Seri Penyuluhan Ejaan 2025, hlm. 35) ---
+CUSTOM_RULES.append((
+    lambda p: p == "penanggungjawab",
+    [re.compile(r"(?i)\bpenanggungjawab\w*\b")],
+))
+
+# --- BPK-045: bekerjabakti diserangkai (Seri Penyuluhan Ejaan 2025, hlm. 35) ---
+CUSTOM_RULES.append((
+    lambda p: p == "bekerjabakti",
+    [re.compile(r"(?i)\bbekerjabakti\w*\b")],
+))
+
+# --- BDD-009: klise "di mana hal ini" (Badudu) ---
+CUSTOM_RULES.append((
+    lambda p: p == "di mana hal ini",
+    [re.compile(r"(?i),\s*di\s*mana\s+hal\s+ini\b")],
+))
+
+# --- TMS-030: gabungan kata dan partikel salah rangkai (Pusat Bahasa 2009, hlm. 42-45) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("salahsatunya / tindaklanjuti"),
+    [re.compile(r"(?i)\bsalahsatu(?:nya)?\b"),
+     re.compile(r"(?i)\btindaklanjuti\b|\b(?:di|men|meng)?tindak\s+lanjuti\b"),
+     re.compile(r"(?i)\bunjukrasa\b"),
+     re.compile(r"(?i)\blagipula\b"),
+     re.compile(r"(?i)\bnon\s+aktif\b")],
+))
+
+# --- TMS-031: kordinator dan mengkomentari (Pusat Bahasa 2009, hlm. 45-46) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("kordinator / kordinasi"),
+    [re.compile(r"(?i)\bkordinas\w*\b|\bkordinator\b"),
+     re.compile(r"(?i)\bmengkomentar\w*\b")],
+))
+
+# --- SPE-014: tandatangani alih-alih tanda tangani (ditandatangani tetap benar) ---
+CUSTOM_RULES.append((
+    lambda p: p == "tandatangani",
+    [re.compile(r"\btandatangani\b")],
+))
+
+# --- TMS-032: akhiran serapan -ir tidak baku -> -asi/-isasi (Pusat Bahasa 2009, hlm. 38-40) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("legalisir / inventarisir"),
+    [re.compile(r"(?i)\b\w*legalisir\w*\b"),
+     re.compile(r"(?i)\b\w*inventarisir\w*\b"),
+     re.compile(r"(?i)\b\w*akomodir\w*\b"),
+     re.compile(r"(?i)\b\w*organisir\w*\b"),
+     re.compile(r"(?i)\b\w*regionalisir\w*\b"),
+     re.compile(r"(?i)\b\w*koordinir\w*\b")],
+))
+
+# --- TMS-033: ejaan serapan yang belum disesuaikan (Pusat Bahasa 2009, hlm. 40-41) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("tehknik / enerjik"),
+    [re.compile(r"(?i)\btehknik\w*\b|\btehnik\w*\b"),
+     re.compile(r"(?i)\b\w*enerjik\w*\b"),
+     re.compile(r"(?i)\b\w*rejional\w*\b"),
+     re.compile(r"(?i)\baktip\w*\b"),
+     re.compile(r"(?i)\bperogram\w*\b")],
+))
+
+# --- BAK-005: analisa alih-alih analisis ---
+CUSTOM_RULES.append((
+    lambda p: p == "analisa",
+    [re.compile(r"(?i)\banalisa\b|\banalisa\w*kan\b")],
+))
+
+# --- BAK-007: praktek alih-alih praktik ---
+CUSTOM_RULES.append((
+    lambda p: p == "praktek",
+    [re.compile(r"(?i)\bpraktek\w*\b")],
+))
+
+# --- BPK-038: mengaktipkan alih-alih mengaktifkan (Tata Naskah Dinas 2025, hlm. 40) ---
+CUSTOM_RULES.append((
+    lambda p: p == "mengaktipkan",
+    [re.compile(r"(?i)\b\w*aktipkan\b")],
+))
+
+# --- TMS-034: penghubung antarkalimat di awal kalimat tanpa koma (Pusat Bahasa 2009, hlm. 33) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("Sementara itu ... / Oleh karena itu"),
+    [re.compile(r"(?m)(?:^|[.!?]\s+|\n)\s*(?:Sementara\s+itu|Oleh\s+karena\s+itu|Dengan\s+demikian|Selain\s+itu)\s+(?=[^\s,.;:])")],
+))
+
+# --- TMS-035: verba tanpa awalan ber- sebagai predikat (Mustakim 2019, hlm. 62) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("sudah kumpul / telah kumpul"),
+    [re.compile(r"(?i)\b(?:sudah|telah|akan|baru)\s+(?:kumpul|jumpa)\b"),
+     re.compile(r"(?i)\bsampai\s+jumpa\b")],
+))
+
+# --- TMS-036: bentuk tidak baku daftar Mustakim 2019 (hlm. 67-68) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("akte / beaya"),
+    [re.compile(r"(?i)\bakte\b"),
+     re.compile(r"(?i)\bbeaya\b"),
+     re.compile(r"(?i)\befektip\w*\b"),
+     re.compile(r"(?i)\beffektif\w*\b"),
+     re.compile(r"(?i)\beffisien\w*\b")],
+))
+
+# --- TMS-037: perangkapan verba, penyerapan keliru, dan preposisi serangkai (Kaltim 2009, hlm. 8-11) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("menstimulir / panili"),
+    [re.compile(r"(?i)\b\w*stimulir\w*\b"),
+     re.compile(r"(?i)\bpanili\b"),
+     re.compile(r"(?i)\b(?:di(?:sekitar|areal|area|ladang|kebun|kantor|dunia|pasar|rumah|atas|sekolah))\b(?!\w)")],
+))
+
+# --- TMS-038: preposisi gabungan tidak lengkap (Kaltim 2009, hlm. 11) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("mulai Maret sampai Mei"),
+    [re.compile(r"\b(?:mulai|Mulai|MULAI)\s+(?:[A-Z][a-z]+\s+|\d)[^.!?;\n]{0,60}?\bsampai\b(?!\s+dengan\b)"),
+     re.compile(r"\b(?:dari|Dari|DARI)\s+(?:[A-Z][a-z]+\s+|\d)[^.!?;\n]{0,60}?\bsampai\b(?!\s+dengan\b)"),
+     re.compile(r"\b(?:sejak|Sejak|SEJAK)\s+(?:bulan\s+)?(?:[A-Z][a-z]+\s+|\d)[^.!?;,\n]{0,60}?\bsampai\b(?!\s+dengan\b)")],
+))
+
+# --- TMS-039: serapan memposisikan/marjinal/hektar (Kaltim 2009, hlm. 24-25) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("memposisikan / marjinal"),
+    [re.compile(r"(?i)\b\w*posisikan\b|\bmemposisi\b"),
+     re.compile(r"(?i)\bmarjinal\w*\b"),
+     re.compile(r"(?i)\bhektar\b")],
+))
+
+# --- TMS-040: konfiks wajib pada prioritas/hasil (Kaltim 2009, hlm. 25-26) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("menghasil (awalan meng-"),
+    [re.compile(r"(?i)\bmenghasil\b")],
+))
+
+# --- TMS-041: respon alih-alih respons (Kaltim 2009, hlm. 26) ---
+CUSTOM_RULES.append((
+    lambda p: p == "respon",
+    [re.compile(r"(?i)\brespon\b")],
+))
+
+# --- TMS-042: teoritis/sekedar (Kaltim 2009, hlm. 33-34) ---
+CUSTOM_RULES.append((
+    lambda p: p.startswith("teoritis / sekedar"),
+    [re.compile(r"(?i)\bteoritis\b"),
+     re.compile(r"(?i)\bsekedar\b")],
+))
+
+# --- SPK-012: subjek didahului penghubung bahwa setelah keterangan Menurut X (Kaltim 2009, hlm. 11-12) ---
+CUSTOM_RULES.append((
+    lambda p: "penghubung bahwa" in p,
+    [re.compile(r"(?i)\bmenurut\s+[^,]{3,60},\s*bahwa\b")],
+))
+
+# --- SPK-013: frasa Berdasarkan X menunjukkan tanpa subjek (Kaltim 2009, hlm. 19) ---
+CUSTOM_RULES.append((
+    lambda p: "menunjukkan bahwa" in p,
+    [re.compile(r"(?i)\bberdasarkan\s+[^,.]{3,60}\s+menunjukkan\b")],
+))
+
+# --- Siklus 20-22: EYD V (2022), Ejaan v2, Winarti (2009) 2.3.3-2.11, BPBI 2, Sasangka & Suladi ---
+# Penyempurnaan BAK-012: kecualikan kata dasar 'antar' bermakna bawa/kirim (antar jemput, antar barang)
+CUSTOM_RULES.append((
+    lambda p: p == "antar ",
+    [re.compile(r"(?i)\bantar\s+(?!jemput\b|barang\b|makanan\b|paket\b|surat\b|dokumen\b|obat\b|tamu\b)\w+")],
+))
+
+# EYD-065: gabungan kata padu EYD V Bab II.B.3.e yang salah dipisah
+CUSTOM_RULES.append((
+    lambda p: p.startswith("darma bakti / suka rela"),
+    [re.compile(r"(?i)\bdarma\s+bakti\b"),
+     re.compile(r"(?i)\bsuka\s+rela\b"),
+     re.compile(r"(?i)\bsapu\s+tangan\b"),
+     re.compile(r"(?i)\bbelas?\s+sungkawa\b"),
+     re.compile(r"(?i)\bmana\s+suka\b"),
+     re.compile(r"(?i)\bada\s+kalanya\b")],
+))
+
+# EYD-066: gabungan kata bebas & berimbuhan sepihak salah dirangkai
+CUSTOM_RULES.append((
+    lambda p: p.startswith("tandamata / kakitangan"),
+    [re.compile(r"(?i)\btandamata\b"),
+     re.compile(r"(?i)\bkakitangan\b"),
+     re.compile(r"(?i)\bkakilima\b"),
+     re.compile(r"(?i)\borangtua\b"),
+     re.compile(r"(?i)\bberpestapora\b"),
+     re.compile(r"(?i)\bkerjabaktikan\b")],
+))
+
+# EYD-067: gabungan kata berkonfiks penuh salah dipisah
+CUSTOM_RULES.append((
+    lambda p: p.startswith("menyama ratakan / menganak tirikan"),
+    [re.compile(r"(?i)\b(?:menyama|disama|penyama)\s+ratakan\b|\bpenyama\s+rataan\b"),
+     re.compile(r"(?i)\b(?:menganak|dianak|penganak)\s+tirikan\b"),
+     re.compile(r"(?i)\b(?:mengambing|dikambing|pengambing)\s+hitamkan\b"),
+     re.compile(r"(?i)\b(?:menganak|dianak)\s+emaskan\b"),
+     re.compile(r"(?i)\b(?:menyerah|diserah|penyerah)\s+terimakan\b|\bpenyerah\s+terimaan\b"),
+     re.compile(r"(?i)\bketidak\s+(?:tahuan|nyamanan|sempurnaan|ramahan|jelasan|adilan|pastian|mampuan|cocokan|stabilan|seimbangan|puasan|sesuaian)\b"),
+     re.compile(r"(?i)\bkeputus\s+asaan\b"),
+     re.compile(r"(?i)\bpengambil\s+alihan\b")],
+))
+
+# EYD-068: bentuk terikat EYD V Bab II.B.1.b, e & antar bebas
+CUSTOM_RULES.append((
+    lambda p: p.startswith("Yang Mahakuasa / eka bahasa"),
+    [re.compile(r"\bYang\s+Mahakuasa\b"),
+     re.compile(r"(?i)\beka\s+bahasa\b"),
+     re.compile(r"(?i)\bnir\s+gagasan\b"),
+     re.compile(r"(?i)\bantarjemput\b")],
+))
+
+# EYD-069: singkatan garis miring & format rupiah salah
+CUSTOM_RULES.append((
+    lambda p: p.startswith("a/n / u/p / d/a"),
+    [re.compile(r"(?i)(?<![a-z0-9])\b(?:a/n|u/p|u/b|d/a)\b"),
+     re.compile(r"\bRp\.\s*\d|\bRp\s+\d")],
+))
+
+# EYD-070: kesalahan tanda baca EYD V
+CUSTOM_RULES.append((
+    lambda p: p.startswith("(a). / ?."),
+    [re.compile(r"(?:^|\n)\s*\([a-z0-9]{1,2}\)\.\s+\S"),
+     re.compile(r"[?!]\.(?:\s|$)"),
+     re.compile(r"(?i)\bskor\s+\d+\s*:\s*\d+\b")],
+))
+
+# EYD-071: unsur serapan EYD V Bab IV (asing -> baku)
+CUSTOM_RULES.append((
+    lambda p: p.startswith("akommodasi / asesoris"),
+    [re.compile(r"(?i)\bakommodasi\b"),
+     re.compile(r"(?i)\basesoris\b"),
+     re.compile(r"(?i)\bkonsekwen(?:si)?\b"),
+     re.compile(r"(?i)\b(?:ekivalen|equivalen)\w*\b"),
+     re.compile(r"(?i)\bsouvenir\b"),
+     re.compile(r"(?i)\bdiskripsi\w*\b"),
+     re.compile(r"(?i)\bstirio\b"),
+     re.compile(r"(?i)\bespresso\b"),
+     re.compile(r"(?i)\btentrem\b"),
+     re.compile(r"(?i)\bgrebek\b"),
+     re.compile(r"(?i)\bblusukan\b")],
+))
+
+# EYD-072: unsur serapan Arab EYD V Bab IV
+CUSTOM_RULES.append((
+    lambda p: p.startswith("tafakkur / ummat"),
+    [re.compile(r"(?i)\btafakkur\b"),
+     re.compile(r"(?i)\bummat\b"),
+     re.compile(r"(?i)\bkaffah\b"),
+     re.compile(r"(?i)\btammat\b"),
+     re.compile(r"(?i)\bnasehat\w*\b"),
+     re.compile(r"(?i)\bhakekat\b"),
+     re.compile(r"(?i)\bmahluk\b"),
+     re.compile(r"(?i)\bsh[oa]hih\b"),
+     re.compile(r"(?i)\bitikad\b"),
+     re.compile(r"(?i)\budzur\b"),
+     re.compile(r"(?i)\b(?:dzalim|dholim|zhalim)\b"),
+     re.compile(r"(?i)\bdzat\b"),
+     re.compile(r"(?i)\b(?:fikir|berfikir|memfikirkan|pemfikiran)\b"),
+     re.compile(r"(?i)\b(?:nafas|bernafas|pernafasan)\b"),
+     re.compile(r"(?i)\bfaidah\b")],
+))
+
+# TMS-043: peluluhan KTSP & penyisipan /k/ keliru Kaltim 2009
+CUSTOM_RULES.append((
+    lambda p: p.startswith("mengkursuskan / mengsukseskan"),
+    [re.compile(r"(?i)\bmengkursuskan\b"),
+     re.compile(r"(?i)\bmengsukseskan\b"),
+     re.compile(r"(?i)\bmensejahterakan\b"),
+     re.compile(r"(?i)\bmempercayai\b"),
+     re.compile(r"(?i)\b(?:ditelarkan(?:nya)?|mentelarkan)\b")],
+))
+
+# TMS-044: serapan tidak baku terbitan ilmiah Kaltim 2009
+CUSTOM_RULES.append((
+    lambda p: p.startswith("mendiskriditkan / sekertaris"),
+    [re.compile(r"(?i)\bmendiskriditkan\b"),
+     re.compile(r"(?i)\b(?:sekertaris|serketaris)\b"),
+     re.compile(r"(?i)\bsejogyanya\b"),
+     re.compile(r"(?i)\bperaktek\w*\b"),
+     re.compile(r"(?i)\b(?:ditolerir|menolerir)\b"),
+     re.compile(r"(?i)\bkonperensi\b")],
+))
+
+# TMS-045: gabungan kata & bentuk terikat terbitan ilmiah Kaltim 2009
+CUSTOM_RULES.append((
+    lambda p: p.startswith("tenagakerja / semi permeabel"),
+    [re.compile(r"(?i)\btenagakerja\b"),
+     re.compile(r"(?i)\bsemi\s+permeabel\b"),
+     re.compile(r"(?i)\bmenitik\s+beratkan\b")],
+))
+
+# TMS-046: kerancuan diksi & preposisi Kaltim 2009
+CUSTOM_RULES.append((
+    lambda p: p.startswith("mengacuh pada / hidup-hidupan"),
+    [re.compile(r"(?i)\bmengacuh\s+(?:pada|kepada)\b"),
+     re.compile(r"(?i)\bhidup-hidupan\b"),
+     re.compile(r"(?i)\bmembahas\s+dan\s+membicarakan\b"),
+     re.compile(r"(?i)\blain\s+di\s+samping\s+itu\b"),
+     re.compile(r"(?i)\bpada\s+antara\s+tahun\b")],
+))
+
+# SPK-014: kerancuan Menurut pada X & preposisi objek verba transitif
+CUSTOM_RULES.append((
+    lambda p: p.startswith("Menurut pada ... / mengamanatkan kepada"),
+    [re.compile(r"(?i)\bmenurut\s+pada\b"),
+     re.compile(r"(?i)\bmengamanatkan\s+kepada\b"),
+     re.compile(r"(?i)\bmenyimpulkan\s+tentang\b")],
+))
+
+# BPBI-008: ungkapan Dirgahayu & BBWI (BPBI 2 Bahasa)
+CUSTOM_RULES.append((
+    lambda p: p.startswith("dirgahayu HUT / dirgahayu RI ke-"),
+    [re.compile(r"(?i)\bdirgahayu\s+HUT\b"),
+     re.compile(r"(?i)\bdirgahayu\s+RI\s+ke[-\s]?\d+\b"),
+     re.compile(r"(?i)\bHUT\s+RI\s+ke[-\s]?\d+\b"),
+     re.compile(r"\bBBWI\b")],
+))
+
+# BPBI-009: bahwa setelah verba harapan/anjuran (BPBI 2 Kalimat)
+CUSTOM_RULES.append((
+    lambda p: p.startswith("menganjurkan bahwa / mengharapkan bahwa"),
+    [re.compile(r"(?i)\b(?:menganjurkan|mengharapkan|mengimbau|menghimbau|memohon)\s+bahwa\b")],
+))
+
+# SPK-015: konjungsi antarkalimat tanpa koma (Suladi 2015 & BPBI 2)
+CUSTOM_RULES.append((
+    lambda p: p.startswith("Oleh sebab itu / Meskipun demikian"),
+    [re.compile(r"(?m)(?:^|[.!?]\s+|\n)\s*(?:Oleh\s+sebab\s+itu|Meskipun\s+demikian|Walaupun\s+demikian|Sehubungan\s+dengan\s+(?:hal\s+)?itu|Berkaitan\s+dengan\s+hal\s+itu)\s+(?=[^\s,.;:])")],
+))
+
+# --- Kaidah Baharman (UNM) & Jurnal Skripsi/BIPA (Siklus 23-24: TMS-047, JSK-007..010) ---
+CUSTOM_RULES.extend([
+    # TMS-047: kesalahan adaptasi serapan (Baharman hlm. 11-12, 15)
+    (lambda p: p.startswith("misskoordinasi / volantilitas"),
+     [re.compile(r"(?i)\b(?:misskoordinasi|volantilitas|investation|illegal)\b")]),
+    # JSK-007: kesalahan ejaan leksikal proposal skripsi (Khair 2018, hlm. 47-48)
+    (lambda p: p.startswith("pengetauan / cendrung"),
+     [re.compile(r"(?i)\b(?:pengetauan|cendrung|defenisi|kesangupan)\b"),
+      re.compile(r"\balternative\b")]),
+    # JSK-008: kata depan penunjuk lokasi/arah serangkai (Khair 2018 hlm. 49; Saputra & Alber 2021; Yahya 2018 hlm. 63)
+    (lambda p: p.startswith("dikelas / kejenjang"),
+     [re.compile(r"(?i)\b(?:dikelas|kejenjang|disana|disini|disitu)\b")]),
+    # JSK-009: bentuk leksikal tidak baku (Yahya dkk. 2018, hlm. 63-64)
+    (lambda p: p.startswith("kaos / silahkan / membawah"),
+     [re.compile(r"(?i)\b(?:kaos|silahkan|membawah)\b")]),
+    # JSK-010: ragam lisan tidak baku dalam teks formal (Yahya dkk. 2018, hlm. 58, 63; TBBBI 4 hlm. 523)
+    (lambda p: p.startswith("tapi / udah / cuma"),
+     [re.compile(r"(?i)\b(?:tapi|udah|cuma(?!-cuma))\b")]),
+])
+
+# --- Kaidah TBBBI Edisi IV Lanjutan (Siklus 25: TBB-032..035) ---
+CUSTOM_RULES.extend([
+    # TBB-032: partikel -kah pada predikat tanya berpola S-P yang diawali yang (TBBBI 4 hlm. 346-348)
+    (lambda p: p.startswith("Yang ... apakah?"),
+     [re.compile(r"(?:^|[.!?]\s+)Yang\s+(?:[a-zA-Z-]+\s+){1,5}(?:apakah|siapakah)\b")]),
+    # TBB-033: konjungsi tetapi mengawali kalimat baru (TBBBI 4 hlm. 397-398)
+    (lambda p: p.startswith("Tetapi ... (konjungsi"),
+     [re.compile(r"(?m)(?:^|[.!?]\s+)Tetapi,?\s+")]),
+    # TBB-034: artikula para dengan nomina takspesifik (TBBBI 4 hlm. 401)
+    (lambda p: p.startswith("para anak / para orang / para manusia"),
+     [re.compile(r"(?i)\bpara\s+(?:anak|orang|manusia)\b(?!\s+(?:ilmu|hukum|ahli))")]),
+    # TBB-035: penanda sebab lisan tidak baku gara-gara / mentang-mentang (TBBBI 4 hlm. ~437)
+    (lambda p: p.startswith("gara-gara / mentang-mentang"),
+     [re.compile(r"(?i)\b(?:gara-gara|mentang-mentang)\b")]),
+])
+
+# --- Kaidah Beberapa Permasalahan (Pusat Bahasa) & Mekanisasi JSK-012..017 (Siklus 26-28) ---
+CUSTOM_RULES.extend([
+    # TMS-049: peluluhan mempedomani, bentuk baku & -kan (Beberapa Permasalahan hlm. 81-82; BRIN 2022 hlm. 17; JURRIBAH 2026)
+    (lambda p: p.startswith("mempedomani / febuari"),
+     [re.compile(r"(?i)\b(?:mempedomani|febuari|transpotasi|himbauan|menghimbau|dihimbau|menimalisir|meminimalisir|minimalisir)\b")]),
+    # TMS-050: preposisi serangkai & walikota (Beberapa Permasalahan hlm. 83-84, 123)
+    (lambda p: p.startswith("kearah / didaerah"),
+     [re.compile(r"(?i)\b(?:kearah|didaerah|diluar|disamping|walikota)\b")]),
+    # TMS-051: gabungan kata berkonfiks tindak lanjut terpisah (Beberapa Permasalahan hlm. 82)
+    (lambda p: p.startswith("menindak lanjuti"),
+     [re.compile(r"(?i)\b(?:menindak|ditindak|penindak)\s+lanjut(?:i|kan)\b")]),
+    # EYD-074: spasi menyisip pada tanda hubung kata ulang (Beberapa Permasalahan hlm. 83)
+    (lambda p: p.startswith("kata ulang berspasi"),
+     [re.compile(r"(?i)\b([a-z]{3,})(?:\s+-\s*|-\s+)\1\b")]),
+    # EYD-075: singkatan gelar & lembaga huruf kecil (Beberapa Permasalahan hlm. 121-123)
+    (lambda p: p.startswith("Ssos / Msi / Spd"),
+     [re.compile(r"\b(?:Ssos|Msi|Spd|Amd|Skom|Mkom|Shum|Mhum|Mts)\b")]),
+    # JSK-012: akhiran -nya terpisah spasi (KIBASP 2026, hlm. 529)
+    (lambda p: p.startswith("akhiran -nya ditulis terpisah"),
+     [re.compile(r"(?i)(?<=[a-z]{3})\s+nya\b")]),
+    # JSK-013: tanda titik ganda .. (KIBASP 2026, hlm. 530)
+    (lambda p: p.startswith("tanda titik ganda .."),
+     [re.compile(r"(?<![.\s])\.\.(?!\.)(?=\s|$)")]),
+    # JSK-014: titik koma setelah yaitu/yakni (KIBASP 2026, hlm. 531)
+    (lambda p: p.startswith("yaitu; / yakni;"),
+     [re.compile(r"(?i)\b(?:yaitu|yakni)\s*;")]),
+    # JSK-015: typo abstrak & nama aplikasi (JURRIBAH 2026; DEIKTIS 2026; Unmuh Jember 2020)
+    (lambda p: p.startswith("manjemen / sehinnga"),
+     [re.compile(r"(?i)\b(?:manjemen|sehinnga|lingkukngan)\b"),
+      re.compile(r"\bGoogle\s+From\b"),
+      re.compile(r"\bWhatsapp\b")]),
+    # JSK-016: pastinya ragam cakapan ilmiah (DiSastra 2021, hlm. 66)
+    (lambda p: p.startswith("pastinya (ragam cakapan"),
+     [re.compile(r"(?i)\bpastinya\b")]),
+    # JSK-017: Menurut (Nama Tahun) menyatakan... (DiSastra 2021, Kasus 6)
+    (lambda p: p.startswith("Menurut (Nama, Tahun) menyatakan"),
+     [re.compile(r"(?i)\bmenurut\s+\([A-Z][a-zA-Z]+[^)]*\d{4}[^)]*\)\s+(?:menyatakan|mengungkapkan|menjelaskan)\b")]),
+])
+
+# --- Kaidah Seri Penyuluhan 9 EYD & Kalimat v2 (Siklus 29-30: E9L-026..027, EYD-076, SPK-017..019) ---
+CUSTOM_RULES.extend([
+    # E9L-026: kesalahan ejaan surat kabar & bahan latihan EYD (Seri Penyuluhan 9 EYD hlm. 38-44)
+    (lambda p: p.startswith("azasi / muqaddimah"),
+     [re.compile(r"(?i)\b(?:azasi|muqaddimah|akhlaq|centraal|romadhon|ramadhon|teknologie|kwota|extradiksi|effektiv|psikhologi|alkuran|ke-tuhan-an)\b"),
+      re.compile(r"(?i)\b(?:ma['’]siat|sa['’]at)\b")]),
+    # E9L-027: singkatan nama lembaga/istilah umum diberi titik per huruf (Seri Penyuluhan 9 EYD hlm. 41, 43)
+    (lambda p: p.startswith("D.P.R. / U.U.D."),
+     [re.compile(r"\b(?:D\.P\.R|U\.U\.D|K\.B|S\.M\.A|S\.M\.P)\.")]),
+    # EYD-076: preposisi penunjuk lokasi/arah serangkai tambahan (EYD V Bab II.G)
+    (lambda p: p.startswith("diseluruh / ditempat"),
+     [re.compile(r"(?i)\b(?:diseluruh|ditempat|diantara|ketengah)\b")]),
+    # SPK-017: preposisi menyisip sebelum objek langsung verba transitif (Kalimat v2 hlm. 25-26)
+    (lambda p: p.startswith("mengharap atas / berharap atas"),
+     [re.compile(r"(?i)\b(?:mengharap|berharap|membangun)\s+(?:atas|daripada)\b")]),
+    # SPK-018: pemasifan takgramatikal verba intransitif/kopulatif (Kalimat v2 hlm. 30)
+    (lambda p: p.startswith("dijadi / dirupakan"),
+     [re.compile(r"(?i)\b(?:dijadi|dirupakan)\b")]),
+    # SPK-019: kalke siaran berita Inggris (Kalimat v2 hlm. 28)
+    (lambda p: p.startswith("Ini [Nama] melaporkan dari"),
+     [re.compile(r"(?i)\bIni\s+[A-Z][a-z]+\s+melaporkan\s+dari\b")]),
+])
+
+# --- Kaidah LIPI Press & Media Luar Ruang Lanjutan (Siklus 31-32: BRN-005..007, PSB-035) ---
+CUSTOM_RULES.extend([
+    # BRN-005: ke luar + tempat dipisah (LIPI Press hlm. 67)
+    (lambda p: p.startswith("keluar negeri / keluar kota"),
+     [re.compile(r"(?i)\bkeluar\s+(?:negeri|kota|daerah)\b")]),
+    # BRN-006: preposisi di untuk keterangan waktu harian (LIPI Press hlm. 67)
+    (lambda p: p.startswith("di malam hari / di siang hari"),
+     [re.compile(r"(?i)\bdi\s+(?:malam|siang|pagi|sore)\s+(?:hari|sunyi|ini|itu)\b")]),
+    # BRN-007: ejaan baku bertaraf, skala, suvenir, musala, gaji (LIPI Press hlm. 60; Opini XII hlm. 31; Semiloka 2019)
+    (lambda p: p.startswith("bertarap / sekala / sovenir"),
+     [re.compile(r"(?i)\b(?:bertarap|sekala|sovenir|mushol?la|gajih)\b")]),
+    # PSB-035: serapan baku ruang publik (Media Luar Ruang 2015, hlm. 22-89)
+    (lambda p: p.startswith("contemporer / boutique"),
+     [re.compile(r"(?i)\b(?:contemporer|boutique|photocopy|photo\s+copy|taxi|mall)\b")]),
+])
+
+# --- Kaidah Latihan Kemahiran Berbahasa (Badan Bahasa 2016, Siklus 33-34: LKB-048..051) ---
+CUSTOM_RULES.extend([
+    # LKB-048: se- + nama geografis huruf kecil tanpa tanda hubung (LKB Soal 16, hlm. 16/76)
+    (lambda p: p.startswith("sekabupaten / seprovinsi"),
+     [re.compile(r"\bse(?:kabupaten|provinsi|kecamatan|jawa|sumatera|kalimantan|sulawesi|papua|indonesia|nusantara)\b")]),
+    # LKB-049: gelar depan tanpa spasi setelah tanda titik (LKB Soal 3, hlm. 12/71)
+    (lambda p: p.startswith("Prof.Ahmad / Dr.Maman"),
+     [re.compile(r"\b(?:Prof|Dr|Ir)\.[A-Z][a-z]+")]),
+    # LKB-050: untuk jangan & berapa pukul (LKB Soal 21 & 31)
+    (lambda p: p.startswith("untuk jangan / berapa pukul"),
+     [re.compile(r"(?i)\b(?:untuk\s+jangan|berapa\s+pukul)\b")]),
+    # LKB-051: mendatangkan lokasi statis alih-alih mendatangi (LKB Soal 34, hlm. 20-21/82)
+    (lambda p: p.startswith("mendatangkan lokasi"),
+     [re.compile(r"(?i)\bmendatangkan\s+(?:lokasi|tempat|gedung|kantor|ruangan|rumah)\b")]),
+])
+
+# --- Kaidah Surat-Menyurat (1991), Cerdas Cergas XI, & MABBIM 2024 (Siklus 35-36: SMD-003..004, BSXI-001..003) ---
+CUSTOM_RULES.extend([
+    # SMD-003: kapitalisasi kata kedua salam surat resmi (Pusat Bahasa 1991, hlm. 17-18)
+    (lambda p: p.startswith("Dengan Hormat / Hormat Saya"),
+     [re.compile(r"\b(?:Dengan\s+Hormat|Hormat\s+Saya|Hormat\s+Kami|Salam\s+Takzim)\b")]),
+    # SMD-004: rumus klise surat kuno (Pusat Bahasa 1991, hlm. 36)
+    (lambda p: p.startswith("Bersama ini kami kabarkan"),
+     [re.compile(r"(?i)\b(?:Bersama|Dengan)\s+ini\s+(?:kami|saya)\s+(?:kabarkan|haturkan|beritahukan)\b"),
+      re.compile(r"(?i)\bDemikian(?:lah)?\s+harap\s+maklum\b")]),
+    # BSXI-001: angka dan satuan ukuran ditulis rapat tanpa spasi (Kelas XI hlm. 261)
+    (lambda p: p.startswith("50cm / 15m"),
+     [re.compile(r"\b\d+(?:[.,]\d+)?(?:cm|mm|km|kg|mg|ml|m|Hz|kHz|MHz|GHz)\b")]),
+    # BSXI-002: katagori, species, karaba (Kelas XI hlm. 260; MABBIM 2024 hlm. 16-17)
+    (lambda p: p.startswith("katagori / species"),
+     [re.compile(r"(?i)\b(?:katagori|species|karaba)\b")]),
+    # BSXI-003: kontaminasi keterangan pengantar + maka (Kelas XI hlm. 12)
+    (lambda p: p.startswith("Dengan alasan inilah maka"),
+     [re.compile(r"(?i)\b(?:Dengan\s+alasan\s+(?:inilah|itulah)|Atas\s+dasar\s+(?:inilah|itulah)|Oleh\s+sebab\s+(?:inilah|itulah))\s+maka\b")]),
+])
+
+# --- Kaidah Tata Naskah Dinas 2025 & Buku Ajar PT (Siklus 37-38: DIN-010, TMS-052, RGM-002, UIN-011) ---
+CUSTOM_RULES.extend([
+    # DIN-010: Maka dengan ini di awal kalimat atau klausa induk (Karenisa dkk. 2025, hlm. 46-47)
+    (lambda p: p.startswith("Maka dengan ini / , maka"),
+     [re.compile(r"(?m)(?:^|[.!?]\s+)Maka\s+dengan\s+ini\b|,\s+maka\s+dengan\s+ini\b")]),
+    # TMS-052: keikut sertaan, legitimate, cendikia, memperngaruhi (TND 2025 hlm. 27, 30; PT)
+    (lambda p: p.startswith("keikut sertaan / legitimate"),
+     [re.compile(r"(?i)\b(?:keikut\s+sertaan|legitimate|cendikia(?:wan)?|memperngaruhi)\b")]),
+    # RGM-002: penyengauan lisan & ketawa di ragam tulis (Halimah dkk. 2020, hlm. 110-111)
+    (lambda p: p.startswith("ngail / ngantuk / nabrak"),
+     [re.compile(r"(?i)\b(?:ngail|ngantuk|nabrak|nulis|nyubit|nyabut|nyari|nyuap|nolak|nanam|ketawa)\b")]),
+    # UIN-011: angka mengawali kalimat alih-alih huruf bilangan (Halimah dkk. 2020, hlm. 61)
+    (lambda p: p.startswith("50 siswa ... / 3 pemenang"),
+     [re.compile(r"(?:^|[.!?]\s+)\d{1,3}\s+(?:siswa|mahasiswa|peserta|orang|responden|karyawan|pegawai|pemenang)\b")]),
+])
+
+# --- Kaidah WP:AISIGNS (Wikipedia:Signs of AI writing) & EYD V Tipografi (AIS-001..008) ---
+CUSTOM_RULES.extend([
+    # AIS-001: analisis berekor partisipial kosong (superficial -ing analyses)
+    (lambda p: p.startswith(", menyoroti pentingnya /"),
+     [re.compile(r"(?i),\s+(?:menyoroti|menggarisbawahi|mencerminkan|memastikan|menegaskan|menunjukkan)\s+(?:pentingnya|peran\s+(?:vital|krusial|penting)|dampak\s+(?:luas|signifikan)|integrasi\s+yang\s+mulus|komitmen\s+(?:terhadap|untuk))")]),
+    # AIS-002: atribusi kabur tanpa rujukan spesifik (vague attributions / weasel words)
+    (lambda p: p.startswith("para ahli berpendapat /"),
+     [re.compile(r"(?i)\b(?:para\s+ahli\s+(?:berpendapat|menilai|mengatakan|sepakat)|banyak\s+(?:pengamat|pakar|ahli)\s+(?:menilai|berpendapat|menyatakan)|laporan\s+industri\s+menunjukkan|beberapa\s+kritikus\s+berargumen)\b")]),
+    # AIS-003: pengantar menggurui khas chatbot (didactic filler)
+    (lambda p: p.startswith("penting untuk dicatat bahwa /"),
+     [re.compile(r"(?i)\b(?:penting\s+untuk\s+(?:dicatat|diingat|dipahami)\s+bahwa|perlu\s+(?:dicatat|diingat|digarisbawahi)\s+bahwa|tak\s+dapat\s+dipungkiri\s+bahwa|tidak\s+dapat\s+dipungkiri\s+bahwa)\b")]),
+    # AIS-004: sisa percakapan & pujian chatbot (chatbot leftovers & sycophantic pleasantries)
+    (lambda p: p.startswith("Tentu, berikut... /"),
+     [re.compile(r"(?im)(?:^\s*(?:tentu(?:,\s*berikut|\s+saja)|pertanyaan\s+yang\s+(?:bagus|hebat|menarik)|anda\s+benar\s+sekali)|semoga\s+(?:membantu|informasi\s+ini\s+bermanfaat)\s*!|berdasarkan\s+pengetahuan\s+terakhir\s+saya)")]),
+    # AIS-005: kopula inflasi signifikansi & promosi (significance inflation / puffery)
+    (lambda p: p.startswith("menjadi bukti nyata atas /"),
+     [re.compile(r"(?i)\b(?:menjadi\s+bukti\s+nyata\s+(?:atas|dari)|berdiri\s+sebagai\s+(?:simbol|monumen|bukti)|menandai\s+tonggak\s+(?:bersejarah|penting)|meninggalkan\s+jejak\s+(?:yang\s+)?(?:abadi|mendalam))\b")]),
+    # AIS-006: paralelisme negatif formulaik (bukan sekadar X, melainkan sebuah Y)
+    (lambda p: p.startswith("bukan sekadar X, melainkan sebuah Y"),
+     [re.compile(r"(?i)\b(?:bukan\s+(?:sekadar|sekedar|hanya\s+sekadar)\s+[^.,;]{3,50},\s*(?:melainkan|tetapi)\s+(?:juga\s+)?(?:sebuah|suatu|merupakan))\b")]),
+    # AIS-007: pembuka/penutup klise tantangan & prospek masa depan
+    (lambda p: p.startswith("Meskipun memiliki banyak kelebihan,"),
+     [re.compile(r"(?i)\b(?:meskipun\s+memiliki\s+(?:banyak\s+|berbagai\s+)?(?:kelebihan|keunggulan|potensi)[^.,;]{0,40},\s*[^.,;]{3,40}\s+menghadapi\s+(?:sejumlah|berbagai)\s+tantangan|prospek\s+masa\s+depan\s+(?:yang\s+)?(?:cerah|menjanjikan))\b")]),
+    # AIS-008: tanda pisah em-dash berspasi khas LLM (melanggar EYD V tanda pisah tanpa spasi)
+    (lambda p: p.startswith(" —  (tanda pisah"),
+     [re.compile(r"\s—\s")]),
+])
+
+# --- Kaidah Pedoman Penyuntingan Naskah Badan Bahasa 2023/2024 (Untoro dkk., PPN-001..004) ---
+CUSTOM_RULES.extend([
+    # PPN-001: tanda tanya dan tanda seru ganda atau berulang (hlm. 64-65)
+    (lambda p: p.startswith("?! / !? / ??? / !!!"),
+     [re.compile(r"(?:\?!|!\?|\?{2,}|!{2,})")]),
+    # PPN-002: kapitalisasi keliru kata kekerabatan berpewatas posesif/demonstrativa (hlm. 60-61)
+    (lambda p: p.startswith("Pamanku / Paman Itu /"),
+     [re.compile(r"(?<=[a-z,]\s)(?:(?:Bapak|Ibu|Kakak|Adik|Paman|Bibi|Kakek|Nenek)(?:ku|mu|nya)|(?:Bapak|Ibu|Kakak|Adik|Paman|Bibi|Kakek|Nenek)\s+(?:Itu|Ini|itu|ini))\b")]),
+    # PPN-003: kapitalisasi keliru kata sandang Si/Sang bukan unsur nama Tuhan (hlm. 62-63)
+    (lambda p: p.startswith("Si [Nama] / Sang [Nama]"),
+     [re.compile(r"(?<=[a-z])\s+(?:Si|Sang)\s+(?!Pencipta\b|Hyang\b|Kuasa\b|Maha\w*\b|Kholik\b|Khaliq\b|Ilahi\b)[A-Z][a-z]+")]),
+    # PPN-004: ungkapan terbata-bata memakai tanda hubung alih-alih elipsis (hlm. 65)
+    (lambda p: p.startswith("Si-si-siapa / A-a-aku"),
+     [re.compile(r"(?i)\b([a-z]{1,3})-\1-\1[a-z]+\b")]),
+])
+
+# --- Kaidah Beberapa Konsep dalam Sintaksis (Arifin, Pusat Bahasa 1996, SNT-001) ---
+CUSTOM_RULES.extend([
+    # SNT-001: preposisi tentang/mengenai/terhadap langsung mendahului klausa bahwa (hlm. 22-37)
+    (lambda p: p.startswith("tentang bahwa / mengenai bahwa"),
+     [re.compile(r"(?i)\b(?:tentang|mengenai|terhadap)\s+bahwa\b")]),
+])
+
+# --- Kaidah Bahan Ajar Pengayaan Bahasa Indonesia (Oktavia, Karenisa dkk., Badan Bahasa 2017, UKB-001..005) ---
+CUSTOM_RULES.extend([
+    # UKB-001: kelewahan kala ganda 'kini sedang' (hlm. 74)
+    (lambda p: p.startswith("kini sedang ("),
+     [re.compile(r"(?i)\bkini\s+sedang\b")]),
+    # UKB-002: verba transitif 'menyarankan agar' tanpa objek langsung (hlm. 73)
+    (lambda p: p.startswith("menyarankan agar ("),
+     [re.compile(r"(?i)\bmenyarankan\s+agar\b")]),
+    # UKB-003: pasangan preposisi tidak idiomatik 'berbeda dari' -> 'berbeda dengan' (hlm. 82)
+    (lambda p: p.startswith("berbeda dari ("),
+     [re.compile(r"(?i)\bberbeda\s+dari\b")]),
+    # UKB-005: konjungsi temporal rangkap 'setelah ..., kemudian' (hlm. 78)
+    (lambda p: p.startswith("setelah ... , kemudian"),
+     [re.compile(r"(?i)\bsetelah\s+[^.,;]{3,35},\s*kemudian\b")]),
+])
+
+# --- Kaidah Modul CPNS Penggunaan Bahasa Indonesia dalam Surat Dinas (Sriyanto, Pusdiklat 2018, DIN-011..013) ---
+CUSTOM_RULES.extend([
+    # DIN-011: Lampiran: - atau pengulangan angka-huruf Lampiran: 5 (lima) lembar (hlm. 53)
+    (lambda p: p.startswith("Lampiran: - / Lampiran:"),
+     [re.compile(r"(?im)^\s*Lampiran\s*:\s*(?:[-–—]\s*$|\d+\s*\([a-z\s]+\)|[a-z]+\s*\(\d+\))")]),
+    # DIN-012: Perihal: pada kepala surat dinas -> Hal: (hlm. 53)
+    (lambda p: p.startswith("Perihal: (kepala surat dinas"),
+     [re.compile(r"(?im)^\s*Perihal\s*:")]),
+    # DIN-013: Nomor surat dinas diakhiri titik atau titik-hubung (hlm. 52-53)
+    (lambda p: p.startswith("Nomor: 3546/F8/C.11/2018."),
+     [re.compile(r"(?im)^\s*(?:Nomor|No\.?)\s*:\s*[A-Za-z0-9./-]+\/\d{4}\.-?\s*$")]),
+])
+
+# --- Kaidah Modul SMA XII Surat Lamaran Pekerjaan (Kemendikbud 2020, SLM-001..002) ---
+CUSTOM_RULES.extend([
+    # SLM-001: fotocopy, transkip, ijasah, pas photo -> fotokopi, transkrip, ijazah, pasfoto
+    (lambda p: p.startswith("fotocopy / transkip"),
+     [re.compile(r"(?i)\b(?:fotocopy|transkip|ijasah|pas\s+photo)\b")]),
+    # SLM-002: singkatan badan hukum CV./UD./PD. diikuti tanda titik (melengkapi SPE-007 untuk PT.)
+    (lambda p: p.startswith("CV. / UD. / PD."),
+     [re.compile(r"\b(?:CV|UD|PD)\.\s+[A-Z]")]),
+])
+
+# --- Kaidah Modul Resensi/Prosedur/Eksplanasi Kelas XI (Kemendikbud 2020, RSN-001) ---
+CUSTOM_RULES.extend([
+    # RSN-001: khromosom, rhetorika, thema, hidrolik, seyogyanya -> kromosom, retorika, tema, hidraulik, seyogianya
+    (lambda p: p.startswith("khromosom / rhetorika"),
+     [re.compile(r"(?i)\b(?:khromosom|rhetorika|thema|hidrolik|seyogyanya)\b")]),
+])
+
+# --- Kaidah Modul Kebahasaan Artikel Opini Kelas XII (Kemendikbud 2020, OPN-002) ---
+CUSTOM_RULES.extend([
+    # OPN-002: Hal ini karena / Hal tersebut karena (kalimat tanpa predikat verba di awal kalimat, hlm. 12)
+    (lambda p: p.startswith("Hal ini karena / Hal tersebut karena"),
+     [re.compile(r"(?i)(?:^|[.!?]\s+)Hal\s+(?:ini|tersebut)\s+karena\b")]),
+])
+
+# --- Kaidah E-Modul Teks Cerita Sejarah Kelas XII (Kemendikbud 2020, SJR-002) ---
+CUSTOM_RULES.extend([
+    # SJR-002: responsip / ksatria -> responsif / kesatria
+    (lambda p: p.startswith("responsip / ksatria"),
+     [re.compile(r"(?i)\b(?:responsip|ksatria)\b")]),
+])

@@ -1,7 +1,7 @@
 ---
 name: humanizer-id
 description: "Use when editing Indonesian prose. Preserve meaning."
-version: 2.4.5
+version: 2.6.0
 author: Hafizh Muzani / Hermes Agent
 license: MIT
 platforms: [linux, macos, windows]
@@ -71,7 +71,7 @@ Tentukan mode kerja sebelum memulai penyuntingan. Bila tidak dinyatakan spesifik
    - Kepatuhan penuh EYD V dan leksikon KBBI; nol pujian tanpa pembuktian data statistik.
    - **Pemisahan Simpulan vs Saran:** Bagian Simpulan wajib menjawab rumusan masalah secara lugas berbasis data hasil pengujian; bagian Saran dikhususkan untuk limitasi teknis dan peluang riset lanjutan—tidak mencampurbaurkan opini pribadi atau harapan umum.
    - **Judul & Abstrak Dwibahasa:** Judul skripsi/makalah dalam bahasa Indonesia dan bahasa Inggris harus selaras makna tanpa distorsi istilah kunci.
-   - **Dukungan Preset Kampus:** Mendukung konvensi khusus 11 perguruan tinggi terkemuka (UI, ITB, UGM, ITS, IPB, UNDIP, UNPAD, UNAIR, UB, Telkom, UDINUS). Bila pengguna menyebut kampusnya, aktifkan kaidah spesifik dari `data/pedoman-kampus.json` dan panduan `references/panduan-preset-kampus.md` (misal: IPB sub-bab tanpa titik akhir, UGM/UI format `Persamaan (nomor)`).
+   - **Dukungan Preset Kampus:** Mendukung konvensi khusus 18 preset (16 perguruan tinggi: UI, ITB, UGM, ITS, IPB, UNDIP, UNPAD, UNAIR, UB, Telkom, UDINUS, UNS, UNNES, UPI, UNHAS, UNAND + 2 jurnal nasional: `jurnal-dikbud`, `jurnal-jipp`). Bila pengguna menyebut kampusnya, aktifkan kaidah spesifik dari `data/pedoman-kampus.json` dan panduan `references/panduan-preset-kampus.md` (misal: IPB sub-bab tanpa titik akhir, UGM/UI format `Persamaan (nomor)`).
 2. **Mode Esai & Opini Populer (Artikel, Kolom, Blog):**
    - Sudut pandang penulis (*saya* atau *kami*) dipertahankan.
    - Ritme kalimat dinamis dan variatif; analogi konkret diperbolehkan asal tidak klise.
@@ -117,15 +117,31 @@ Bersihkan struktur bahasa Inggris yang dialihbahasakan secara harfiah:
 
 ## 4. Rute Sub-Kaidah (Deep-Dive On-Demand)
 
-Kaidah editorial lanjutan (sebelumnya satu seksi monolitik) kini terbagi ke lima berkas sub-skill di folder `skills/`. Muat HANYA rute yang relevan dengan naskah agar hemat konteks. Aturan integritas ilmiah pada dokumen ini tetap mengikat penuh dan TIDAK terduplikasi di sub-skill. Satu naskah boleh menyentuh beberapa strata sekaligus - muat semua berkas yang relevan.
+Kaidah editorial lanjutan terbagi ke **empat belas berkas sub-skill** di folder `skills/` (**lima strata kebahasaan** + **sembilan domain spesifik**). Muat HANYA rute yang relevan dengan naskah agar hemat konteks. Aturan integritas ilmiah pada dokumen ini tetap mengikat penuh dan TIDAK terduplikasi di sub-skill. Satu naskah boleh menyentuh beberapa strata dan satu domain sekaligus - muat semua berkas yang relevan.
+
+### Rute Strata Kebahasaan
 
 | Strata | Berkas | Cakupan |
 |---|---|---|
-| Ejaan, morfologi & bentuk baku | `skills/humanizer-id-ejaan-morfologi/SKILL.md` | EYD V, PUEBI, peluluhan fonem, gabungan kata, bentuk terikat, kapitalisasi nama jenis (17 blok kaidah) |
-| Sintaksis & kalimat efektif | `skills/humanizer-id-sintaksis/SKILL.md` | Kesejajaran predikat, konjungsi korelatif, kalimat efektif, morfofonemik verba, klitika (21 blok kaidah) |
-| Diksi, pleonasme & istilah | `skills/humanizer-id-diksi-istilah/SKILL.md` | Pilihan kata, peristilahan PUPI, padanan lintas bidang, salah kaprah, diksi preskriptif (13 blok kaidah) |
-| Wacana & retorika | `skills/humanizer-id-wacana-retorika/SKILL.md` | Kohesi-koherensi paragraf, sitasi terajut, hedging epistemik, monotoni pembuka, ragam opini (18 blok kaidah) |
-| Naskah resmi & metadata jurnal | `skills/humanizer-id-naskah-resmi/SKILL.md` | Bahasa pewara, surat dinas, penerbitan buku BRIN, proporsi IMRaD, penyajian data visual (6 blok kaidah) |
+| Ejaan, morfologi & bentuk baku | `skills/humanizer-id-ejaan-morfologi/SKILL.md` | EYD V lengkap, PUEBI, peluluhan fonem, gabungan kata, bentuk terikat, unsur serapan (30 blok kaidah) |
+| Sintaksis & kalimat efektif | `skills/humanizer-id-sintaksis/SKILL.md` | Kesejajaran predikat, konjungsi korelatif, kalimat efektif, kalimat partisipial, klitika (30 blok kaidah) |
+| Diksi, pleonasme & istilah | `skills/humanizer-id-diksi-istilah/SKILL.md` | Pilihan kata, peristilahan PUPI, padanan lintas bidang, salah kaprah, diksi preskriptif (20 blok kaidah) |
+| Wacana & retorika | `skills/humanizer-id-wacana-retorika/SKILL.md` | Kohesi-koherensi paragraf, sitasi terajut, hedging epistemik, tanda tulisan AI (`WP:AISIGNS`), ragam opini (19 blok kaidah) |
+| Naskah resmi & metadata jurnal | `skills/humanizer-id-naskah-resmi/SKILL.md` | Bahasa pewara, surat dinas, penerbitan buku BRIN, bagian pelengkap buku, proporsi IMRaD, penyajian data visual (7 blok kaidah) |
+
+### Rute Domain Spesifik
+
+| Domain | Berkas | Cakupan |
+|---|---|---|
+| Skripsi, tesis & preset kampus | `skills/humanizer-id-skripsi-kampus/SKILL.md` | Peta 18 preset kampus, penyakit khas draf skripsi, pemisahan Simpulan vs Saran (3 blok kaidah) |
+| Bisnis, korporat & proposal | `skills/humanizer-id-bisnis-korporat/SKILL.md` | Prinsip KISS, surat instruksi 5W1H, siaran pers piramida terbalik, padanan bisnis (4 blok kaidah) |
+| Jurnalistik, berita & opini | `skills/humanizer-id-jurnalistik-media/SKILL.md` | 7 sifat bahasa pers, ekonomi kata Tempo, batas 17-20 kata/kalimat, artikel opini (4 blok kaidah) |
+| Hukum, regulasi & klaim produk | `skills/humanizer-id-hukum-regulasi/SKILL.md` | Batas zona terlarang kontrak/pasal, anti-multimakna, pasif normatif, klaim realistis (3 blok kaidah) |
+| Surat dinas, birokrasi & pewara | `skills/humanizer-id-surat-dinas/SKILL.md` | Tata Naskah Dinas 2025, alamat `Yth.`, salam/penutup resmi, pasif diri, `NIP`/`a.n.`, frasa pewara bernalar (3 blok kaidah) |
+| Dokumentasi teknis, TI & rekayasa | `skills/humanizer-id-teknis-it/SKILL.md` | Zona terlarang kode/satuan EYD V, 68 istilah PASTI TI, safeguard serapan baku, prosedur & paper teknik (4 blok kaidah) |
+| Terjemahan, lokalisasi & istilah | `skills/humanizer-id-terjemahan-lokalisasi/SKILL.md` | Eliminasi kalke `KLK-*`, urutan padanan PUPI (`TMS-048`), lokalisasi UI/UX & safeguard (4 blok kaidah) |
+| Bahan ajar, modul, KTI guru & BIPA | `skills/humanizer-id-pendidikan-ajar/SKILL.md` | Bahasa instruksional LKPD/modul, ejaan soal & satuan (`BSXI-001`, `UIN-011`), KTI/PTK & penjenjangan BIPA (4 blok kaidah) |
+| Esai populer, blog & konten digital | `skills/humanizer-id-esai-konten-digital/SKILL.md` | Anti-klise blog/LinkedIn AI, suara penulis & ritme, batas ragam semi-formal, salindia & copy web (4 blok kaidah) |
 
 Catatan provenance: log lengkap sesi integrasi kaidah (BW-BZ) pindah ke `references/log-integrasi-kaidah.md` - arsip asal-usul aturan, bukan aturan operasional.
 
@@ -142,29 +158,25 @@ Catatan provenance: log lengkap sesi integrasi kaidah (BW-BZ) pindah ke `referen
 
 ---
 
-## 6. Protokol Format Luaran Tunggal
+## 6. Protokol Format Luaran (Default: Mode Hemat Ekstrem / Patch-Only)
 
-Seluruh hasil penyuntingan wajib disajikan dalam struktur tunggal berikut tanpa pengecualian:
+**Default wajib adalah `Patch-Only` (Mode Hemat Ekstrem)** agar hemat token dan langsung pada bagian penting, kecuali pengguna secara eksplisit meminta format lain (`Clean-Only` atau `Lengkap`).
 
-### 1. Informasi Mode Kerja
-Nyatakan mode editorial yang digunakan: `[Mode: Akademik Ketat / Esai / Bisnis / Koreksi Minimal]`.
+### Format Default — `Patch-Only` (Hemat Ekstrem)
+Jangan mengulang kalimat atau paragraf yang sudah bersih. Keluarkan hanya 3–4 komponen ringkas berikut:
+1. **Baris Mode & Ringkasan (1 baris):**
+   `[Mode: Akademik Ketat | Format: Patch-Only | Sunting: Y/X kalimat]`
+2. **Daftar Selisih Ringkas (hanya kalimat/klausa yang diubah):**
+   - `L12: "Sistem melakukan implementasi terhadap cache database." -> "Sistem mengimplementasikan tembolok basis data." (VRB-001, GLOS-TEK)`
+   - `L18: "Data ini menghormati batas memori." -> "Data ini berada dalam rentang kapasitas memori." (KLK-001)`
+   *(Jika ada kalimat yang dihapus/digabung, sebutkan singkat alasannya di baris yang sama.)*
+3. **Poin Konfirmasi Penulis (hanya jika ada):** Tulis 1 baris per klaim ambigu/tanpa rujukan. **Lewati bagian ini sepenuhnya** jika tidak ada yang perlu dikonfirmasi.
+4. **Delivery Gate (1 baris):**
+   `GATE: PASS [angka=utuh, fabrikasi=0, modalitas=utuh, sitasi=utuh]`
 
-### 2. Naskah Hasil Suntingan
-Teks lengkap hasil revisi yang bersih, mengalir, dan siap digunakan.
-
-### 3. Tabel Selisih Beranotasi (*Annotated Diff Table*)
-Tabel wajib yang memetakan kalimat yang mengalami perbaikan beserta alasan kaidahnya:
-
-| Kalimat Asli | Kalimat Revisi | Alasan (Kaidah & ID Aturan) |
-|---|---|---|
-| Sistem melakukan implementasi terhadap cache database. | Sistem mengimplementasikan tembolok basis data. | Pemangkasan verba ringan (VRB-001) & glosarium teknis baku (GLOS-TEK). |
-| Data ini menghormati batas memori. | Data ini berada dalam rentang kapasitas memori. | Eliminasi kalke terjemahan mesin (KLK-001). |
-| Menurut Wijaya (2022), latensi menurun sebesar 12%. | Penurunan latensi sebesar 12% tercatat pada kondisi beban penuh (Wijaya, 2022). | Perajutan sitasi berbasis gagasan & pelestarian angka eksak. |
-
-*(Kalimat yang tidak diubah tidak perlu dimasukkan ke dalam tabel; cantumkan ringkasan: "Total: X kalimat diperiksa, Y kalimat disunting, Z kalimat dipertahankan utuh".)*
-
-### 4. Poin Konfirmasi Penulis (Bila Ada)
-Catat bagian ambigu, klaim tanpa rujukan, atau data yang membutuhkan klarifikasi dari penulis asli tanpa direkayasa.
+### Format Opsional (Hanya Jika Diminta Pengguna)
+- **`Clean-Only`** *(jika pengguna meminta "naskah bersih saja" / "clean-only")*: Baris mode + Naskah lengkap hasil revisi + `GATE: PASS [...]` (tanpa tabel diff).
+- **`Lengkap`** *(jika pengguna meminta "mode lengkap" / "lengkap dengan tabel diff")*: (1) Informasi Mode Kerja, (2) Naskah Hasil Suntingan lengkap, (3) Tabel Selisih Beranotasi (`Kalimat Asli | Kalimat Revisi | Alasan & ID Aturan` + ringkasan `Total: X kalimat diperiksa, Y disunting, Z dipertahankan utuh`), (4) Poin Konfirmasi Penulis (bila ada), dan (5) Delivery Gate 6 butir.
 
 ---
 
@@ -172,9 +184,9 @@ Catat bagian ambigu, klaim tanpa rujukan, atau data yang membutuhkan klarifikasi
 
 Dipicu saat pengguna meminta audit naskah yang **sudah jadi** (bukan menyunting langsung). Kontraknya: laporan dulu, persetujuan nomor, baru eksekusi.
 
-1. **Langkah 1 — Jalankan audit deterministik:** `python scripts/audit.py <naskah> --report` menghasilkan `humanizer/audit-NNN-YYYY-MM-DD.md` dengan temuan bernomor urut naik (NNN lanjut dari laporan sebelumnya, tidak pernah ditimpa). Setiap temuan diberi prioritas: **HIGH** (kalke/verba ringan/klise AI - cacat makna/kalimat), **MEDIUM** (istilah asing tak baku/glosarium), **LOW** (gaya/domain/kampus).
-2. **Langkah 2 — Serahkan laporan, jangan sentuh naskah:** Tampilkan nomor + kutipan + saran. Mode AFTER melarang perubahan apa pun sampai pengguna menyebutkan nomor yang disetujui. Nomor yang tidak disebut dibiarkan apa adanya.
-3. **Langkah 3 — Eksekusi nomor yang disetujui saja:** Perbaiki hanya temuan yang dirujuk pengguna. Untuk setiap perbaikan, tetap patuhi Aturan Integritas Ilmiah (angka/sitasi utuh) dan susun Diff Table.
+1. **Langkah 1 — Jalankan audit deterministik:** `python scripts/audit.py <naskah> --report` menghasilkan `humanizer/audit-NNN-YYYY-MM-DD.md` dengan temuan bernomor urut naik (NNN lanjut dari laporan sebelumnya, tidak pernah ditimpa). Untuk pratinjau hemat token di terminal/konteks agen, gunakan `--compact --only high,medium --top 15` atau `--extract`. Setiap temuan diberi prioritas: **HIGH** (kalke/verba ringan/klise AI - cacat makna/kalimat), **MEDIUM** (istilah asing tak baku/glosarium), **LOW** (gaya/domain/kampus).
+2. **Langkah 2 — Serahkan laporan, jangan sentuh naskah:** Tampilkan nomor + kutipan + saran secara ringkas (1 baris per nomor). Mode AFTER melarang perubahan apa pun sampai pengguna menyebutkan nomor yang disetujui. Nomor yang tidak disebut dibiarkan apa adanya.
+3. **Langkah 3 — Eksekusi nomor yang disetujui saja:** Perbaiki hanya temuan yang dirujuk pengguna. Untuk setiap perbaikan, tetap patuhi Aturan Integritas Ilmiah (angka/sitasi utuh) dan keluarkan dalam format `Patch-Only` (atau `Lengkap` jika diminta).
 4. **Langkah 4 — Laporan susulan:** Tambahkan seksi "Hasil Perbaikan" ke laporan audit yang sama (nomor, sebelum -> sesudah, status). Jalankan Delivery Gate pada hasil akhir.
 
 Penilaian editorial non-deterministik (kalimat efektif, kohesi, retorika) tidak dihasilkan `--report`; kerjakan manual hanya bila pengguna meminta, dengan format temuan bernomor yang sama dan prioritas yang jelas.
@@ -183,22 +195,24 @@ Penilaian editorial non-deterministik (kalimat efektif, kohesi, retorika) tidak 
 
 ## Delivery Gate (Wajib - PASS/FAIL)
 
-Jalankan gate ini SEBELUM menyerahkan hasil suntingan. Sertakan laporan PASS/FAIL bersama hasil: satu baris per butir, dan setiap `PASS` didukung bukti konkret. Jika ada butir `FAIL`, jangan serahkan: perbaiki dulu, lalu jalankan ulang gate. Laporan yang memuat FAIL tidak boleh dikirim.
+Jalankan ke-6 pemeriksaan berikut **secara internal** SEBELUM menyerahkan hasil suntingan. Jika ada butir `FAIL`, jangan serahkan: perbaiki dulu, lalu jalankan ulang gate. Laporan yang memuat `FAIL` tidak boleh dikirim.
 
-1. **Integritas angka & data** - setiap bilangan, persen, p-value, satuan, dan persamaan persis sama dengan naskah asli. *(PASS: tabel diff menunjukkan nol angka berubah.)*
-2. **Nol fabrikasi** - tidak ada metode, algoritma, parameter, atau sitasi baru yang ditambahkan. *(PASS: setiap sitasi di hasil ada di naskah asli.)*
-3. **Derajat modalitas terjaga** - harapan tidak diubah menjadi kepastian, dan sebaliknya. *(PASS: tidak ada "diharapkan" menjadi "terbukti" tanpa bukti.)*
-4. **Sitasi utuh** - semua rujukan asli dipertahankan; format mengikuti preset kampus bila relevan. *(PASS: jumlah sitasi hasil = jumlah sitasi asli.)*
-5. **Nol perangkuman isi** - kedalaman paragraf asli terjaga; kalimat yang dihapus (bila ada) terdaftar beserta alasannya. *(PASS: tabel diff mencakup seluruh kalimat yang diubah/dibuang.)*
-6. **Format luaran lengkap** - mode kerja, naskah hasil, tabel diff beranotasi, dan poin konfirmasi (bila ada) semuanya hadir. *(PASS: keempat bagian terisi.)*
+1. **Integritas angka & data** - setiap bilangan, persen, p-value, satuan, dan persamaan persis sama dengan naskah asli.
+2. **Nol fabrikasi** - tidak ada metode, algoritma, parameter, atau sitasi baru yang ditambahkan.
+3. **Derajat modalitas terjaga** - harapan tidak diubah menjadi kepastian, dan sebaliknya.
+4. **Sitasi utuh** - semua rujukan asli dipertahankan; format mengikuti preset kampus bila relevan.
+5. **Nol perangkuman isi** - kedalaman paragraf asli terjaga; kalimat yang dihapus (bila ada) terdaftar beserta alasannya.
+6. **Format luaran sesuai mode** - default `Patch-Only` (atau `Clean-Only` / `Lengkap` jika diminta pengguna).
 
-Gate ini tidak dapat didelegasikan atau digantikan ringkasan alur kerja lain. Hasil yang diserahkan tanpa laporan PASS/FAIL = belum selesai.
+**Cara pelaporan gate:**
+- Pada mode default `Patch-Only` dan `Clean-Only`: cukup laporkan dalam **1 baris ringkas**: `GATE: PASS [angka=utuh, fabrikasi=0, modalitas=utuh, sitasi=utuh]`.
+- Pada mode `Lengkap`: laporkan 1 baris per butir (6 baris) dengan bukti konkret untuk setiap `PASS`.
 
 ---
 
-## Checklist Editorial (Pelengkap Gate)
+## Checklist Editorial (Pemeriksaan Internal)
 
-Jalankan bersamaan dengan Delivery Gate. Centang setiap butir sebelum menyerahkan:
+Verifikasi seluruh butir ini sebelum menyerahkan hasil (**jangan cetak daftar centang ini ke keluaran pengguna**, cukup pastikan terpenuhi):
 
 - [ ] Verba ringan dipangkas ke verba aktif/pasif aslinya (*melakukan pengukuran* -> **mengukur**).
 - [ ] Kalke terjemahan mesin dibersihkan (*in order to* -> **untuk** / **guna**).
@@ -209,9 +223,7 @@ Jalankan bersamaan dengan Delivery Gate. Centang setiap butir sebelum menyerahka
 - [ ] Kopula *merupakan* dipertahankan pada definisi esensial.
 - [ ] EYD V dan leksikon KBBI dipatuhi; bentuk nonbaku (KTSP) diperbaiki.
 - [ ] Diksi selaras glosarium lintas bidang bila naskah lintas profesi.
-- [ ] Tabel diff beranotasi: setiap baris memuat alasan + ID aturan.
-- [ ] Ringkasan total dicantumkan (X diperiksa, Y disunting, Z dipertahankan).
-- [ ] Poin konfirmasi penulis ditulis untuk klaim tanpa rujukan/ambigu - tidak direkayasa.
+- [ ] Setiap perubahan memuat ID aturan/alasan singkat; klaim ambigu tanpa rujukan dicatat di Poin Konfirmasi.
 
 ---
 
@@ -221,17 +233,26 @@ Repositori [apissaj/humanizer-id](https://github.com/apissaj/humanizer-id) menye
 
 ### 1. Dataset Terstruktur (`data/`)
 - **`data/kalke-indonesia.json`**: Dataset leksikon terbuka (terus bertambah; baca berkas untuk jumlah mutakhir aktif) memetakan kalke terjemahan mesin, verba ringan, retorika klise AI, tata bilangan TBBBI, dan kaidah morfologi peluluhan KTSP lengkap dengan sitasi buku/halaman.
-- **`data/glosarium-lintas-bidang.json`**: Glosarium 50+ padanan istilah resmi lintas 4 bidang profesi (Teknologi, Hukum, Jurnalistik, Bisnis) bersumber dari **PASTI Kemendikdasmen RI** (172.931 istilah, 59 ranah).
-- **`data/pedoman-kampus.json`**: Basis data konfigurasi format skripsi & tugas akhir untuk 11 perguruan tinggi terkemuka (UI, ITB, UGM, ITS, IPB, UNDIP, UNPAD, UNAIR, UB, Telkom, UDINUS).
+- **`data/glosarium-lintas-bidang.json`**: Glosarium 214 padanan istilah resmi lintas 5 bidang profesi (Teknologi, Bisnis, Linguistik, Jurnalistik, Hukum) bersumber dari **PASTI Kemendikdasmen RI** (172.931 istilah, 59 ranah) dan buku rujukan resmi.
+- **`data/pedoman-kampus.json`**: Basis data konfigurasi format skripsi & tugas akhir untuk 18 preset (16 perguruan tinggi + 2 jurnal nasional).
 
 ### 2. Perkakas Pemindai Mandiri (`scripts/`)
 - **`scripts/audit.py`**: Skrip CLI auditor berbasis 100% pustaka standar Python (tanpa dependensi luar/zero pip) yang memuat seluruh dataset leksikon, glosarium, dan aturan kampus secara real-time:
   ```bash
-  # Uji coba demo multi-bidang
-  python scripts/audit.py --demo
+  # Uji coba demo ringkas (hemat token)
+  python scripts/audit.py --demo --compact
 
-  # Pindai naskah skripsi umum
-  python scripts/audit.py path/ke/naskah.md
+  # Pindai naskah mode hemat token (1 baris/temuan, prioritas HIGH & MEDIUM, maks 15 teratas)
+  python scripts/audit.py path/ke/naskah.md --compact --only high,medium --top 15
+
+  # Ekstrak hanya baris yang bermasalah (abaikan paragraf bersih)
+  python scripts/audit.py path/ke/naskah.md --extract
+
+  # Autofix dan tampilkan hanya selisih perubahannya
+  python scripts/audit.py path/ke/naskah.md --fix --diff
+
+  # Audit naskah Word (.docx) / LaTeX (.tex) dengan cek sitasi & skor kesiapan akademik
+  python scripts/audit.py path/ke/skripsi.docx --cek-sitasi --score --compact
 
   # Pindai naskah dengan kepatuhan format kampus tertentu (misal: IPB, UGM, UDINUS)
   python scripts/audit.py path/ke/naskah.md --kampus ipb
@@ -240,7 +261,7 @@ Repositori [apissaj/humanizer-id](https://github.com/apissaj/humanizer-id) menye
 ### 3. Dokumentasi Rujukan & Ekstrak Buku Asli (`references/`)
 - **`references/ekstrak-buku-teks-kemdikbud.md`**: Intisari kaidah dan kunci jawaban resmi dari Buku Siswa Kelas XI (ISBN 978-634-00-0958-3) dan Kelas XII (2024).
 - **`references/buku-ajar-bahasa-indonesia-perguruan-tinggi.md`**: Enam syarat kalimat efektif akademik dari buku ajar UIN Syarif Hidayatullah Jakarta (Suyatno dkk., hlm. 100–107).
-- **`references/panduan-preset-kampus.md`**: Panduan detail penulisan tugas akhir untuk 11 perguruan tinggi Indonesia.
+- **`references/panduan-preset-kampus.md`**: Panduan detail penulisan tugas akhir untuk 16 perguruan tinggi dan 2 jurnal nasional Indonesia.
 - **`references/pedoman-kebahasaan-resmi.md`**: Rangkuman kaidah tata bahasa baku EYD V dan TBBBI Edisi IV.
 - **`references/panduan-gaya-lintas-kalangan.md`**: Karakteristik register 5 domain profesional.
 - **`references/puebi-*.md`**: Empat dokumen resmi PUEBI (kata depan, partikel pun, gabungan kata konfiks, bentuk ulang).

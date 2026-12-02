@@ -2,6 +2,8 @@
 
 Berlaku lintas proyek pada OMP default-profile pengguna ini. Pengguna menyetujui arah **CLI-first hybrid** setelah inspeksi sumber dan smoke PoP. Konfigurasi host lain, model, approval mode, memory, dan registrasi MCP existing tetap dipertahankan. Pemasangan ini tidak menyediakan semua aplikasi dalam katalog CLI-Anything.
 
+**Cutover 17 November 2026:** path runtime/pin pada dokumen ini adalah snapshot pemasangan awal. Sebelum menjalankan komponen yang diperbarui, gunakan `../environment-apply-20261117/USAGE.md` beserta result per target sebagai route aktif; batas izin dan CLI-first hybrid di bawah tetap berlaku.
+
 ## Routing 13 tambahan
 
 Pilih berdasarkan intent/tahap dan baca entrypoint skill original. Tidak ada flag manual buatan lokal; hormati explicit-only incumbent dan izin operasi. Skill pelengkap bukan planner/desainer/reviewer kedua.
