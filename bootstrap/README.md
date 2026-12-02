@@ -1,7 +1,7 @@
 # bootstrap/components.json
 
 Declarative list of everything the environment needs. `scripts/restore.mjs` reads it; any agent can too.
-Facts come only from the source host's evidence (`ecosystem/ACTIVE.md`, `measurements/**/apply/*.json`, `mcp.json`).
+Facts come only from the source host's evidence (`ecosystem/ACTIVE.md`, `measurements/**/apply/*.json`, `mcp.json`). `evidence` paths are provenance on the source host (not published here since 80ffea8; see commit 5507f09); `restore.mjs` never reads them: pins, URLs and sha256 live in this file.
 
 Top level: `telemetry.userEnv` (User env vars to set), `userPath` (entries appended to the User PATH once),
 `verifyPath` (extra PATH dirs used while verifying), `components[]` (array order = install order).
