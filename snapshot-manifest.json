@@ -1462,15 +1462,15 @@
     },
     {
       "path": "home/.omp/agent/config.yml",
-      "bytes": 3395,
-      "sha256": "df71f1d15efd3e0a14cefcdbf1f1636f3dc17e1f815e819a98941217352eae8f",
-      "sourceSha256": "df71f1d15efd3e0a14cefcdbf1f1636f3dc17e1f815e819a98941217352eae8f"
+      "bytes": 3393,
+      "sha256": "2f840d6ae61071494a62f7df0873169e9d46001ae5da7c0c2175e067de7ad2ef",
+      "sourceSha256": "2f840d6ae61071494a62f7df0873169e9d46001ae5da7c0c2175e067de7ad2ef"
     },
     {
       "path": "home/.omp/agent/ecosystem/ACTIVE.md",
-      "bytes": 5237,
-      "sha256": "634dc68672507aebd6005f2f0c32c15eaa6e8671e631cacb4d9a0c1d27872284",
-      "sourceSha256": "634dc68672507aebd6005f2f0c32c15eaa6e8671e631cacb4d9a0c1d27872284"
+      "bytes": 6073,
+      "sha256": "8c7d0243b3c025e418a75c5b03c8283bcaca7eb750e7cc0168257a431545597a",
+      "sourceSha256": "8c7d0243b3c025e418a75c5b03c8283bcaca7eb750e7cc0168257a431545597a"
     },
     {
       "path": "home/.omp/agent/ecosystem/AGENCY-AGENTS-PROPOSAL.md",
@@ -1504,9 +1504,9 @@
     },
     {
       "path": "home/.omp/agent/ecosystem/SKILL-ROUTING.md",
-      "bytes": 45700,
-      "sha256": "f609d9e6a7030c8dd2726eaccb5be573813a3c69004706f2f07b2795cd998214",
-      "sourceSha256": "42676655d15888c611e845f4e75e23bb55148f570fca4ebac81c60d5b5635669"
+      "bytes": 47254,
+      "sha256": "4721e01461ac0a12551e1ea23a77911c2008144e9ff428733c18182512a246a0",
+      "sourceSha256": "e2d7700de501fbfc95de1e2a1dfb716ed0ea1a60f69985d271815b74344dd195"
     },
     {
       "path": "home/.omp/agent/ecosystem/WAVE1.md",
@@ -3100,9 +3100,9 @@
     },
     {
       "path": "home/.omp/agent/ecosystem/measurements/post-update-baseline.json",
-      "bytes": 6699,
-      "sha256": "e6ea0cd2b421f2baaf9d76082fb92d44053e440df1c27d93710156ab7ebe88f3",
-      "sourceSha256": "e6ea0cd2b421f2baaf9d76082fb92d44053e440df1c27d93710156ab7ebe88f3"
+      "bytes": 7249,
+      "sha256": "e2fa0270ece60fc286fff9434a430e70eecc3517e3de53aba91356c4e903da36",
+      "sourceSha256": "e2fa0270ece60fc286fff9434a430e70eecc3517e3de53aba91356c4e903da36"
     },
     {
       "path": "home/.omp/agent/ecosystem/runtime/behavior-smoke.mjs",
@@ -55036,9 +55036,9 @@
     },
     {
       "path": "home/.omp/agent/extensions/orca-agent-status.ts",
-      "bytes": 42898,
-      "sha256": "46767112e52ee85e1186da21b2d820f246ae7a08fa1d01dc4a0c064bc5aa3ed6",
-      "sourceSha256": "46767112e52ee85e1186da21b2d820f246ae7a08fa1d01dc4a0c064bc5aa3ed6"
+      "bytes": 59396,
+      "sha256": "74bcc25b25a7ab494677451c85ed7444e0f09c42d9e5801fccfb1174504aa77a",
+      "sourceSha256": "74bcc25b25a7ab494677451c85ed7444e0f09c42d9e5801fccfb1174504aa77a"
     },
     {
       "path": "home/.omp/agent/extensions/orca-prefill.ts",
@@ -55087,6 +55087,84 @@
       "bytes": 468,
       "sha256": "3128cc67816b16fb7799a6a5e75fb0afec345e036332211c4b9c8f630cb96bfc",
       "sourceSha256": "3128cc67816b16fb7799a6a5e75fb0afec345e036332211c4b9c8f630cb96bfc"
+    },
+    {
+      "path": "home/.omp/agent/skills/aeon/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/aeon/SKILL.md",
+      "bytes": 15320,
+      "sha256": "0dfa1c02da8b84ecf603a482cf44d491f2bdae26ef29d3b7cd9d53850bb5f315",
+      "sourceSha256": "0dfa1c02da8b84ecf603a482cf44d491f2bdae26ef29d3b7cd9d53850bb5f315"
+    },
+    {
+      "path": "home/.omp/agent/skills/aeon/references/anomaly_detection.md",
+      "bytes": 5956,
+      "sha256": "4a61b249b889bff44ce2331486abeceda8a3d69624ffa65db55c503881eacf02",
+      "sourceSha256": "4a61b249b889bff44ce2331486abeceda8a3d69624ffa65db55c503881eacf02"
+    },
+    {
+      "path": "home/.omp/agent/skills/aeon/references/classification.md",
+      "bytes": 5729,
+      "sha256": "8ba30be91d0575163e5ed2c13cc6dce99d263e4254cc5c2d38777ba452ea50e3",
+      "sourceSha256": "8ba30be91d0575163e5ed2c13cc6dce99d263e4254cc5c2d38777ba452ea50e3"
+    },
+    {
+      "path": "home/.omp/agent/skills/aeon/references/clustering.md",
+      "bytes": 4580,
+      "sha256": "189ca55ecb5b093ab0421f7536a3c40721b451d778251c42e6ce9a63f88da94c",
+      "sourceSha256": "189ca55ecb5b093ab0421f7536a3c40721b451d778251c42e6ce9a63f88da94c"
+    },
+    {
+      "path": "home/.omp/agent/skills/aeon/references/datasets_benchmarking.md",
+      "bytes": 10002,
+      "sha256": "66ae0ae215e11c62300f6aa9fc5cc16cc2700b83960d5f92f9ecb5a964e336f9",
+      "sourceSha256": "66ae0ae215e11c62300f6aa9fc5cc16cc2700b83960d5f92f9ecb5a964e336f9"
+    },
+    {
+      "path": "home/.omp/agent/skills/aeon/references/distances.md",
+      "bytes": 7258,
+      "sha256": "b1ee4f552b65b9721513eb0b29af5d97f063f96737eb14d18ab55a2ef07d318f",
+      "sourceSha256": "b1ee4f552b65b9721513eb0b29af5d97f063f96737eb14d18ab55a2ef07d318f"
+    },
+    {
+      "path": "home/.omp/agent/skills/aeon/references/forecasting.md",
+      "bytes": 4615,
+      "sha256": "33bae56289d6af20769dfbde58b4fb43ca175ee25682f09038c70828338ffff2",
+      "sourceSha256": "33bae56289d6af20769dfbde58b4fb43ca175ee25682f09038c70828338ffff2"
+    },
+    {
+      "path": "home/.omp/agent/skills/aeon/references/networks.md",
+      "bytes": 9426,
+      "sha256": "1024a85c8dc90731ab44cc3346ffc72c79b41f9d9aa0196ac19b9e6de4985805",
+      "sourceSha256": "1024a85c8dc90731ab44cc3346ffc72c79b41f9d9aa0196ac19b9e6de4985805"
+    },
+    {
+      "path": "home/.omp/agent/skills/aeon/references/regression.md",
+      "bytes": 4162,
+      "sha256": "5b84e1d374bd7e51f705b92a49ff6b56c967cee148281604761a1581b7301ebf",
+      "sourceSha256": "5b84e1d374bd7e51f705b92a49ff6b56c967cee148281604761a1581b7301ebf"
+    },
+    {
+      "path": "home/.omp/agent/skills/aeon/references/segmentation.md",
+      "bytes": 6589,
+      "sha256": "8c3577188a89bc33c7b7ec5714e3630847826cdcce62f3c00c48c9c947b45b64",
+      "sourceSha256": "8c3577188a89bc33c7b7ec5714e3630847826cdcce62f3c00c48c9c947b45b64"
+    },
+    {
+      "path": "home/.omp/agent/skills/aeon/references/similarity_search.md",
+      "bytes": 4990,
+      "sha256": "297cb8022d381511888db38bfc1d931ce41d2b606e0fc2e34f10b39c73446f30",
+      "sourceSha256": "297cb8022d381511888db38bfc1d931ce41d2b606e0fc2e34f10b39c73446f30"
+    },
+    {
+      "path": "home/.omp/agent/skills/aeon/references/transformations.md",
+      "bytes": 8683,
+      "sha256": "de39470cc17df1293bbc2772013261ca1ff28fd780176f77114760488f933c54",
+      "sourceSha256": "de39470cc17df1293bbc2772013261ca1ff28fd780176f77114760488f933c54"
     },
     {
       "path": "home/.omp/agent/skills/agency-accessibility-auditor/LICENSE",
@@ -57573,6 +57651,18 @@
       "sourceSha256": "edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f"
     },
     {
+      "path": "home/.omp/agent/skills/computer-vision-opencv/LICENSE.upstream",
+      "bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+      "sourceSha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "path": "home/.omp/agent/skills/computer-vision-opencv/SKILL.md",
+      "bytes": 4243,
+      "sha256": "0ad12934c1a180e89c5a514cc6ad9bebf474c885d9ae7ada161b46b6a635ba1d",
+      "sourceSha256": "0ad12934c1a180e89c5a514cc6ad9bebf474c885d9ae7ada161b46b6a635ba1d"
+    },
+    {
       "path": "home/.omp/agent/skills/constraint-driven-development/LICENSE",
       "bytes": 1068,
       "sha256": "6f202f8bd568cd730dbb2b0d1f8e243bc74c2fa1f64dbce9b2c7ea08bd5c9fd7",
@@ -57709,6 +57799,60 @@
       "bytes": 14758,
       "sha256": "b3d9d92d667c13d7ffbf2212d60499de9440f842f5862ffb1205f7f014104424",
       "sourceSha256": "b3d9d92d667c13d7ffbf2212d60499de9440f842f5862ffb1205f7f014104424"
+    },
+    {
+      "path": "home/.omp/agent/skills/dask/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/dask/SKILL.md",
+      "bytes": 17976,
+      "sha256": "86940a57e57bb03ee904cb1e29ab28dd96b694201f906d60ae586e54a479d1d7",
+      "sourceSha256": "86940a57e57bb03ee904cb1e29ab28dd96b694201f906d60ae586e54a479d1d7"
+    },
+    {
+      "path": "home/.omp/agent/skills/dask/references/arrays.md",
+      "bytes": 14350,
+      "sha256": "56027b9e29ef6427cf25373205754648b5135e4b2ef8f2ea5176b9b7aa087765",
+      "sourceSha256": "56027b9e29ef6427cf25373205754648b5135e4b2ef8f2ea5176b9b7aa087765"
+    },
+    {
+      "path": "home/.omp/agent/skills/dask/references/bags.md",
+      "bytes": 12173,
+      "sha256": "e5d442cb3b57ebd907325c3e5e9e65c2baffe42a0db3fede32bb0da95aaa6617",
+      "sourceSha256": "e5d442cb3b57ebd907325c3e5e9e65c2baffe42a0db3fede32bb0da95aaa6617"
+    },
+    {
+      "path": "home/.omp/agent/skills/dask/references/best-practices.md",
+      "bytes": 8378,
+      "sha256": "0eb75f09e39374f70e8f148528d4d660406d53b57e28589a235d473d84c6fecf",
+      "sourceSha256": "0eb75f09e39374f70e8f148528d4d660406d53b57e28589a235d473d84c6fecf"
+    },
+    {
+      "path": "home/.omp/agent/skills/dask/references/dataframes.md",
+      "bytes": 10882,
+      "sha256": "1e5158961aa9a4c23bb7d03edb68f1282becd5566995444d338dc9f0e40004b2",
+      "sourceSha256": "1e5158961aa9a4c23bb7d03edb68f1282becd5566995444d338dc9f0e40004b2"
+    },
+    {
+      "path": "home/.omp/agent/skills/dask/references/futures.md",
+      "bytes": 13969,
+      "sha256": "cb0f42b210522830838665fede412829e645c689ad891a4194b9105fc79f6020",
+      "sourceSha256": "cb0f42b210522830838665fede412829e645c689ad891a4194b9105fc79f6020"
+    },
+    {
+      "path": "home/.omp/agent/skills/dask/references/review.md",
+      "bytes": 8761,
+      "sha256": "94d250bdf029781adf218892316ef41131d28f23d8da1352d333be14823fc4b9",
+      "sourceSha256": "94d250bdf029781adf218892316ef41131d28f23d8da1352d333be14823fc4b9"
+    },
+    {
+      "path": "home/.omp/agent/skills/dask/references/schedulers.md",
+      "bytes": 13728,
+      "sha256": "323235f500068a1dc0d601cf7e80531fe9bfe54fffccc9da45c9fb2f861e2bf7",
+      "sourceSha256": "323235f500068a1dc0d601cf7e80531fe9bfe54fffccc9da45c9fb2f861e2bf7"
     },
     {
       "path": "home/.omp/agent/skills/design-taste-frontend/LICENSE",
@@ -69483,6 +69627,54 @@
       "sourceSha256": "cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6"
     },
     {
+      "path": "home/.omp/agent/skills/experimental-design/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/experimental-design/SKILL.md",
+      "bytes": 16614,
+      "sha256": "53bb303e2d1f127c0062a505b1b6abebd6e4de12e119953b89bdcc0bd93f1798",
+      "sourceSha256": "53bb303e2d1f127c0062a505b1b6abebd6e4de12e119953b89bdcc0bd93f1798"
+    },
+    {
+      "path": "home/.omp/agent/skills/experimental-design/references/design_types.md",
+      "bytes": 8109,
+      "sha256": "5abfb8c3b6dc141374d536f20a4d708d2e500323dd316c64043ef3f06bbffbf1",
+      "sourceSha256": "5abfb8c3b6dc141374d536f20a4d708d2e500323dd316c64043ef3f06bbffbf1"
+    },
+    {
+      "path": "home/.omp/agent/skills/experimental-design/references/factorial_and_doe.md",
+      "bytes": 9225,
+      "sha256": "546827cd313fc9eac4003e27273fb1e53b8ce1a2c3164f494acf4ecaa14001c3",
+      "sourceSha256": "546827cd313fc9eac4003e27273fb1e53b8ce1a2c3164f494acf4ecaa14001c3"
+    },
+    {
+      "path": "home/.omp/agent/skills/experimental-design/references/randomization_and_blocking.md",
+      "bytes": 7964,
+      "sha256": "9e6ab1792621bf742481823ca4660f0e4a353e97ae0818f4139125e96d2c9771",
+      "sourceSha256": "9e6ab1792621bf742481823ca4660f0e4a353e97ae0818f4139125e96d2c9771"
+    },
+    {
+      "path": "home/.omp/agent/skills/experimental-design/references/sequential_and_adaptive.md",
+      "bytes": 6639,
+      "sha256": "e303e01c5a384963888bcd91e1c2e907d53fd2fe4b00799cc096a54f2b7313fb",
+      "sourceSha256": "e303e01c5a384963888bcd91e1c2e907d53fd2fe4b00799cc096a54f2b7313fb"
+    },
+    {
+      "path": "home/.omp/agent/skills/experimental-design/scripts/doe_designs.py",
+      "bytes": 9802,
+      "sha256": "a34d561bd40bc46b31dc870c859201db4650dae5a3ab426cee16fedd8a60c961",
+      "sourceSha256": "a34d561bd40bc46b31dc870c859201db4650dae5a3ab426cee16fedd8a60c961"
+    },
+    {
+      "path": "home/.omp/agent/skills/experimental-design/scripts/randomization.py",
+      "bytes": 9820,
+      "sha256": "9045b5f404c93edaea0f6606191a9dfaacf648b61541311f8063d9f50a55e6aa",
+      "sourceSha256": "9045b5f404c93edaea0f6606191a9dfaacf648b61541311f8063d9f50a55e6aa"
+    },
+    {
       "path": "home/.omp/agent/skills/explain-interface/LICENSE",
       "bytes": 1069,
       "sha256": "ed1dfe988fc40511b4845ccd9050a143a2002fee3bedc8064c47fa342b5d8d4f",
@@ -69529,6 +69721,138 @@
       "bytes": 9365,
       "sha256": "c25306e4699db3eff82119010a328e54f23a4d5bc28aa6895c38943205476e56",
       "sourceSha256": "c25306e4699db3eff82119010a328e54f23a4d5bc28aa6895c38943205476e56"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/SKILL.md",
+      "bytes": 15033,
+      "sha256": "2175aaef4df75502b334b075f5ffe8fa5623e7441fab7fea6b4ea910d187b04c",
+      "sourceSha256": "2175aaef4df75502b334b075f5ffe8fa5623e7441fab7fea6b4ea910d187b04c"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/assets/report_template.md",
+      "bytes": 8075,
+      "sha256": "666824f53d5bd87e7684ab4680c4a2ccf33d661a6e45c8df33faa3cc25bd2c46",
+      "sourceSha256": "666824f53d5bd87e7684ab4680c4a2ccf33d661a6e45c8df33faa3cc25bd2c46"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/references/bioinformatics_genomics_formats.md",
+      "bytes": 9170,
+      "sha256": "dff13b6ee9cae273066b4bc3f491fc639eedc9c32aeb1d2f6b3757fdb9ddc088",
+      "sourceSha256": "dff13b6ee9cae273066b4bc3f491fc639eedc9c32aeb1d2f6b3757fdb9ddc088"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/references/chemistry_molecular_formats.md",
+      "bytes": 8916,
+      "sha256": "d33a3eb5e454f60506b6ca9862c4fb0c6480c8e6264e5f732918823a05fb9b88",
+      "sourceSha256": "d33a3eb5e454f60506b6ca9862c4fb0c6480c8e6264e5f732918823a05fb9b88"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/references/general_scientific_formats.md",
+      "bytes": 12542,
+      "sha256": "7e302f3f580e9219d61532ddf471aa9e7fc33c154e0215b72c2b737fa3a41198",
+      "sourceSha256": "7e302f3f580e9219d61532ddf471aa9e7fc33c154e0215b72c2b737fa3a41198"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/references/microscopy_imaging_formats.md",
+      "bytes": 9503,
+      "sha256": "8d3cd15c34523af3cbb393ad96bcfbfbe59d7fefbd87ac86910ac973b2b74591",
+      "sourceSha256": "8d3cd15c34523af3cbb393ad96bcfbfbe59d7fefbd87ac86910ac973b2b74591"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/references/proteomics_metabolomics_formats.md",
+      "bytes": 10041,
+      "sha256": "312b6e9b3f8668638a64e2baf0b77381302a5b02bd978d8d2183a6d53182a8a8",
+      "sourceSha256": "312b6e9b3f8668638a64e2baf0b77381302a5b02bd978d8d2183a6d53182a8a8"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/references/spectroscopy_analytical_formats.md",
+      "bytes": 9751,
+      "sha256": "66bcb85c5c3390bbcd8dca5be0087b3f1b80bdd53c5af5e76046a44e5a5c31c4",
+      "sourceSha256": "66bcb85c5c3390bbcd8dca5be0087b3f1b80bdd53c5af5e76046a44e5a5c31c4"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/scripts/__init__.py",
+      "bytes": 70,
+      "sha256": "0b79e3d5e19c442d5397999148abe0c553bced6cd659b87a856b8f85cb849ebe",
+      "sourceSha256": "0b79e3d5e19c442d5397999148abe0c553bced6cd659b87a856b8f85cb849ebe"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/scripts/_capabilities.py",
+      "bytes": 21290,
+      "sha256": "48213bb9b82150f1dd8152408797beba60078431f8435bafbac0efd42c015896",
+      "sourceSha256": "48213bb9b82150f1dd8152408797beba60078431f8435bafbac0efd42c015896"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/scripts/_common.py",
+      "bytes": 14761,
+      "sha256": "b200acab11bd7b78ae85dec766a20b5d3471e14621da029a05c2979d1723f360",
+      "sourceSha256": "b200acab11bd7b78ae85dec766a20b5d3471e14621da029a05c2979d1723f360"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/scripts/_structured.py",
+      "bytes": 15075,
+      "sha256": "1f1bca3e36a6ac51fdb2fd7a100883e8bfb11d74f45797a1ee694d17127bb350",
+      "sourceSha256": "1f1bca3e36a6ac51fdb2fd7a100883e8bfb11d74f45797a1ee694d17127bb350"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/scripts/_tabular.py",
+      "bytes": 33687,
+      "sha256": "4338609bf09240ce7b7956719e38707eef488ddd485d740bc4a603bdce6f8ef4",
+      "sourceSha256": "4338609bf09240ce7b7956719e38707eef488ddd485d740bc4a603bdce6f8ef4"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/scripts/capability_manifest.py",
+      "bytes": 5617,
+      "sha256": "cc33db29c7a00cbd495b54df8884bdc34fdc02a3c195d1ba5939d902470a6288",
+      "sourceSha256": "cc33db29c7a00cbd495b54df8884bdc34fdc02a3c195d1ba5939d902470a6288"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/scripts/distribution_sensitivity.py",
+      "bytes": 3421,
+      "sha256": "9ff186db55f32e114b52a61e01701b84a38dfda00effc547e74887670c91c27f",
+      "sourceSha256": "9ff186db55f32e114b52a61e01701b84a38dfda00effc547e74887670c91c27f"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/scripts/eda_analyzer.py",
+      "bytes": 10892,
+      "sha256": "9e75f9929a8bd3fa4e8b4ab77cfa23379afbc6cf4b425f58560684426aab5261",
+      "sourceSha256": "9e75f9929a8bd3fa4e8b4ab77cfa23379afbc6cf4b425f58560684426aab5261"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/scripts/image_inspector.py",
+      "bytes": 8156,
+      "sha256": "182b93c0b7d0f64270ee708520db4b0bd0aff6d71c03310260a21ca9b07c88ba",
+      "sourceSha256": "182b93c0b7d0f64270ee708520db4b0bd0aff6d71c03310260a21ca9b07c88ba"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/scripts/missingness_leakage_audit.py",
+      "bytes": 4034,
+      "sha256": "bb808f4290b44cd4ba1a0a128e54f40a2cda0c526ef09e32c5f62245bf39e2ce",
+      "sourceSha256": "bb808f4290b44cd4ba1a0a128e54f40a2cda0c526ef09e32c5f62245bf39e2ce"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/scripts/report_scaffold.py",
+      "bytes": 4390,
+      "sha256": "8f41b77ecbcdb97e9b3a41e4d05ca88cd1c88c558de42f95dade846ed4f7abe1",
+      "sourceSha256": "8f41b77ecbcdb97e9b3a41e4d05ca88cd1c88c558de42f95dade846ed4f7abe1"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/scripts/sequence_inspector.py",
+      "bytes": 8876,
+      "sha256": "ec3854781205dfb7188a71bd632c568ce9c4d7113880a9a2c63d9371741e92d4",
+      "sourceSha256": "ec3854781205dfb7188a71bd632c568ce9c4d7113880a9a2c63d9371741e92d4"
+    },
+    {
+      "path": "home/.omp/agent/skills/exploratory-data-analysis/scripts/tabular_profile.py",
+      "bytes": 3186,
+      "sha256": "ed69498fddeb45af05d8cd3c40875ab85ff57806bbcfd3f164733cdaaa2c287c",
+      "sourceSha256": "ed69498fddeb45af05d8cd3c40875ab85ff57806bbcfd3f164733cdaaa2c287c"
     },
     {
       "path": "home/.omp/agent/skills/find-animation-opportunities/LICENSE",
@@ -74901,6 +75225,24 @@
       "sourceSha256": "d624b8cd475eec24c5dc3f49b0380b56c8dab8399df11b92d7c9685aa8d4d33e"
     },
     {
+      "path": "home/.omp/agent/skills/llm-evaluation/LICENSE.upstream",
+      "bytes": 1088,
+      "sha256": "402666abc624142a13aaf2a6fbeb46bd03b9f9dd53f77704991244134fe8169a",
+      "sourceSha256": "402666abc624142a13aaf2a6fbeb46bd03b9f9dd53f77704991244134fe8169a"
+    },
+    {
+      "path": "home/.omp/agent/skills/llm-evaluation/SKILL.md",
+      "bytes": 4074,
+      "sha256": "2f6ab2273e9f2d5931860bd9eb8eede7e1d0c83649d71b766507be9de315cb15",
+      "sourceSha256": "2f6ab2273e9f2d5931860bd9eb8eede7e1d0c83649d71b766507be9de315cb15"
+    },
+    {
+      "path": "home/.omp/agent/skills/llm-evaluation/references/details.md",
+      "bytes": 14562,
+      "sha256": "654ab82f0b7a30f054891cce84b08dff2ccdeb8b92ebe4f9438d081cfec69a46",
+      "sourceSha256": "654ab82f0b7a30f054891cce84b08dff2ccdeb8b92ebe4f9438d081cfec69a46"
+    },
+    {
       "path": "home/.omp/agent/skills/marketing-loops/LICENSE",
       "bytes": 1069,
       "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
@@ -74959,6 +75301,54 @@
       "bytes": 8377,
       "sha256": "5b3b6c3bbc2af2f07d31bc23eefe2558a0b3aca23c8f88f156a4cff14d2f5a45",
       "sourceSha256": "5b3b6c3bbc2af2f07d31bc23eefe2558a0b3aca23c8f88f156a4cff14d2f5a45"
+    },
+    {
+      "path": "home/.omp/agent/skills/matplotlib/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/matplotlib/SKILL.md",
+      "bytes": 17050,
+      "sha256": "954b3941c199f150ae2dddce04ce1351fdabf178b0167f0d4171a6a5cf340f86",
+      "sourceSha256": "954b3941c199f150ae2dddce04ce1351fdabf178b0167f0d4171a6a5cf340f86"
+    },
+    {
+      "path": "home/.omp/agent/skills/matplotlib/references/api_reference.md",
+      "bytes": 12289,
+      "sha256": "778ed66df6a596a446aa2baae3ff23dba3f37a72898c7226c90ef58c0f972888",
+      "sourceSha256": "778ed66df6a596a446aa2baae3ff23dba3f37a72898c7226c90ef58c0f972888"
+    },
+    {
+      "path": "home/.omp/agent/skills/matplotlib/references/common_issues.md",
+      "bytes": 15751,
+      "sha256": "28200a2f53765d034bf8c4e1a657649c9b85233dfb066285c6817c672c721891",
+      "sourceSha256": "28200a2f53765d034bf8c4e1a657649c9b85233dfb066285c6817c672c721891"
+    },
+    {
+      "path": "home/.omp/agent/skills/matplotlib/references/plot_types.md",
+      "bytes": 15361,
+      "sha256": "d7cbaa5d7e9ed6e5e7a3c20ccc632c5f9ba92c7cfefdc5f1fac5ea095597a819",
+      "sourceSha256": "d7cbaa5d7e9ed6e5e7a3c20ccc632c5f9ba92c7cfefdc5f1fac5ea095597a819"
+    },
+    {
+      "path": "home/.omp/agent/skills/matplotlib/references/styling_guide.md",
+      "bytes": 16701,
+      "sha256": "abaee13af703ab13f2f3424e6a65e3e84fc324191c8dd0056ee1b26a23db99b3",
+      "sourceSha256": "abaee13af703ab13f2f3424e6a65e3e84fc324191c8dd0056ee1b26a23db99b3"
+    },
+    {
+      "path": "home/.omp/agent/skills/matplotlib/scripts/plot_template.py",
+      "bytes": 13091,
+      "sha256": "24c01a6b1ed0a33dd1cf0930eaf90a58e43668874f513585754867f408bee0ba",
+      "sourceSha256": "24c01a6b1ed0a33dd1cf0930eaf90a58e43668874f513585754867f408bee0ba"
+    },
+    {
+      "path": "home/.omp/agent/skills/matplotlib/scripts/style_configurator.py",
+      "bytes": 14638,
+      "sha256": "0ec4db1ff80bef35772c72016f2bb739a57b80590241c8ab1692b25ffacf4b3e",
+      "sourceSha256": "0ec4db1ff80bef35772c72016f2bb739a57b80590241c8ab1692b25ffacf4b3e"
     },
     {
       "path": "home/.omp/agent/skills/mcp-builder/LICENSE.txt",
@@ -75087,6 +75477,108 @@
       "sourceSha256": "11900f082d21c7e3fc0addcd2bf50689a1c36a5af806207942a2f772cb5e2b3b"
     },
     {
+      "path": "home/.omp/agent/skills/mlflow-docs/LICENSE.upstream",
+      "bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+      "sourceSha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-docs/SKILL.md",
+      "bytes": 2090,
+      "sha256": "670f3a5aae6a6d51a783cdd2c9af5819dd093c84edd9e8f7448bb056860cdc30",
+      "sourceSha256": "670f3a5aae6a6d51a783cdd2c9af5819dd093c84edd9e8f7448bb056860cdc30"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-evaluation/LICENSE.upstream",
+      "bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+      "sourceSha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-evaluation/SKILL.md",
+      "bytes": 7974,
+      "sha256": "fdc63dd3bc8335a54723b59327c38963ac6e63e52b8609e940024c28184e88a8",
+      "sourceSha256": "fdc63dd3bc8335a54723b59327c38963ac6e63e52b8609e940024c28184e88a8"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-evaluation/assets/evaluation_report_template.md",
+      "bytes": 1618,
+      "sha256": "2a4e9db281839b4c0fe185609bef8f7615a88abc16c0a5eb7b5f7a8ff2f32de8",
+      "sourceSha256": "2a4e9db281839b4c0fe185609bef8f7615a88abc16c0a5eb7b5f7a8ff2f32de8"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-evaluation/references/advanced-evaluation.md",
+      "bytes": 3695,
+      "sha256": "48603d96ae263030877670ba9f2582f5fede624fa64e7c341853aa46fba34542",
+      "sourceSha256": "48603d96ae263030877670ba9f2582f5fede624fa64e7c341853aa46fba34542"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-evaluation/references/databricks-online-monitoring.md",
+      "bytes": 1921,
+      "sha256": "491a71c0a65e09aad381bc0b244d1b22a019d6d4eb16697b23f3f0e227d5783b",
+      "sourceSha256": "491a71c0a65e09aad381bc0b244d1b22a019d6d4eb16697b23f3f0e227d5783b"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-evaluation/references/dataset-preparation.md",
+      "bytes": 6964,
+      "sha256": "c52c3b27f93e1fa3d58d7e5cd241d45ce7331cc28498ba3dad2385f3d2d9e707",
+      "sourceSha256": "c52c3b27f93e1fa3d58d7e5cd241d45ce7331cc28498ba3dad2385f3d2d9e707"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-evaluation/references/judge-alignment.md",
+      "bytes": 3541,
+      "sha256": "c7aaef521e78d46fa4d307a473f5a68c2f5128688e55a671aa4ed3da461d9ff1",
+      "sourceSha256": "c7aaef521e78d46fa4d307a473f5a68c2f5128688e55a671aa4ed3da461d9ff1"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-evaluation/references/prompt-optimization.md",
+      "bytes": 2283,
+      "sha256": "08cfe8dd76c9fd5aee12c1f94c8842513dda335368818c280cc2c7ab7cdbe301",
+      "sourceSha256": "08cfe8dd76c9fd5aee12c1f94c8842513dda335368818c280cc2c7ab7cdbe301"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-evaluation/references/scorer-design.md",
+      "bytes": 10527,
+      "sha256": "ae23ed5cea7325c2cdc9da9c4e64f0766f581c6dda66e96dc7beccde51558e6c",
+      "sourceSha256": "ae23ed5cea7325c2cdc9da9c4e64f0766f581c6dda66e96dc7beccde51558e6c"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-evaluation/references/scorers-constraints.md",
+      "bytes": 4228,
+      "sha256": "f4029bdcd1f326bde6297774c34ddc28012a371eba102072525e676438df3b18",
+      "sourceSha256": "f4029bdcd1f326bde6297774c34ddc28012a371eba102072525e676438df3b18"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-evaluation/references/scorers.md",
+      "bytes": 4984,
+      "sha256": "e215fdc50fd618ecf98692623c9f8e79317f403b9757f14917b4e0734d597b9d",
+      "sourceSha256": "e215fdc50fd618ecf98692623c9f8e79317f403b9757f14917b4e0734d597b9d"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-evaluation/references/throughput-guide.md",
+      "bytes": 4014,
+      "sha256": "64989ac3fe1f67c2e167485674530e32c5cf44b3dc08526912b377f2d8ecf519",
+      "sourceSha256": "64989ac3fe1f67c2e167485674530e32c5cf44b3dc08526912b377f2d8ecf519"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-evaluation/references/troubleshooting.md",
+      "bytes": 7812,
+      "sha256": "7a7b3f8ea589ac3d1f76e794496e0ea03ea8c5458e85953c31f2fcb27a19a678",
+      "sourceSha256": "7a7b3f8ea589ac3d1f76e794496e0ea03ea8c5458e85953c31f2fcb27a19a678"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-onboarding/LICENSE.upstream",
+      "bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+      "sourceSha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6"
+    },
+    {
+      "path": "home/.omp/agent/skills/mlflow-onboarding/SKILL.md",
+      "bytes": 13567,
+      "sha256": "4a838107aac5606ac30a7c535b58701ea32569f6ab2eb0dd434bcf776c80e414",
+      "sourceSha256": "4a838107aac5606ac30a7c535b58701ea32569f6ab2eb0dd434bcf776c80e414"
+    },
+    {
       "path": "home/.omp/agent/skills/mobile-native/LICENSE",
       "bytes": 1070,
       "sha256": "4ff5bdb7887ec1435c9cab0e8d1a7caee704d894d65c2a008ccc68b1cc2f260b",
@@ -75171,10 +75663,202 @@
       "sourceSha256": "64962b3757518956e56599d31bea8f7bced604b4ab35a14e2e1cf3494aa87ace"
     },
     {
+      "path": "home/.omp/agent/skills/networkx/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/networkx/SKILL.md",
+      "bytes": 17467,
+      "sha256": "bbac9bdad7c9d3e6a896bb855b68ce4eb8140bd9eb3312b3db1a35b690b4feea",
+      "sourceSha256": "bbac9bdad7c9d3e6a896bb855b68ce4eb8140bd9eb3312b3db1a35b690b4feea"
+    },
+    {
+      "path": "home/.omp/agent/skills/networkx/references/algorithms.md",
+      "bytes": 14230,
+      "sha256": "05f13aa904409d4a92488feed0b610709ba17db505f98328f6457ba20cd05a55",
+      "sourceSha256": "05f13aa904409d4a92488feed0b610709ba17db505f98328f6457ba20cd05a55"
+    },
+    {
+      "path": "home/.omp/agent/skills/networkx/references/generators.md",
+      "bytes": 10386,
+      "sha256": "3e25fc22451cdb3b45d6203b22026c5ac9361c3462e38ed6fde0dfd3339e1e27",
+      "sourceSha256": "3e25fc22451cdb3b45d6203b22026c5ac9361c3462e38ed6fde0dfd3339e1e27"
+    },
+    {
+      "path": "home/.omp/agent/skills/networkx/references/graph-basics.md",
+      "bytes": 8111,
+      "sha256": "77a2bccd72be8157366f8d2ea0a097b4a3e0983f77691168d7bf8158ef9edb93",
+      "sourceSha256": "77a2bccd72be8157366f8d2ea0a097b4a3e0983f77691168d7bf8158ef9edb93"
+    },
+    {
+      "path": "home/.omp/agent/skills/networkx/references/io.md",
+      "bytes": 15760,
+      "sha256": "2218f17e3766bc187437c59f7712c726878ef518ed2896f8c21516c6ca06014e",
+      "sourceSha256": "2218f17e3766bc187437c59f7712c726878ef518ed2896f8c21516c6ca06014e"
+    },
+    {
+      "path": "home/.omp/agent/skills/networkx/references/review.md",
+      "bytes": 6295,
+      "sha256": "007b4e99fec3971be86816eb1c1b1f9bbe13e99165f8af7164e720a5cc9c9509",
+      "sourceSha256": "007b4e99fec3971be86816eb1c1b1f9bbe13e99165f8af7164e720a5cc9c9509"
+    },
+    {
+      "path": "home/.omp/agent/skills/networkx/references/visualization.md",
+      "bytes": 14666,
+      "sha256": "db63bfe452ded9f91ffff1f9bec7f6e156670a892edc2b7dbec8110c27dffab2",
+      "sourceSha256": "db63bfe452ded9f91ffff1f9bec7f6e156670a892edc2b7dbec8110c27dffab2"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/SKILL.md",
+      "bytes": 13993,
+      "sha256": "5111a5cc2716375f6c0204293024f086ed97d3a07dc6446698da1bb010f9ac5d",
+      "sourceSha256": "5111a5cc2716375f6c0204293024f086ed97d3a07dc6446698da1bb010f9ac5d"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/code_transformation_patterns.md",
+      "bytes": 10339,
+      "sha256": "8c5d2aecb8f654541c100e393b8028fb6ec4c7334f01f2ed14564fad4a4e6b15",
+      "sourceSha256": "8c5d2aecb8f654541c100e393b8028fb6ec4c7334f01f2ed14564fad4a4e6b15"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/cucim.md",
+      "bytes": 22274,
+      "sha256": "616da6c142dd61bf7758c09dee548c7f8c3d204ab3cf0ff19be9dd8a1fc023b9",
+      "sourceSha256": "616da6c142dd61bf7758c09dee548c7f8c3d204ab3cf0ff19be9dd8a1fc023b9"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/cudf.md",
+      "bytes": 21950,
+      "sha256": "6db01604447092c9dac0aff96dee104f10276908f79ec88831f5eec490b42fce",
+      "sourceSha256": "6db01604447092c9dac0aff96dee104f10276908f79ec88831f5eec490b42fce"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/cugraph.md",
+      "bytes": 28744,
+      "sha256": "14d9ca47f4ae5958110ea21f2353b40272e55d579eb28139538141d38e7b799e",
+      "sourceSha256": "14d9ca47f4ae5958110ea21f2353b40272e55d579eb28139538141d38e7b799e"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/cuml.md",
+      "bytes": 25741,
+      "sha256": "1b89ea0304db434803e43a9fa8c17cabf1912da2848a0832e4a0ca15c7ce2bfd",
+      "sourceSha256": "1b89ea0304db434803e43a9fa8c17cabf1912da2848a0832e4a0ca15c7ce2bfd"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/cupy.md",
+      "bytes": 22790,
+      "sha256": "f1fc04df90cfad8746b8ff2beb244f13741c65f940a9da4b0935a5663fa1194d",
+      "sourceSha256": "f1fc04df90cfad8746b8ff2beb244f13741c65f940a9da4b0935a5663fa1194d"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/cuspatial.md",
+      "bytes": 15892,
+      "sha256": "75b4b3c296b7b1625e951240afd202202fdc028611f5c05c5ae84854202e62e3",
+      "sourceSha256": "75b4b3c296b7b1625e951240afd202202fdc028611f5c05c5ae84854202e62e3"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/cuvs.md",
+      "bytes": 23479,
+      "sha256": "197ca5be129e04ded4b81b7a28c8ae33cdd544bf3dec967c88b8ffc04a560bc2",
+      "sourceSha256": "197ca5be129e04ded4b81b7a28c8ae33cdd544bf3dec967c88b8ffc04a560bc2"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/cuxfilter.md",
+      "bytes": 19862,
+      "sha256": "68ed4824acff024e7c6cbf39902e97196db4015519359fc9ef46962253534657",
+      "sourceSha256": "68ed4824acff024e7c6cbf39902e97196db4015519359fc9ef46962253534657"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/decision_framework.md",
+      "bytes": 16325,
+      "sha256": "5e7904eb3a50bece5b3d666c46f95df5c27805a0f62422ea77a149bad2b36e01",
+      "sourceSha256": "5e7904eb3a50bece5b3d666c46f95df5c27805a0f62422ea77a149bad2b36e01"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/installation.md",
+      "bytes": 5793,
+      "sha256": "7e9fd42f8ee788cd768cf6ff747212e4909eccf154c5f2be0add879d858858c4",
+      "sourceSha256": "7e9fd42f8ee788cd768cf6ff747212e4909eccf154c5f2be0add879d858858c4"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/kvikio.md",
+      "bytes": 21233,
+      "sha256": "e69e8ccf20275d32c8cdf2c59b15b935c74b7c7be90a77fa7936bbb7948cebc8",
+      "sourceSha256": "e69e8ccf20275d32c8cdf2c59b15b935c74b7c7be90a77fa7936bbb7948cebc8"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/numba.md",
+      "bytes": 27769,
+      "sha256": "396b0c032cdca55d0f31ee11ed4091eb6548ec646a07c95231d6179420ca6ff8",
+      "sourceSha256": "396b0c032cdca55d0f31ee11ed4091eb6548ec646a07c95231d6179420ca6ff8"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/raft.md",
+      "bytes": 12368,
+      "sha256": "0a73469f6232d60211e94c692bcbc669b1090eee778f3af1b29de4247d7c7bb8",
+      "sourceSha256": "0a73469f6232d60211e94c692bcbc669b1090eee778f3af1b29de4247d7c7bb8"
+    },
+    {
+      "path": "home/.omp/agent/skills/optimize-for-gpu/references/warp.md",
+      "bytes": 21458,
+      "sha256": "4e81f811ffc43524e34c339e2c214a99aea29c4f0007458df82695fcf3b6bd3f",
+      "sourceSha256": "4e81f811ffc43524e34c339e2c214a99aea29c4f0007458df82695fcf3b6bd3f"
+    },
+    {
       "path": "home/.omp/agent/skills/organization-best-practices/SKILL.md",
       "bytes": 11539,
       "sha256": "e07abe0afb614b51607c86aa70c0a109b5365f8d4dba112fc5c79a1a29b24ed6",
       "sourceSha256": "e07abe0afb614b51607c86aa70c0a109b5365f8d4dba112fc5c79a1a29b24ed6"
+    },
+    {
+      "path": "home/.omp/agent/skills/pandas-pro/LICENSE.upstream",
+      "bytes": 1077,
+      "sha256": "b800a52c77c8ac924a16bbd34136fe2877f477efac1eaa1af7af0c36703d8966",
+      "sourceSha256": "b800a52c77c8ac924a16bbd34136fe2877f477efac1eaa1af7af0c36703d8966"
+    },
+    {
+      "path": "home/.omp/agent/skills/pandas-pro/SKILL.md",
+      "bytes": 6823,
+      "sha256": "20d62a3b78e4f7342fd00d9bd38017d479d17009d8fadfcc6e18c4e29dc0258d",
+      "sourceSha256": "20d62a3b78e4f7342fd00d9bd38017d479d17009d8fadfcc6e18c4e29dc0258d"
+    },
+    {
+      "path": "home/.omp/agent/skills/pandas-pro/references/aggregation-groupby.md",
+      "bytes": 14081,
+      "sha256": "2af1b7d98c00ff11478470a2f0c94411f5ede1dc176cfcc015f430c8cf1d1b92",
+      "sourceSha256": "2af1b7d98c00ff11478470a2f0c94411f5ede1dc176cfcc015f430c8cf1d1b92"
+    },
+    {
+      "path": "home/.omp/agent/skills/pandas-pro/references/data-cleaning.md",
+      "bytes": 13559,
+      "sha256": "8e84a44d5c8d347fefc49f3696bccfdb8a32122edc4e80121363981323bd2d88",
+      "sourceSha256": "8e84a44d5c8d347fefc49f3696bccfdb8a32122edc4e80121363981323bd2d88"
+    },
+    {
+      "path": "home/.omp/agent/skills/pandas-pro/references/dataframe-operations.md",
+      "bytes": 10329,
+      "sha256": "faa6955800664959ea48c9dbcab57f6603f1492029e3939892a591fff8faf935",
+      "sourceSha256": "faa6955800664959ea48c9dbcab57f6603f1492029e3939892a591fff8faf935"
+    },
+    {
+      "path": "home/.omp/agent/skills/pandas-pro/references/merging-joining.md",
+      "bytes": 14113,
+      "sha256": "076762952068cbbc83bb7ca161cfa6890473b3ea8e648af30f9b86e775b7773f",
+      "sourceSha256": "076762952068cbbc83bb7ca161cfa6890473b3ea8e648af30f9b86e775b7773f"
+    },
+    {
+      "path": "home/.omp/agent/skills/pandas-pro/references/performance-optimization.md",
+      "bytes": 15890,
+      "sha256": "1df55a60c8d8300f7f1578785ded0cf875cb5ffac3af36688f8da28616d0d2cc",
+      "sourceSha256": "1df55a60c8d8300f7f1578785ded0cf875cb5ffac3af36688f8da28616d0d2cc"
     },
     {
       "path": "home/.omp/agent/skills/pdf/FORMS.md",
@@ -75315,6 +75999,60 @@
       "sourceSha256": "c5bd7a68a53f2075d127e482c93b5f3d0b51c24bf8d301c1124801cca7be2d41"
     },
     {
+      "path": "home/.omp/agent/skills/polars/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/polars/SKILL.md",
+      "bytes": 13576,
+      "sha256": "d0310219687d662b117924372504735eaa396defd58c275c189e050b1c1e14e6",
+      "sourceSha256": "d0310219687d662b117924372504735eaa396defd58c275c189e050b1c1e14e6"
+    },
+    {
+      "path": "home/.omp/agent/skills/polars/references/best_practices.md",
+      "bytes": 16263,
+      "sha256": "af03d55238a9e635fe34da631ec23920676ffe662c74be6dfe7c0fd1e742696b",
+      "sourceSha256": "af03d55238a9e635fe34da631ec23920676ffe662c74be6dfe7c0fd1e742696b"
+    },
+    {
+      "path": "home/.omp/agent/skills/polars/references/core_concepts.md",
+      "bytes": 9722,
+      "sha256": "532d6dd5c790258d8204504da88c0b59483ffe4e77804cb0801fe7fa0d326b3d",
+      "sourceSha256": "532d6dd5c790258d8204504da88c0b59483ffe4e77804cb0801fe7fa0d326b3d"
+    },
+    {
+      "path": "home/.omp/agent/skills/polars/references/io_guide.md",
+      "bytes": 16515,
+      "sha256": "c2c65e57494d538447556cefde2d23e01a4d6a1ac26aa0303c79b19f5928d12e",
+      "sourceSha256": "c2c65e57494d538447556cefde2d23e01a4d6a1ac26aa0303c79b19f5928d12e"
+    },
+    {
+      "path": "home/.omp/agent/skills/polars/references/operations.md",
+      "bytes": 14652,
+      "sha256": "4c042dea6e374f0f8a4a03513c8d49c508773576fdf21e6289b212bbdc01e5ee",
+      "sourceSha256": "4c042dea6e374f0f8a4a03513c8d49c508773576fdf21e6289b212bbdc01e5ee"
+    },
+    {
+      "path": "home/.omp/agent/skills/polars/references/pandas_migration.md",
+      "bytes": 14247,
+      "sha256": "9f950eb4843657dd601b061f6ead1e9caaa469ef424009af52604b85698d0e8a",
+      "sourceSha256": "9f950eb4843657dd601b061f6ead1e9caaa469ef424009af52604b85698d0e8a"
+    },
+    {
+      "path": "home/.omp/agent/skills/polars/references/review.md",
+      "bytes": 5316,
+      "sha256": "600b9da3a85d4ca051a9f4a3ba2b38e37d30fb3c9ad7bcbed61ceccf12d247da",
+      "sourceSha256": "600b9da3a85d4ca051a9f4a3ba2b38e37d30fb3c9ad7bcbed61ceccf12d247da"
+    },
+    {
+      "path": "home/.omp/agent/skills/polars/references/transformations.md",
+      "bytes": 15029,
+      "sha256": "145c2cf29ebde062cd0f294e24fddaa76593b06efc048e1ab5d3fdb7338ec324",
+      "sourceSha256": "145c2cf29ebde062cd0f294e24fddaa76593b06efc048e1ab5d3fdb7338ec324"
+    },
+    {
       "path": "home/.omp/agent/skills/product-marketing/LICENSE",
       "bytes": 1069,
       "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591",
@@ -75421,6 +76159,174 @@
       "bytes": 8095,
       "sha256": "30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0",
       "sourceSha256": "30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0"
+    },
+    {
+      "path": "home/.omp/agent/skills/pymc/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/pymc/SKILL.md",
+      "bytes": 10912,
+      "sha256": "c8daaa3dfeda4843821550cb8527f588bc0fab7c596425bfeb4b0e8bd772c1bd",
+      "sourceSha256": "c8daaa3dfeda4843821550cb8527f588bc0fab7c596425bfeb4b0e8bd772c1bd"
+    },
+    {
+      "path": "home/.omp/agent/skills/pymc/assets/hierarchical_model_template.py",
+      "bytes": 5908,
+      "sha256": "062b14ececfe58121837f67ada1ed6a15575e022480bd714e982c78193473140",
+      "sourceSha256": "062b14ececfe58121837f67ada1ed6a15575e022480bd714e982c78193473140"
+    },
+    {
+      "path": "home/.omp/agent/skills/pymc/assets/linear_regression_template.py",
+      "bytes": 4839,
+      "sha256": "3769a3fdbda2165ff2ce610df789c0cbc3ac7e3a927f90072d9ca4306a128463",
+      "sourceSha256": "3769a3fdbda2165ff2ce610df789c0cbc3ac7e3a927f90072d9ca4306a128463"
+    },
+    {
+      "path": "home/.omp/agent/skills/pymc/references/distributions.md",
+      "bytes": 15272,
+      "sha256": "d739d025cfa970def1a3c1c0a14fede38c6c03f946776a25c61d65f092ac824b",
+      "sourceSha256": "d739d025cfa970def1a3c1c0a14fede38c6c03f946776a25c61d65f092ac824b"
+    },
+    {
+      "path": "home/.omp/agent/skills/pymc/references/model_patterns.md",
+      "bytes": 4763,
+      "sha256": "df036dbbfe7c9c4688dd4dc1402c91955447d6ad30fdaa5395481f3ed28cb869",
+      "sourceSha256": "df036dbbfe7c9c4688dd4dc1402c91955447d6ad30fdaa5395481f3ed28cb869"
+    },
+    {
+      "path": "home/.omp/agent/skills/pymc/references/sampling_inference.md",
+      "bytes": 8195,
+      "sha256": "aa47408443094d792272dc93f24aa081d229043b0e179ccdba9b33e26d7795f1",
+      "sourceSha256": "aa47408443094d792272dc93f24aa081d229043b0e179ccdba9b33e26d7795f1"
+    },
+    {
+      "path": "home/.omp/agent/skills/pymc/references/standard_workflow.md",
+      "bytes": 4985,
+      "sha256": "bd39d75a45b74ae55d9a4d755256753822baa9f18c7bd115dcf98f879a50bde3",
+      "sourceSha256": "bd39d75a45b74ae55d9a4d755256753822baa9f18c7bd115dcf98f879a50bde3"
+    },
+    {
+      "path": "home/.omp/agent/skills/pymc/references/workflows.md",
+      "bytes": 7907,
+      "sha256": "5f9e8b7cd0dd92a553cc4d0b3f7fd3938f276ce8d0a5ff7e650491ce5095801b",
+      "sourceSha256": "5f9e8b7cd0dd92a553cc4d0b3f7fd3938f276ce8d0a5ff7e650491ce5095801b"
+    },
+    {
+      "path": "home/.omp/agent/skills/pymc/scripts/model_comparison.py",
+      "bytes": 15105,
+      "sha256": "fe8860276db7c2f48db0f1f70c766a86e56fc3ccfc6d08f53a4b81fe9bc732ff",
+      "sourceSha256": "fe8860276db7c2f48db0f1f70c766a86e56fc3ccfc6d08f53a4b81fe9bc732ff"
+    },
+    {
+      "path": "home/.omp/agent/skills/pymc/scripts/model_diagnostics.py",
+      "bytes": 9461,
+      "sha256": "6442bcae14a0ed357a7ea781abeae88c5edb7968abd00d89d72105198695ea3f",
+      "sourceSha256": "6442bcae14a0ed357a7ea781abeae88c5edb7968abd00d89d72105198695ea3f"
+    },
+    {
+      "path": "home/.omp/agent/skills/pytorch-lightning/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/pytorch-lightning/SKILL.md",
+      "bytes": 10470,
+      "sha256": "ec6b4caefcf0f300906d635f7b71d2f4af5300249c855d3a75aeed1ed4d80492",
+      "sourceSha256": "ec6b4caefcf0f300906d635f7b71d2f4af5300249c855d3a75aeed1ed4d80492"
+    },
+    {
+      "path": "home/.omp/agent/skills/pytorch-lightning/references/best_practices.md",
+      "bytes": 5390,
+      "sha256": "3358d78dd5bd81688ae57803125b3aed080523d7ad0448c58adb476372162df2",
+      "sourceSha256": "3358d78dd5bd81688ae57803125b3aed080523d7ad0448c58adb476372162df2"
+    },
+    {
+      "path": "home/.omp/agent/skills/pytorch-lightning/references/callbacks.md",
+      "bytes": 5660,
+      "sha256": "8b960a9aa829f24c2ae1db3e3c693553d5bd619172a3ce05f474b651d8a27afc",
+      "sourceSha256": "8b960a9aa829f24c2ae1db3e3c693553d5bd619172a3ce05f474b651d8a27afc"
+    },
+    {
+      "path": "home/.omp/agent/skills/pytorch-lightning/references/data_module.md",
+      "bytes": 5528,
+      "sha256": "fbc3cc2363129ecc83c62672eb690a87251a676558f1552dd5c9cb466269ea2d",
+      "sourceSha256": "fbc3cc2363129ecc83c62672eb690a87251a676558f1552dd5c9cb466269ea2d"
+    },
+    {
+      "path": "home/.omp/agent/skills/pytorch-lightning/references/distributed_training.md",
+      "bytes": 7696,
+      "sha256": "fe57659a4a1b8d8ce81edfa3ca44542acfb60efa025abf5674f5dfdd92078766",
+      "sourceSha256": "fe57659a4a1b8d8ce81edfa3ca44542acfb60efa025abf5674f5dfdd92078766"
+    },
+    {
+      "path": "home/.omp/agent/skills/pytorch-lightning/references/lightning_module.md",
+      "bytes": 5826,
+      "sha256": "21e56a8735e768fff8cc4ac3205dfd066dd79f1330bf15ee51fcfa29f783f4c6",
+      "sourceSha256": "21e56a8735e768fff8cc4ac3205dfd066dd79f1330bf15ee51fcfa29f783f4c6"
+    },
+    {
+      "path": "home/.omp/agent/skills/pytorch-lightning/references/logging.md",
+      "bytes": 8078,
+      "sha256": "b3c9cac96386b50331becbeb177c5ec8c9867b7783ec323c3742aee6a21ff39e",
+      "sourceSha256": "b3c9cac96386b50331becbeb177c5ec8c9867b7783ec323c3742aee6a21ff39e"
+    },
+    {
+      "path": "home/.omp/agent/skills/pytorch-lightning/references/trainer.md",
+      "bytes": 5875,
+      "sha256": "b5bb76c3410327fc26d42e250b162f0a06ef37df236eaf0cd171a582980f268c",
+      "sourceSha256": "b5bb76c3410327fc26d42e250b162f0a06ef37df236eaf0cd171a582980f268c"
+    },
+    {
+      "path": "home/.omp/agent/skills/pytorch-lightning/scripts/quick_trainer_setup.py",
+      "bytes": 14964,
+      "sha256": "6d4938061cd21028dab9fda6c39bee1f125cbc5588fe3acfa2074be6f74ae54f",
+      "sourceSha256": "6d4938061cd21028dab9fda6c39bee1f125cbc5588fe3acfa2074be6f74ae54f"
+    },
+    {
+      "path": "home/.omp/agent/skills/pytorch-lightning/scripts/template_datamodule.py",
+      "bytes": 7052,
+      "sha256": "7b8edc072dc91df83da12f81a9211415fadac7f6d6a8d66f45f5dc6607bf2a05",
+      "sourceSha256": "7b8edc072dc91df83da12f81a9211415fadac7f6d6a8d66f45f5dc6607bf2a05"
+    },
+    {
+      "path": "home/.omp/agent/skills/pytorch-lightning/scripts/template_lightning_module.py",
+      "bytes": 6457,
+      "sha256": "d718762902f2a05b0234055ce69a35ad96bc6410981bcf4c6a48874f9760c587",
+      "sourceSha256": "d718762902f2a05b0234055ce69a35ad96bc6410981bcf4c6a48874f9760c587"
+    },
+    {
+      "path": "home/.omp/agent/skills/pytorch-patterns/LICENSE.upstream",
+      "bytes": 1071,
+      "sha256": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2",
+      "sourceSha256": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2"
+    },
+    {
+      "path": "home/.omp/agent/skills/pytorch-patterns/SKILL.md",
+      "bytes": 11797,
+      "sha256": "168c8740f548414a75f576265ddb03329be98ed57f06c5edaf79c7cd4b6a9cf4",
+      "sourceSha256": "168c8740f548414a75f576265ddb03329be98ed57f06c5edaf79c7cd4b6a9cf4"
+    },
+    {
+      "path": "home/.omp/agent/skills/rag-implementation/LICENSE.upstream",
+      "bytes": 1088,
+      "sha256": "402666abc624142a13aaf2a6fbeb46bd03b9f9dd53f77704991244134fe8169a",
+      "sourceSha256": "402666abc624142a13aaf2a6fbeb46bd03b9f9dd53f77704991244134fe8169a"
+    },
+    {
+      "path": "home/.omp/agent/skills/rag-implementation/SKILL.md",
+      "bytes": 4727,
+      "sha256": "232ccdf80872a5deaf140d95f2c26ec59968d0f22f9d1408566af46c24775396",
+      "sourceSha256": "232ccdf80872a5deaf140d95f2c26ec59968d0f22f9d1408566af46c24775396"
+    },
+    {
+      "path": "home/.omp/agent/skills/rag-implementation/references/details.md",
+      "bytes": 12223,
+      "sha256": "e855f225d07ee7c60edc2a028c081e5c4e2e6ba405c89d04bcf9def1a75f66b3",
+      "sourceSha256": "e855f225d07ee7c60edc2a028c081e5c4e2e6ba405c89d04bcf9def1a75f66b3"
     },
     {
       "path": "home/.omp/agent/skills/remove-animations/LICENSE",
@@ -75717,6 +76623,216 @@
       "sourceSha256": "0c43204a0a81110cfeb7c982fa4caa89f274bdcebf096e09e5adfccf31241cb9"
     },
     {
+      "path": "home/.omp/agent/skills/scikit-learn/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-learn/SKILL.md",
+      "bytes": 13601,
+      "sha256": "fe68d54967aab64ee46533bd4efa749e748f6787b4096a2400e0968a52aaf562",
+      "sourceSha256": "fe68d54967aab64ee46533bd4efa749e748f6787b4096a2400e0968a52aaf562"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-learn/references/common_workflows.md",
+      "bytes": 3848,
+      "sha256": "5f79e3799c272a92813bcd8476a3ed758d4a41432f832d442430d92cbf2a0bc6",
+      "sourceSha256": "5f79e3799c272a92813bcd8476a3ed758d4a41432f832d442430d92cbf2a0bc6"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-learn/references/core_capabilities.md",
+      "bytes": 5253,
+      "sha256": "716c020c53a9b8101810ec5ccd4773228f8a58bf646fab981dff534e6577dc7c",
+      "sourceSha256": "716c020c53a9b8101810ec5ccd4773228f8a58bf646fab981dff534e6577dc7c"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-learn/references/model_evaluation.md",
+      "bytes": 20102,
+      "sha256": "6abe6f415d16a97cc5cafee3ea72c4a3765fb249884b030639e268e85dcc3151",
+      "sourceSha256": "6abe6f415d16a97cc5cafee3ea72c4a3765fb249884b030639e268e85dcc3151"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-learn/references/pipelines_and_composition.md",
+      "bytes": 16523,
+      "sha256": "0354fdf00669d018b031d61eafd5159ff320d6c1af78f5be49c2f1b08895c10c",
+      "sourceSha256": "0354fdf00669d018b031d61eafd5159ff320d6c1af78f5be49c2f1b08895c10c"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-learn/references/preprocessing.md",
+      "bytes": 18982,
+      "sha256": "b3c8802022b402fb9af9ccd011f051feec63906460985a43ad2b638154ea4a89",
+      "sourceSha256": "b3c8802022b402fb9af9ccd011f051feec63906460985a43ad2b638154ea4a89"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-learn/references/quick_reference.md",
+      "bytes": 12894,
+      "sha256": "c9dd68419eaf2500f3e02f45b34c9498628b1dc453a13712ed3f0d25e4ea6110",
+      "sourceSha256": "c9dd68419eaf2500f3e02f45b34c9498628b1dc453a13712ed3f0d25e4ea6110"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-learn/references/supervised_learning.md",
+      "bytes": 12488,
+      "sha256": "d6b13470a9d26fca8764d7d0e56d5eb391057ac741308ce65c42f1ff69668966",
+      "sourceSha256": "d6b13470a9d26fca8764d7d0e56d5eb391057ac741308ce65c42f1ff69668966"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-learn/references/unsupervised_learning.md",
+      "bytes": 17282,
+      "sha256": "7af65a13d024744d76fbe2aa1bfcbe2f14b06579ac84931d3962e1a7c40e12cb",
+      "sourceSha256": "7af65a13d024744d76fbe2aa1bfcbe2f14b06579ac84931d3962e1a7c40e12cb"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-learn/scripts/classification_pipeline.py",
+      "bytes": 10583,
+      "sha256": "b7317bf221c8ed989fd39b47679de0c552d455c7d238b7a52b9374987f589bcf",
+      "sourceSha256": "b7317bf221c8ed989fd39b47679de0c552d455c7d238b7a52b9374987f589bcf"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-learn/scripts/clustering_analysis.py",
+      "bytes": 12038,
+      "sha256": "7bafcb169e030d84698f83fffc1c64c461657cffe1abffa34d4b93cd9bd6f015",
+      "sourceSha256": "7bafcb169e030d84698f83fffc1c64c461657cffe1abffa34d4b93cd9bd6f015"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-survival/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-survival/SKILL.md",
+      "bytes": 16838,
+      "sha256": "0c717ae6973297f2b019a164de42310c5aedff1b3d1f4ae777bf51775b39d2b0",
+      "sourceSha256": "0c717ae6973297f2b019a164de42310c5aedff1b3d1f4ae777bf51775b39d2b0"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-survival/references/competing-risks.md",
+      "bytes": 11325,
+      "sha256": "8b552243ce8d25c909ae3f259a38ddb2388cc836dbbe8b5642b9903c0c2b0562",
+      "sourceSha256": "8b552243ce8d25c909ae3f259a38ddb2388cc836dbbe8b5642b9903c0c2b0562"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-survival/references/cox-models.md",
+      "bytes": 9382,
+      "sha256": "6e6de338d4ba5db8391900578d153c84deb67d97e4aa2a182232fc25e1511e08",
+      "sourceSha256": "6e6de338d4ba5db8391900578d153c84deb67d97e4aa2a182232fc25e1511e08"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-survival/references/data-handling.md",
+      "bytes": 10485,
+      "sha256": "a0035e4643144c4a02042042aeca043f722e85e51c9e1b1972018ade029b0911",
+      "sourceSha256": "a0035e4643144c4a02042042aeca043f722e85e51c9e1b1972018ade029b0911"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-survival/references/ensemble-models.md",
+      "bytes": 11182,
+      "sha256": "2f525c5d67c1387d4a8ae2a9315b62b841f8c4a4febb3ecd54a2402d78cc465f",
+      "sourceSha256": "2f525c5d67c1387d4a8ae2a9315b62b841f8c4a4febb3ecd54a2402d78cc465f"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-survival/references/evaluation-metrics.md",
+      "bytes": 16221,
+      "sha256": "a111169e5cce868506875cc4eb391723bcafbce161b001b9e22826754216342f",
+      "sourceSha256": "a111169e5cce868506875cc4eb391723bcafbce161b001b9e22826754216342f"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-survival/references/svm-models.md",
+      "bytes": 10178,
+      "sha256": "0312b0ae2f2444d617341b09ec46eb37c2df46600024f79fe7b4c1fa7cdc54ed",
+      "sourceSha256": "0312b0ae2f2444d617341b09ec46eb37c2df46600024f79fe7b4c1fa7cdc54ed"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-survival/scripts/_common.py",
+      "bytes": 16205,
+      "sha256": "344c0d4d637bf09fd524c43e7ec50c964b9a19010450d19150c182609bf64bbf",
+      "sourceSha256": "344c0d4d637bf09fd524c43e7ec50c964b9a19010450d19150c182609bf64bbf"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-survival/scripts/competing_risk_cif.py",
+      "bytes": 12255,
+      "sha256": "eb1f38c774f29b60a163cdbf741c7e262d555678631547c7f5097b3e9197728c",
+      "sourceSha256": "eb1f38c774f29b60a163cdbf741c7e262d555678631547c7f5097b3e9197728c"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-survival/scripts/evaluate_survival_metrics.py",
+      "bytes": 12459,
+      "sha256": "8a45342ae67c603775728a62b706ca8c8fade3a408f8e062f18172226440ead0",
+      "sourceSha256": "8a45342ae67c603775728a62b706ca8c8fade3a408f8e062f18172226440ead0"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-survival/scripts/model_report.py",
+      "bytes": 11976,
+      "sha256": "3294cf8815dff4220483a5aac2eb024d8bca15617ae15e1ba30017b52cfabaa4",
+      "sourceSha256": "3294cf8815dff4220483a5aac2eb024d8bca15617ae15e1ba30017b52cfabaa4"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-survival/scripts/train_survival_model.py",
+      "bytes": 20105,
+      "sha256": "20836d4ef70c9c81ba13a2b2d501372f05f7c6a521e87479565cac0386753b5e",
+      "sourceSha256": "20836d4ef70c9c81ba13a2b2d501372f05f7c6a521e87479565cac0386753b5e"
+    },
+    {
+      "path": "home/.omp/agent/skills/scikit-survival/scripts/validate_survival_csv.py",
+      "bytes": 5893,
+      "sha256": "da414905c0a97282b43a8dd841762ef2d9f64b173497f1291595f5ce3c3c1aaa",
+      "sourceSha256": "da414905c0a97282b43a8dd841762ef2d9f64b173497f1291595f5ce3c3c1aaa"
+    },
+    {
+      "path": "home/.omp/agent/skills/seaborn/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/seaborn/SKILL.md",
+      "bytes": 13745,
+      "sha256": "b03265ec902bef1a56a1564cfb021a22d90c01e85b1699ca66a727d903741077",
+      "sourceSha256": "b03265ec902bef1a56a1564cfb021a22d90c01e85b1699ca66a727d903741077"
+    },
+    {
+      "path": "home/.omp/agent/skills/seaborn/references/examples.md",
+      "bytes": 23500,
+      "sha256": "a7c620b96a065b6357a3ff4ac931f0c4a50f729f8817ac9f3b4659e42b082a21",
+      "sourceSha256": "a7c620b96a065b6357a3ff4ac931f0c4a50f729f8817ac9f3b4659e42b082a21"
+    },
+    {
+      "path": "home/.omp/agent/skills/seaborn/references/function_reference.md",
+      "bytes": 29616,
+      "sha256": "4f8556a1efb4c6682081149e68d1e9ed9d400119b0df822516b0d6e0d92889b5",
+      "sourceSha256": "4f8556a1efb4c6682081149e68d1e9ed9d400119b0df822516b0d6e0d92889b5"
+    },
+    {
+      "path": "home/.omp/agent/skills/seaborn/references/grids_and_levels.md",
+      "bytes": 3082,
+      "sha256": "371b72d34be860340346da0fc88009eb971d293bd1a4b941e78db822cba8a2ec",
+      "sourceSha256": "371b72d34be860340346da0fc88009eb971d293bd1a4b941e78db822cba8a2ec"
+    },
+    {
+      "path": "home/.omp/agent/skills/seaborn/references/objects_interface.md",
+      "bytes": 11615,
+      "sha256": "e33dbc450a9d5cb509b3e6c69c541c7cd82ea41c97f7e78625d7d777aff1f6bb",
+      "sourceSha256": "e33dbc450a9d5cb509b3e6c69c541c7cd82ea41c97f7e78625d7d777aff1f6bb"
+    },
+    {
+      "path": "home/.omp/agent/skills/seaborn/references/palettes_and_theming.md",
+      "bytes": 3116,
+      "sha256": "9ca4e9dce8a2f7950ae674a45181f9efe21ca71e035534b02d7dd8f7f84e6e67",
+      "sourceSha256": "9ca4e9dce8a2f7950ae674a45181f9efe21ca71e035534b02d7dd8f7f84e6e67"
+    },
+    {
+      "path": "home/.omp/agent/skills/seaborn/references/patterns_and_troubleshooting.md",
+      "bytes": 5206,
+      "sha256": "1cb15be0d4b4ce0e76e70a412f0b0eb298824f623acb5f5a00dacf4376c425cb",
+      "sourceSha256": "1cb15be0d4b4ce0e76e70a412f0b0eb298824f623acb5f5a00dacf4376c425cb"
+    },
+    {
+      "path": "home/.omp/agent/skills/seaborn/references/plotting_functions.md",
+      "bytes": 6830,
+      "sha256": "1240e2b6abb9eb320f0f3c89e50dc6b93ee83e9b3f34a3b33f0b529881a55190",
+      "sourceSha256": "1240e2b6abb9eb320f0f3c89e50dc6b93ee83e9b3f34a3b33f0b529881a55190"
+    },
+    {
       "path": "home/.omp/agent/skills/search-first/SKILL.md",
       "bytes": 8210,
       "sha256": "76835db48dd910061d2e4271b1151793d2fddbabeb2d2866eed068b3580c55d5",
@@ -75975,6 +77091,72 @@
       "sourceSha256": "80d4d78268baea6d0d3754b231e7ac28a907cde555138d1a73e29b90e7d9d740"
     },
     {
+      "path": "home/.omp/agent/skills/shap/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/shap/SKILL.md",
+      "bytes": 16845,
+      "sha256": "d51c398d3503c62c5b1b4ae85c04279c94b563fe0249f0d3d9392d83a5b99c40",
+      "sourceSha256": "d51c398d3503c62c5b1b4ae85c04279c94b563fe0249f0d3d9392d83a5b99c40"
+    },
+    {
+      "path": "home/.omp/agent/skills/shap/references/data-maskers.md",
+      "bytes": 12197,
+      "sha256": "fcccfdd4f4450abafe87ee984fc437190598ba763598f07032f677a64a0b762c",
+      "sourceSha256": "fcccfdd4f4450abafe87ee984fc437190598ba763598f07032f677a64a0b762c"
+    },
+    {
+      "path": "home/.omp/agent/skills/shap/references/explainers.md",
+      "bytes": 18344,
+      "sha256": "21c46c045f46540cb5f2dc5f73932826097d1402cf3d6fde6c8fb0852387fb71",
+      "sourceSha256": "21c46c045f46540cb5f2dc5f73932826097d1402cf3d6fde6c8fb0852387fb71"
+    },
+    {
+      "path": "home/.omp/agent/skills/shap/references/migration.md",
+      "bytes": 10478,
+      "sha256": "2d354cb5e4ed75d00611158b017ff7c06418a889491dfbcc958c23667554e0f5",
+      "sourceSha256": "2d354cb5e4ed75d00611158b017ff7c06418a889491dfbcc958c23667554e0f5"
+    },
+    {
+      "path": "home/.omp/agent/skills/shap/references/modalities.md",
+      "bytes": 12945,
+      "sha256": "2abeca71a39e7fd8f63b425d5fa8a7f9e9b9c81a0a65d53318fb9e64087ced0f",
+      "sourceSha256": "2abeca71a39e7fd8f63b425d5fa8a7f9e9b9c81a0a65d53318fb9e64087ced0f"
+    },
+    {
+      "path": "home/.omp/agent/skills/shap/references/plots.md",
+      "bytes": 12942,
+      "sha256": "13a4b9def5a10b7d8c58a72b4f71ff95fbea50bbb4b79c6cace7f639cc68ddfa",
+      "sourceSha256": "13a4b9def5a10b7d8c58a72b4f71ff95fbea50bbb4b79c6cace7f639cc68ddfa"
+    },
+    {
+      "path": "home/.omp/agent/skills/shap/references/theory.md",
+      "bytes": 13321,
+      "sha256": "0402b78f869cfd41b51d0d63d36e88d311b6e14ff719ef0145ba01384ec0b728",
+      "sourceSha256": "0402b78f869cfd41b51d0d63d36e88d311b6e14ff719ef0145ba01384ec0b728"
+    },
+    {
+      "path": "home/.omp/agent/skills/shap/references/troubleshooting.md",
+      "bytes": 15053,
+      "sha256": "74eb73546d4ee4386413805e2ddd0b9eb7fb45b166bfb9c054a2c11f25b598da",
+      "sourceSha256": "74eb73546d4ee4386413805e2ddd0b9eb7fb45b166bfb9c054a2c11f25b598da"
+    },
+    {
+      "path": "home/.omp/agent/skills/shap/references/workflows.md",
+      "bytes": 20340,
+      "sha256": "40c756c4ec4b1b7fa63f917f1c5e15494811d5f648ca469597618b25bdb58689",
+      "sourceSha256": "40c756c4ec4b1b7fa63f917f1c5e15494811d5f648ca469597618b25bdb58689"
+    },
+    {
+      "path": "home/.omp/agent/skills/shap/scripts/tabular_report.py",
+      "bytes": 11664,
+      "sha256": "54bc0e8dae6441333efb909ecbd25f3ae2fc16092054f4848c45868ae42d2dd7",
+      "sourceSha256": "54bc0e8dae6441333efb909ecbd25f3ae2fc16092054f4848c45868ae42d2dd7"
+    },
+    {
       "path": "home/.omp/agent/skills/sharp-edges/LICENSE",
       "bytes": 20558,
       "sha256": "fcc8a87920214067b4f9f81aceec79d4593e70184c25fe81f0e880ab30347856",
@@ -76197,6 +77379,60 @@
       "sourceSha256": "d3b4d2a0d971e7f77b505c7023e74b0d21150479c7cce1aa536f64a923009828"
     },
     {
+      "path": "home/.omp/agent/skills/stable-baselines3/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/stable-baselines3/SKILL.md",
+      "bytes": 15244,
+      "sha256": "ab883b321367c9af5aeb1ee1334bdebef0ee3d790a7ed07766490f70337a2899",
+      "sourceSha256": "ab883b321367c9af5aeb1ee1334bdebef0ee3d790a7ed07766490f70337a2899"
+    },
+    {
+      "path": "home/.omp/agent/skills/stable-baselines3/references/algorithms.md",
+      "bytes": 13309,
+      "sha256": "0ff30159f3da0a635d8acb73e6c4eef61018ef9577b35e7c7510b7298f191f49",
+      "sourceSha256": "0ff30159f3da0a635d8acb73e6c4eef61018ef9577b35e7c7510b7298f191f49"
+    },
+    {
+      "path": "home/.omp/agent/skills/stable-baselines3/references/callbacks.md",
+      "bytes": 7195,
+      "sha256": "e5b1c029884fd81d1a44f1c344ebd2f225b23b844215d8b10d85f822242052a9",
+      "sourceSha256": "e5b1c029884fd81d1a44f1c344ebd2f225b23b844215d8b10d85f822242052a9"
+    },
+    {
+      "path": "home/.omp/agent/skills/stable-baselines3/references/custom_environments.md",
+      "bytes": 16136,
+      "sha256": "e17427307f830591fae2af0af2188273cc96fc9c69345fa2733f38c4637d5117",
+      "sourceSha256": "e17427307f830591fae2af0af2188273cc96fc9c69345fa2733f38c4637d5117"
+    },
+    {
+      "path": "home/.omp/agent/skills/stable-baselines3/references/vectorized_envs.md",
+      "bytes": 18574,
+      "sha256": "84453b1ba244da26244d4aff3d968bc5aba4ee248340fa368b649a2171c2aaef",
+      "sourceSha256": "84453b1ba244da26244d4aff3d968bc5aba4ee248340fa368b649a2171c2aaef"
+    },
+    {
+      "path": "home/.omp/agent/skills/stable-baselines3/scripts/custom_env_template.py",
+      "bytes": 10551,
+      "sha256": "0d9ac6fe1284c42e7fc21971db49bc2d4433ebf223a1aa43c7df0ea7789414ff",
+      "sourceSha256": "0d9ac6fe1284c42e7fc21971db49bc2d4433ebf223a1aa43c7df0ea7789414ff"
+    },
+    {
+      "path": "home/.omp/agent/skills/stable-baselines3/scripts/evaluate_agent.py",
+      "bytes": 4396,
+      "sha256": "f2fc17cb9227aab9932393dcd14bc1d7265187701b593efa5e6c137235715353",
+      "sourceSha256": "f2fc17cb9227aab9932393dcd14bc1d7265187701b593efa5e6c137235715353"
+    },
+    {
+      "path": "home/.omp/agent/skills/stable-baselines3/scripts/train_rl_agent.py",
+      "bytes": 4783,
+      "sha256": "551971916196b58d32fd73102083ed4d1982000cb97352d4f36e5c0ff2b2ebd5",
+      "sourceSha256": "551971916196b58d32fd73102083ed4d1982000cb97352d4f36e5c0ff2b2ebd5"
+    },
+    {
       "path": "home/.omp/agent/skills/stack-diagram/LICENSE",
       "bytes": 1241,
       "sha256": "791fd740e061b78d02f7eec4dd70701cfdff47cf844f9c4ce1a4e1b38ee04c42",
@@ -76321,6 +77557,162 @@
       "bytes": 7231,
       "sha256": "2b13b8ecc19b46455367c7e9e38178158650fdb9da064a18ca08d79905b758da",
       "sourceSha256": "2b13b8ecc19b46455367c7e9e38178158650fdb9da064a18ca08d79905b758da"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-analysis/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-analysis/SKILL.md",
+      "bytes": 24038,
+      "sha256": "c5db9b7dd0735ef56354cecc3f23469bdac7395e9416497ed767ce5643a6fdc8",
+      "sourceSha256": "c5db9b7dd0735ef56354cecc3f23469bdac7395e9416497ed767ce5643a6fdc8"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-analysis/references/assumptions_and_diagnostics.md",
+      "bytes": 15031,
+      "sha256": "c685336ae68b9f5959d552aac844c64991c5ce5429463659584aea0343f3994d",
+      "sourceSha256": "c685336ae68b9f5959d552aac844c64991c5ce5429463659584aea0343f3994d"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-analysis/references/bayesian_statistics.md",
+      "bytes": 14745,
+      "sha256": "14c51daa7723c75482d960b57d3a37846b11c91038dfe7665b6a06d0a97fd5c7",
+      "sourceSha256": "14c51daa7723c75482d960b57d3a37846b11c91038dfe7665b6a06d0a97fd5c7"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-analysis/references/effect_sizes_and_power.md",
+      "bytes": 21563,
+      "sha256": "b93f5044c22b09ebd2edf2668b83efb187d1cc31ed14db765acf6f3f77f10b72",
+      "sourceSha256": "b93f5044c22b09ebd2edf2668b83efb187d1cc31ed14db765acf6f3f77f10b72"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-analysis/references/reporting_standards.md",
+      "bytes": 21956,
+      "sha256": "a25b4c51530ff64292a10a9096b76347f804e89a73dd8037eb5d9acb26973fb4",
+      "sourceSha256": "a25b4c51530ff64292a10a9096b76347f804e89a73dd8037eb5d9acb26973fb4"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-analysis/references/test_selection_guide.md",
+      "bytes": 7083,
+      "sha256": "17f2898ccc5bae0cc331d1ea7b17cc4f43799e42cfb4d23d767adbcc3a76d066",
+      "sourceSha256": "17f2898ccc5bae0cc331d1ea7b17cc4f43799e42cfb4d23d767adbcc3a76d066"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-analysis/scripts/assumption_checks.py",
+      "bytes": 18739,
+      "sha256": "e5ad57f02fbacf303e3cf0e4633e36ef232f79535e39716e2bf49d0ee29ebb58",
+      "sourceSha256": "e5ad57f02fbacf303e3cf0e4633e36ef232f79535e39716e2bf49d0ee29ebb58"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-power/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-power/SKILL.md",
+      "bytes": 18059,
+      "sha256": "9ad02cb7057123a4611808d889db8f4974a931a4b09d9e72cd0e8f3be537af7b",
+      "sourceSha256": "9ad02cb7057123a4611808d889db8f4974a931a4b09d9e72cd0e8f3be537af7b"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-power/references/closed_form_recipes.md",
+      "bytes": 11359,
+      "sha256": "31a35f7607201d7022e2ca73291bcc04fd3a07ea68d11ac175235439cd7cdcd5",
+      "sourceSha256": "31a35f7607201d7022e2ca73291bcc04fd3a07ea68d11ac175235439cd7cdcd5"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-power/references/effect_sizes.md",
+      "bytes": 6244,
+      "sha256": "f45ead3b6f4070dd8b44c795742c48a1af44bf54df586d943945125633f67d78",
+      "sourceSha256": "f45ead3b6f4070dd8b44c795742c48a1af44bf54df586d943945125633f67d78"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-power/references/simulation_based_power.md",
+      "bytes": 10307,
+      "sha256": "5f4d5f8ac350a59f8523284adfe0c9e8604143016fb91976b470efb4fcbe2497",
+      "sourceSha256": "5f4d5f8ac350a59f8523284adfe0c9e8604143016fb91976b470efb4fcbe2497"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-power/scripts/power.py",
+      "bytes": 20419,
+      "sha256": "c2a3438235b4160d7738a7698795ba88a7e5aa39b42bbe246edd6f4714e9139c",
+      "sourceSha256": "c2a3438235b4160d7738a7698795ba88a7e5aa39b42bbe246edd6f4714e9139c"
+    },
+    {
+      "path": "home/.omp/agent/skills/statistical-power/scripts/simulate_power.py",
+      "bytes": 13507,
+      "sha256": "ac080b1151ae168772a53b64dfb6359e33b67e8d5352f045de1383c30655b238",
+      "sourceSha256": "ac080b1151ae168772a53b64dfb6359e33b67e8d5352f045de1383c30655b238"
+    },
+    {
+      "path": "home/.omp/agent/skills/statsmodels/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/statsmodels/SKILL.md",
+      "bytes": 12937,
+      "sha256": "fd9390102751eca3fed438ed9901834655df7380aa719ca027ec61dc9d09bcd3",
+      "sourceSha256": "fd9390102751eca3fed438ed9901834655df7380aa719ca027ec61dc9d09bcd3"
+    },
+    {
+      "path": "home/.omp/agent/skills/statsmodels/references/discrete_choice.md",
+      "bytes": 19393,
+      "sha256": "d8869f90e931bd606525577e935994ce87f19b58ab496da4d3d03851b6a5e36a",
+      "sourceSha256": "d8869f90e931bd606525577e935994ce87f19b58ab496da4d3d03851b6a5e36a"
+    },
+    {
+      "path": "home/.omp/agent/skills/statsmodels/references/glm.md",
+      "bytes": 19065,
+      "sha256": "59a9a450facf0ac7e676082568c66f64f88fec33d622254e589aa86426f6c8bc",
+      "sourceSha256": "59a9a450facf0ac7e676082568c66f64f88fec33d622254e589aa86426f6c8bc"
+    },
+    {
+      "path": "home/.omp/agent/skills/statsmodels/references/linear_models.md",
+      "bytes": 14499,
+      "sha256": "9b85abbeb8439bd14499de2e30c371576005452b344f8c4c464de29ec9c763b6",
+      "sourceSha256": "9b85abbeb8439bd14499de2e30c371576005452b344f8c4c464de29ec9c763b6"
+    },
+    {
+      "path": "home/.omp/agent/skills/statsmodels/references/model_selection.md",
+      "bytes": 3607,
+      "sha256": "234a257144b2ae8377fd5f223e4f9a2382a9113894c73d2d225f4b3c8ccffc78",
+      "sourceSha256": "234a257144b2ae8377fd5f223e4f9a2382a9113894c73d2d225f4b3c8ccffc78"
+    },
+    {
+      "path": "home/.omp/agent/skills/statsmodels/references/modeling_capabilities.md",
+      "bytes": 6412,
+      "sha256": "4be6edfc12ab68f326ac429cd3848fc06d18e90698ae419f31faa2af26db8d63",
+      "sourceSha256": "4be6edfc12ab68f326ac429cd3848fc06d18e90698ae419f31faa2af26db8d63"
+    },
+    {
+      "path": "home/.omp/agent/skills/statsmodels/references/quick_start_guide.md",
+      "bytes": 4959,
+      "sha256": "fa79b285fd8a6023359d315ba50a546ecb5c74d85dcfa362b7eb48ad584aaa4e",
+      "sourceSha256": "fa79b285fd8a6023359d315ba50a546ecb5c74d85dcfa362b7eb48ad584aaa4e"
+    },
+    {
+      "path": "home/.omp/agent/skills/statsmodels/references/review.md",
+      "bytes": 7121,
+      "sha256": "1b7c93d548e240fe6b7ba8d6d761c9f820aa41b85605879226675ef38121b9a2",
+      "sourceSha256": "1b7c93d548e240fe6b7ba8d6d761c9f820aa41b85605879226675ef38121b9a2"
+    },
+    {
+      "path": "home/.omp/agent/skills/statsmodels/references/stats_diagnostics.md",
+      "bytes": 24970,
+      "sha256": "3d3aabdf7a939ca60cfdf81939770dd74d16c54bf6ed927e33f04b44adc2ebeb",
+      "sourceSha256": "3d3aabdf7a939ca60cfdf81939770dd74d16c54bf6ed927e33f04b44adc2ebeb"
+    },
+    {
+      "path": "home/.omp/agent/skills/statsmodels/references/time_series.md",
+      "bytes": 22582,
+      "sha256": "430debdc9e6f648cca349d21bb225b606fea9ec234f90f233cb3f73dc453cc99",
+      "sourceSha256": "430debdc9e6f648cca349d21bb225b606fea9ec234f90f233cb3f73dc453cc99"
     },
     {
       "path": "home/.omp/agent/skills/supabase-postgres-best-practices/LICENSE",
@@ -77157,6 +78549,138 @@
       "sourceSha256": "183648163026dd5eeba3df5effa335b55ba333c3ee1fe215278605e55f40a52a"
     },
     {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/SKILL.md",
+      "bytes": 9692,
+      "sha256": "f1858b579d1abb88b984ed4e8d536eae497024f090595f079a5bd54ad8c5a7d3",
+      "sourceSha256": "f1858b579d1abb88b984ed4e8d536eae497024f090595f079a5bd54ad8c5a7d3"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/examples/anomaly-detection/detect_anomalies.py",
+      "bytes": 18450,
+      "sha256": "2825fd51e7e3851130addabaa40b21659b84b4a7944a92dd63685599bd7eceb0",
+      "sourceSha256": "2825fd51e7e3851130addabaa40b21659b84b4a7944a92dd63685599bd7eceb0"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/examples/covariates-forecasting/demo_covariates.py",
+      "bytes": 19626,
+      "sha256": "bb694ede491ad3ba87ee5bde94b836197d26e0af523e05ff725923f3b3e8302d",
+      "sourceSha256": "bb694ede491ad3ba87ee5bde94b836197d26e0af523e05ff725923f3b3e8302d"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/examples/global-temperature/README.md",
+      "bytes": 1798,
+      "sha256": "c3e1fd4e3ceae1a28948373129bc860559db5572502914fd6fa90c61ea356b4f",
+      "sourceSha256": "c3e1fd4e3ceae1a28948373129bc860559db5572502914fd6fa90c61ea356b4f"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/examples/global-temperature/generate_animation_data.py",
+      "bytes": 2722,
+      "sha256": "e9f572f41c488724ee20f3783b9c09b92607368318d9cf1778ef93db69d4c705",
+      "sourceSha256": "e9f572f41c488724ee20f3783b9c09b92607368318d9cf1778ef93db69d4c705"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/examples/global-temperature/generate_gif.py",
+      "bytes": 7592,
+      "sha256": "895264b86f2059f39a416d3ad4d4d597d135c9e7ca4d45a28a7bce13a38d4b18",
+      "sourceSha256": "895264b86f2059f39a416d3ad4d4d597d135c9e7ca4d45a28a7bce13a38d4b18"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/examples/global-temperature/generate_html.py",
+      "bytes": 22470,
+      "sha256": "6db70ad1832beeab1e337d84f367a882d6b1bbdc3dfb131a9943c50e79f2358e",
+      "sourceSha256": "6db70ad1832beeab1e337d84f367a882d6b1bbdc3dfb131a9943c50e79f2358e"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/examples/global-temperature/run_example.sh",
+      "bytes": 443,
+      "sha256": "23564d7d64de86de6df7f6b68982e534340b84a7d97f23503836f63870bc93a7",
+      "sourceSha256": "23564d7d64de86de6df7f6b68982e534340b84a7d97f23503836f63870bc93a7"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/examples/global-temperature/run_forecast.py",
+      "bytes": 2685,
+      "sha256": "f2c03a0ee76a7d55b48b80d1de9b50c817ed1f37514154adc045c14fab615634",
+      "sourceSha256": "f2c03a0ee76a7d55b48b80d1de9b50c817ed1f37514154adc045c14fab615634"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/examples/global-temperature/temperature_anomaly.csv",
+      "bytes": 628,
+      "sha256": "6348068ae49f1956e21ef820668868f8d7a0b5b4d2c891e2d1d22bc11586d72e",
+      "sourceSha256": "6348068ae49f1956e21ef820668868f8d7a0b5b4d2c891e2d1d22bc11586d72e"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/examples/global-temperature/visualize_forecast.py",
+      "bytes": 4024,
+      "sha256": "10211a9a40833df423a70b01bac0103cf4daa962ebbf6efb04ba0f747dabbbfc",
+      "sourceSha256": "10211a9a40833df423a70b01bac0103cf4daa962ebbf6efb04ba0f747dabbbfc"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/references/api_reference.md",
+      "bytes": 6352,
+      "sha256": "efcd12d5da09b1380cf408a34454e827b373c5e3bf94467c2fe98e853c11b1e6",
+      "sourceSha256": "efcd12d5da09b1380cf408a34454e827b373c5e3bf94467c2fe98e853c11b1e6"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/references/data_preparation.md",
+      "bytes": 3555,
+      "sha256": "2e6d79b034ccd96ebb482333365e65ce788bd7fa1fe0a47a8e2d88cef7da5f4a",
+      "sourceSha256": "2e6d79b034ccd96ebb482333365e65ce788bd7fa1fe0a47a8e2d88cef7da5f4a"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/references/examples_and_validation.md",
+      "bytes": 3264,
+      "sha256": "1ed656e858f916463ec27975ecdccb56aa6af9684278c66c0ebf5b2b03c71527",
+      "sourceSha256": "1ed656e858f916463ec27975ecdccb56aa6af9684278c66c0ebf5b2b03c71527"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/references/output_and_config.md",
+      "bytes": 2413,
+      "sha256": "af3b7007197dcf6e5c282d8a40efcd8091b858f97b2368fb7c161b9a070b590e",
+      "sourceSha256": "af3b7007197dcf6e5c282d8a40efcd8091b858f97b2368fb7c161b9a070b590e"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/references/performance_tuning.md",
+      "bytes": 1786,
+      "sha256": "4b67ec4bca1afd8d12befa19af138fd847775b8b8d58b7e053df6338b1ddf186",
+      "sourceSha256": "4b67ec4bca1afd8d12befa19af138fd847775b8b8d58b7e053df6338b1ddf186"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/references/system_requirements.md",
+      "bytes": 3258,
+      "sha256": "ab365b4afcac13a504295c42e7cd28069491c2df5b791356b382b05e0bf9feb2",
+      "sourceSha256": "ab365b4afcac13a504295c42e7cd28069491c2df5b791356b382b05e0bf9feb2"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/references/timesfm3.md",
+      "bytes": 4405,
+      "sha256": "beab7544851a40b932fd34872a6dbd9933f31b855d7b1233e76089e904f548fd",
+      "sourceSha256": "beab7544851a40b932fd34872a6dbd9933f31b855d7b1233e76089e904f548fd"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/references/workflows.md",
+      "bytes": 2862,
+      "sha256": "8a2f6b2b8997050e1e01586cc2a77dd90f62b2e3a1517b2f73e92620417114ad",
+      "sourceSha256": "8a2f6b2b8997050e1e01586cc2a77dd90f62b2e3a1517b2f73e92620417114ad"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/scripts/check_system.py",
+      "bytes": 17359,
+      "sha256": "4adc0e691e2401ff9c9a119f28900516491625c8756da606b2b40a4e79277048",
+      "sourceSha256": "4adc0e691e2401ff9c9a119f28900516491625c8756da606b2b40a4e79277048"
+    },
+    {
+      "path": "home/.omp/agent/skills/timesfm-forecasting/scripts/forecast_csv.py",
+      "bytes": 11495,
+      "sha256": "6d2864e35c21557aeaf87654e2f110b9be3a24498c7604d7aca3d1b79f992cab",
+      "sourceSha256": "6d2864e35c21557aeaf87654e2f110b9be3a24498c7604d7aca3d1b79f992cab"
+    },
+    {
       "path": "home/.omp/agent/skills/to-questionnaire/LICENSE",
       "bytes": 1068,
       "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5",
@@ -77173,6 +78697,60 @@
       "bytes": 166,
       "sha256": "9e8a06c38c8842eea8d4922cb9d1ead8e3ace647bab259b943c994a1b4742bc2",
       "sourceSha256": "9e8a06c38c8842eea8d4922cb9d1ead8e3ace647bab259b943c994a1b4742bc2"
+    },
+    {
+      "path": "home/.omp/agent/skills/torch-geometric/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/torch-geometric/SKILL.md",
+      "bytes": 22961,
+      "sha256": "0d87a75e7547dce97904d6b6b92b0729054e2031096cb38c3c187614e46af1b1",
+      "sourceSha256": "0d87a75e7547dce97904d6b6b92b0729054e2031096cb38c3c187614e46af1b1"
+    },
+    {
+      "path": "home/.omp/agent/skills/torch-geometric/references/custom_datasets.md",
+      "bytes": 10954,
+      "sha256": "50882e4c620d866b68f8c37bb8aa00c14f5fe3e53dcdd6031a85fefb76d6f1cb",
+      "sourceSha256": "50882e4c620d866b68f8c37bb8aa00c14f5fe3e53dcdd6031a85fefb76d6f1cb"
+    },
+    {
+      "path": "home/.omp/agent/skills/torch-geometric/references/explainability.md",
+      "bytes": 9026,
+      "sha256": "86d2c9d69a21be69b5bbaddbe6185f2cd47001409fd0a711deb9d8ee72ea0bf4",
+      "sourceSha256": "86d2c9d69a21be69b5bbaddbe6185f2cd47001409fd0a711deb9d8ee72ea0bf4"
+    },
+    {
+      "path": "home/.omp/agent/skills/torch-geometric/references/heterogeneous.md",
+      "bytes": 9589,
+      "sha256": "b76dac60e8206be8db2c8280335ddbddf3e2aaec55724ceb653ef378ea214c32",
+      "sourceSha256": "b76dac60e8206be8db2c8280335ddbddf3e2aaec55724ceb653ef378ea214c32"
+    },
+    {
+      "path": "home/.omp/agent/skills/torch-geometric/references/link_prediction.md",
+      "bytes": 11044,
+      "sha256": "8df2ca1d29b82c31443c923a5450b4f3845edbc93856af13d696cda2056d76a0",
+      "sourceSha256": "8df2ca1d29b82c31443c923a5450b4f3845edbc93856af13d696cda2056d76a0"
+    },
+    {
+      "path": "home/.omp/agent/skills/torch-geometric/references/message_passing.md",
+      "bytes": 5241,
+      "sha256": "d126711ad73fc0e546a23ec1481b2ade1cf66aff2ca636f494cdc8b9771c0a57",
+      "sourceSha256": "d126711ad73fc0e546a23ec1481b2ade1cf66aff2ca636f494cdc8b9771c0a57"
+    },
+    {
+      "path": "home/.omp/agent/skills/torch-geometric/references/review.md",
+      "bytes": 7181,
+      "sha256": "d319b1062b9331c522f3f7e07af1f5c057be8567979463f191163a6815f61259",
+      "sourceSha256": "d319b1062b9331c522f3f7e07af1f5c057be8567979463f191163a6815f61259"
+    },
+    {
+      "path": "home/.omp/agent/skills/torch-geometric/references/scaling.md",
+      "bytes": 11605,
+      "sha256": "039315a6190eea0ecb2305ce3556c718daafe6b6d8e874a9d416cd80bfa929db",
+      "sourceSha256": "039315a6190eea0ecb2305ce3556c718daafe6b6d8e874a9d416cd80bfa929db"
     },
     {
       "path": "home/.omp/agent/skills/train-sentence-transformers/LICENSE",
@@ -77809,6 +79387,24 @@
       "bytes": 52064,
       "sha256": "718ad4cbb227436015c9c2bc80fc583d6ed738b01c1a940ef85e350780d99f58",
       "sourceSha256": "718ad4cbb227436015c9c2bc80fc583d6ed738b01c1a940ef85e350780d99f58"
+    },
+    {
+      "path": "home/.omp/agent/skills/umap-learn/LICENSE.upstream.md",
+      "bytes": 1088,
+      "sha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f",
+      "sourceSha256": "5c793d8fe1c553d49c305f3c178ac360b6d32607bdf1bca06b10d3ba9881d78f"
+    },
+    {
+      "path": "home/.omp/agent/skills/umap-learn/SKILL.md",
+      "bytes": 22027,
+      "sha256": "b3b7f08e0fbe1e0480de74cff6f4d9494f5563ba30044860e50efa6935e74ec3",
+      "sourceSha256": "b3b7f08e0fbe1e0480de74cff6f4d9494f5563ba30044860e50efa6935e74ec3"
+    },
+    {
+      "path": "home/.omp/agent/skills/umap-learn/references/api_reference.md",
+      "bytes": 29089,
+      "sha256": "cf818de816b5a3ca60e4810f2d3332cc9618591671331d1bd929be1a66f22757",
+      "sourceSha256": "cf818de816b5a3ca60e4810f2d3332cc9618591671331d1bd929be1a66f22757"
     },
     {
       "path": "home/.omp/agent/skills/understand-chat/LICENSE",
@@ -78631,6 +80227,18 @@
       "bytes": 1531,
       "sha256": "eb3ceb25486d98cf8a1fe87736de90de0cc90235e8dd130f7be21143d270bce5",
       "sourceSha256": "eb3ceb25486d98cf8a1fe87736de90de0cc90235e8dd130f7be21143d270bce5"
+    },
+    {
+      "path": "home/.omp/agent/skills/xgboost-lightgbm/LICENSE.upstream",
+      "bytes": 1077,
+      "sha256": "5ca2920d4f56954100c8f365461aba7b6c6154da49734f7b2703d9275ad49d11",
+      "sourceSha256": "5ca2920d4f56954100c8f365461aba7b6c6154da49734f7b2703d9275ad49d11"
+    },
+    {
+      "path": "home/.omp/agent/skills/xgboost-lightgbm/SKILL.md",
+      "bytes": 27242,
+      "sha256": "71825ca05fcc8beb2bb47d326327e3a56e7a2d9912977dc087c1c6bc09962774",
+      "sourceSha256": "71825ca05fcc8beb2bb47d326327e3a56e7a2d9912977dc087c1c6bc09962774"
     },
     {
       "path": "home/.omp/agent/skills/xlsx/LICENSE.txt",
@@ -79766,7 +81374,7 @@
     "terraform": "1.17.3",
     "terraform-ls": "0.39.1."
   },
-  "updatedAt": "2026-12-02T19:27:00.639Z",
+  "updatedAt": "2026-12-10T12:26:16.768Z",
   "credentialScan": {
     "status": "Historical screening retained; latest screening covers only the changed text payload and README.",
     "rules": [
@@ -79778,6 +81386,12 @@
       "url-credential"
     ],
     "reviewedExamples": [
+      {
+        "path": "home/.omp/agent/skills/rag-implementation/references/details.md",
+        "rule": "url-credential",
+        "sha256": "e855f225d07ee7c60edc2a028c081e5c4e2e6ba405c89d04bcf9def1a75f66b3",
+        "reason": "Upstream example placeholder postgresql+psycopg://user:pass@localhost, not a credential"
+      },
       {
         "path": "home/.omp/agent/ecosystem/runtime/offline-smoke.ts",
         "rule": "private-key",
@@ -79799,9 +81413,9 @@
     ],
     "limit": "Pattern-based check, not proof of absence of secrets or personal data",
     "latestScoped": {
-      "date": "2026-12-02",
+      "date": "2026-12-10",
       "scope": "All selected text files by scripts/snapshot.mjs before writing; run fails on any unreviewed match. No raw values printed.",
-      "filesScanned": 13285,
+      "filesScanned": 13553,
       "rules": [
         "github-token",
         "provider-key",
@@ -81464,9 +83078,9 @@
     "ponytail": "5.3.2"
   },
   "snapshotUpdate": {
-    "date": "2026-12-02",
-    "added": 2,
-    "updated": 0,
+    "date": "2026-12-10",
+    "added": 268,
+    "updated": 5,
     "removed": 0,
     "generator": "scripts/snapshot.mjs",
     "hostVersions": {
@@ -81511,7 +83125,7 @@
     },
     "credentialsCaptured": false,
     "credentialScan": {
-      "filesScanned": 13285,
+      "filesScanned": 13553,
       "rules": [
         "github-token",
         "provider-key",
@@ -81522,7 +83136,7 @@
         "bearer-token"
       ],
       "unclassifiedMatches": 0,
-      "reviewedFalsePositives": 8
+      "reviewedFalsePositives": 9
     },
     "verification": {
       "snapshot": "node scripts/verify-snapshot.mjs --self-test && node scripts/verify-snapshot.mjs",
@@ -81939,6 +83553,73 @@
         ],
         "unclassifiedMatches": 0,
         "reviewedFalsePositives": 8
+      },
+      "verification": {
+        "snapshot": "node scripts/verify-snapshot.mjs --self-test && node scripts/verify-snapshot.mjs",
+        "idempotent": "node scripts/snapshot.mjs --dry-run reports 0 changes",
+        "cleanMachineRestore": "not-tested"
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "added": 268,
+      "updated": 5,
+      "removed": 0,
+      "generator": "scripts/snapshot.mjs",
+      "hostVersions": {
+        "omp": "19.4.1",
+        "node": "24.23.0",
+        "bun": "1.4.5",
+        "git": "2.56.1.windows.1",
+        "gh": "2.106.0",
+        "python": "3.14.10",
+        "rea-agents": "7.0.0",
+        "context7": "4.9.2",
+        "semgrep": "1.187.0",
+        "rtk": "1.3.0",
+        "ponytail": "5.3.3",
+        "supermemory-sdk": "5.1.2",
+        "hyperframes": "0.10.7",
+        "last30days": "4.8.1",
+        "graphify": "0.9.124",
+        "spec-kit": "1.4.6",
+        "modern-web-guidance": "1.0.3",
+        "ars": "3.24.5",
+        "impeccable-skill": "4.13.0",
+        "humanizer-id-skill": "2.6.0",
+        "humanizer-skill": "4.0.0",
+        "stack-diagram-skill": "0.8.0",
+        "antislop-skill": "4.0.1",
+        "seo-skills": "2.7.1",
+        "marketing-skills": "2.14.25",
+        "e2e": "0.26.0",
+        "e2e-web": "0.17.1",
+        "figcraft": "0.18.1",
+        "chrome-devtools-mcp": "1.15.0",
+        "shadcn": "4.23.1",
+        "terraform-mcp-server": "1.4.1",
+        "mcp-grafana": "2.4.0",
+        "publish-or-perish": "1.0.0",
+        "trivy": "0.77.0",
+        "osv-scanner": "2.7.1",
+        "gitleaks": "8.30.1",
+        "terraform": "1.17.3",
+        "terraform-ls": "0.39.1."
+      },
+      "credentialsCaptured": false,
+      "credentialScan": {
+        "filesScanned": 13553,
+        "rules": [
+          "github-token",
+          "provider-key",
+          "aws-access-key",
+          "private-key",
+          "jwt",
+          "url-credential",
+          "bearer-token"
+        ],
+        "unclassifiedMatches": 0,
+        "reviewedFalsePositives": 9
       },
       "verification": {
         "snapshot": "node scripts/verify-snapshot.mjs --self-test && node scripts/verify-snapshot.mjs",

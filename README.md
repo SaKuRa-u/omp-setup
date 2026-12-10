@@ -40,7 +40,7 @@ Sumber kebenaran di dalam payload: [ACTIVE.md](home/.omp/agent/ecosystem/ACTIVE.
 ## Status — 3 Desember 2026
 
 - OMP 19.4.1, model Claude (Opus 5.5 utama, Sonnet 5.5 worker, Haiku 5.5 ringan).
-- 220 skill; MCP: Publish or Perish, Context7, Semgrep, Chrome DevTools, shadcn, Terraform, Better Auth, Hugging Face, OpenAlex, uberdesigner; Grafana dan REA terdaftar tetapi nonaktif (REA diaktifkan per proyek).
+- 250 skill, termasuk 30 skill ML, data science dan AI (10 Desember 2026: scikit-learn, XGBoost/LightGBM, pandas/polars, statistik, time series, PyTorch, RAG, evaluasi LLM, MLFlow); MCP: Publish or Perish, Context7, Semgrep, Chrome DevTools, shadcn, Terraform, Better Auth, Hugging Face, OpenAlex, uberdesigner; Grafana dan REA terdaftar tetapi nonaktif (REA diaktifkan per proyek).
 - CLI: Trivy, osv-scanner, gitleaks, zizmor, SkillSpector, Terraform, terraform-ls; LSP TypeScript, Tailwind, Astro, YAML, Docker, gopls.
 - Gate OMP: `RULES.md`, persetujuan untuk perintah berisiko, folder kredensial dilindungi, redaksi secret, rules anti-slop, reviewer akhir.
 - Pipeline proyek dan taste pack: lihat [docs/WORKFLOW.md](docs/WORKFLOW.md).

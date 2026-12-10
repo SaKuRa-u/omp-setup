@@ -7,8 +7,8 @@ modelRoles:
   vision: "@default"
   commit: "@smol"
   judge: anthropic/claude-haiku-5-5
-  default: anthropic/claude-opus-5-5
   advisor: "@task"
+  default: anthropic/claude-opus-5-5
 symbolPreset: ascii
 composer:
   shape: claude
@@ -108,6 +108,6 @@ codexResets:
 update:
   auto: true
 secrets:
-  enabled: true
+  enabled: on
 advisor:
   enabled: true

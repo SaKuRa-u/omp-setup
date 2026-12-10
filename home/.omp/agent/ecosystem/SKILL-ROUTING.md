@@ -77,6 +77,11 @@ Hasil audit mandiri 199 skill: [laporan per skill](https://github.com/SaKuRa-u/o
 | Dokumen | `docx`/`pdf`/`xlsx` Anthropic (baru) ; PPTX tetap DeckCraft CLI | — | Menggantikan `agency-document-generator` (2,3 KB, tanpa gerbang) |
 | Konteks/AGENTS/skill | `context-engineering` / `writing-for-agents` / `skill-creator` / `check-skills` | `prompt-master` | |
 | Memory | `supermemory-v5` | — | |
+| ML klasik / tabular | `scikit-learn` | `pandas-pro` atau `polars` (data), `xgboost-lightgbm`, `shap`, `scikit-survival` (survival), `umap-learn`, `networkx` | Pipeline, CV, metrik, leakage; baru 10 Des |
+| Data science / statistik | `exploratory-data-analysis` (EDA) / `statistical-analysis` (uji/inferensi) | `statsmodels`, `pymc` (Bayesian), `statistical-power`, `experimental-design`, `dask` (data > RAM), `matplotlib`, `seaborn` | Inferensi dan desain studi; `scientific-critical-thinking` untuk menilai klaim |
+| Time series | `aeon` | `statsmodels` (ARIMA/ETS), `timesfm-forecasting` (zero-shot) | |
+| Deep learning | `pytorch-patterns` | `pytorch-lightning`, `torch-geometric` (graf), `stable-baselines3` (RL), `optimize-for-gpu`, `computer-vision-opencv` | LLM/embedding tetap `trl-training`/`train-sentence-transformers` |
+| Aplikasi & evaluasi LLM | `rag-implementation` / `llm-evaluation` | `mlflow-evaluation`, `mlflow-onboarding` (tracking/tracing ML maupun GenAI), `mlflow-docs`, `huggingface-community-evals` (benchmark model Hub), `huggingface-local-models` | Riset/paper ML tetap tim Akademik; reproduksi repo = `ai-research-reproduction` |
 
 ### Skill tersembunyi flag vendor, batas efek, dan konfigurasi
 
@@ -93,6 +98,7 @@ Hasil audit mandiri 199 skill: [laporan per skill](https://github.com/SaKuRa-u/o
   - `marketing-loops`: rancangan/simulasi otomatis; aktivasi jadwal butuh izin.
   - `understand-*`: hanya bila `.understand-anything/` sudah ada; selain itu `graphify`/LSP.
   - `agent-reach`: dicabut 2 Desember (permintaan pengguna); riset web memakai `last30days`, `context7-docs`, dan tool web native.
+  - Skill ML/DS 10 Des (`sources/ml-skills-20261210/`, `selection.txt`): `uv pip install` di dalamnya = rencana dependency proyek di venv proyek, bukan global; jalankan setelah disetujui. `timesfm-forecasting` mengunduh bobot HF (TimesFM 3.0 nonkomersial). `dask`/`mlflow-*`: cluster atau server remote, cloud storage, dan SageMaker butuh izin; `mlflow-sagemaker` sengaja tidak dipasang.
 - `ignoredSkills` tambah `agency-document-generator` setelah skill dokumen Anthropic terpasang.
 - `task.agentModelOverrides.scout`: `@smol:low` → `@task:low` (Sonnet 1M). Alasan: Haiku 5.5 hanya 100K, baseline prompt subagen ±45–55K token; `scout` membaca luas. `sonic` tetap Haiku.
 
