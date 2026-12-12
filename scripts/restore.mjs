@@ -220,7 +220,7 @@ function userEnvStep() {
   }
   // One PATH write with every missing entry; separate writes would each start from the old value.
   if (added.length) changes.push({ name: 'Path', type: pathNow?.type ?? 'REG_EXPAND_SZ', value: parts.join(';'), what: `append ${added.join(', ')}` });
-  for (const [k, v] of Object.entries(spec.telemetry.userEnv)) if (regGet(k)?.value !== v) changes.push({ name: k, type: 'REG_SZ', value: v, what: `set ${k}=${v}` });
+  for (const [k, v] of Object.entries(spec.telemetry.userEnv).map(([k, v]) => [k, ex(v)])) if (regGet(k)?.value !== v) changes.push({ name: k, type: 'REG_SZ', value: v, what: `set ${k}=${v}` });
   if (!changes.length) return log('user PATH/env: already set');
   if (!opt.apply || !canWrite) return log(`user PATH/env: ${opt.apply ? 'NOT changed (--home differs from the real home or not Windows); do manually' : 'would'}: ${changes.map(c => c.what).join('; ')}`);
   mkdir(backupDir);

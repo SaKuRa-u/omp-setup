@@ -38,6 +38,8 @@ proyek/
 
 Nama file mengikuti konvensi Spec Kit; `threat-model.md` adalah tambahan pipeline ini.
 
+**Spec Kit berjalan otomatis.** Agen menjalankan `specify init` (integrasi `omp`, preset lokal `omp-pipeline`) saat proyek belum punya `.specify/`, lalu constitution → specify → plan → tasks → analyze → implement → converge tanpa kamu mengetik `/speckit.*`. Agen berhenti hanya untuk sign-off `spec.md`, pertanyaan clarify yang tak terjawab dari konteks, dependency baru, dan permission gate. Preset menambahkan Abuse Cases, E2E stubs, threat model, kontrak API, design system/library, visual gates, dan aturan check per task ke template bawaan.
+
 ## Fase dan gate
 
 | Fase | Yang dihasilkan | Gate |

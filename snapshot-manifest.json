@@ -1402,9 +1402,9 @@
     },
     {
       "path": "home/.omp/agent/AGENTS.md",
-      "bytes": 5875,
-      "sha256": "c0be46c3be4495fd8b847750ac56666d2c300a5d41c4f2f679fb06fab4788e79",
-      "sourceSha256": "c0be46c3be4495fd8b847750ac56666d2c300a5d41c4f2f679fb06fab4788e79"
+      "bytes": 6030,
+      "sha256": "5fbd860079356104753d23492c63cd475f5dc26dfd16afe74e39730f0a04b5d1",
+      "sourceSha256": "5fbd860079356104753d23492c63cd475f5dc26dfd16afe74e39730f0a04b5d1"
     },
     {
       "path": "home/.omp/agent/RULES.md",
@@ -1468,9 +1468,9 @@
     },
     {
       "path": "home/.omp/agent/ecosystem/ACTIVE.md",
-      "bytes": 6073,
-      "sha256": "8c7d0243b3c025e418a75c5b03c8283bcaca7eb750e7cc0168257a431545597a",
-      "sourceSha256": "8c7d0243b3c025e418a75c5b03c8283bcaca7eb750e7cc0168257a431545597a"
+      "bytes": 6282,
+      "sha256": "b046915ee6c3092a8696ce4de88a9b89db9ee8b2a178e01d48c18cb7cad26a32",
+      "sourceSha256": "b046915ee6c3092a8696ce4de88a9b89db9ee8b2a178e01d48c18cb7cad26a32"
     },
     {
       "path": "home/.omp/agent/ecosystem/AGENCY-AGENTS-PROPOSAL.md",
@@ -1504,9 +1504,9 @@
     },
     {
       "path": "home/.omp/agent/ecosystem/SKILL-ROUTING.md",
-      "bytes": 47254,
-      "sha256": "4721e01461ac0a12551e1ea23a77911c2008144e9ff428733c18182512a246a0",
-      "sourceSha256": "e2d7700de501fbfc95de1e2a1dfb716ed0ea1a60f69985d271815b74344dd195"
+      "bytes": 51118,
+      "sha256": "67cfa94886fefeadc7b8e09379e7fade90b00de908512431971431747ecf6bff",
+      "sourceSha256": "8025028f93952bdb1771abd154e9c7ea6ad3a9706f7b0d10f5b25b6189e2a660"
     },
     {
       "path": "home/.omp/agent/ecosystem/WAVE1.md",
@@ -3121,6 +3121,12 @@
       "bytes": 59,
       "sha256": "a27932779170a78b04ae17c88b2cf0a3455deb693f0161abcf27e09a1fa76b7f",
       "sourceSha256": "a27932779170a78b04ae17c88b2cf0a3455deb693f0161abcf27e09a1fa76b7f"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/runtime/bin/specify.cmd",
+      "bytes": 65,
+      "sha256": "1192f2d07c2e353513d3cfb979d3d5f540fe8c565258103f268a7000e3bf0e1e",
+      "sourceSha256": "1192f2d07c2e353513d3cfb979d3d5f540fe8c565258103f268a7000e3bf0e1e"
     },
     {
       "path": "home/.omp/agent/ecosystem/runtime/bin/terraform-ls.cmd",
@@ -54975,6 +54981,36 @@
       "sourceSha256": "eed963ac0e10248cbff544df5cc73ceb8d0624b53b0d5c0ea6a771a3b8cc1b8a"
     },
     {
+      "path": "home/.omp/agent/ecosystem/spec-kit-preset/preset.yml",
+      "bytes": 1143,
+      "sha256": "c5933e3567ddd5b73c093fcdf4b5af494c9605595d054475122faa9138db72a9",
+      "sourceSha256": "c5933e3567ddd5b73c093fcdf4b5af494c9605595d054475122faa9138db72a9"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/spec-kit-preset/templates/constitution-append.md",
+      "bytes": 516,
+      "sha256": "df23687f020a7ee10fad82d7f13e61c5fed222c6537aa10ca9c0399b6726ff82",
+      "sourceSha256": "df23687f020a7ee10fad82d7f13e61c5fed222c6537aa10ca9c0399b6726ff82"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/spec-kit-preset/templates/plan-append.md",
+      "bytes": 1173,
+      "sha256": "79778f661dc661626fb64ce75f46c120f21ac2136bcc02d0fb1c7d11ae735b85",
+      "sourceSha256": "79778f661dc661626fb64ce75f46c120f21ac2136bcc02d0fb1c7d11ae735b85"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/spec-kit-preset/templates/spec-append.md",
+      "bytes": 881,
+      "sha256": "d58a904211ec436be347d7d29664fe70af1dac51177675a6e4941e809bc41474",
+      "sourceSha256": "d58a904211ec436be347d7d29664fe70af1dac51177675a6e4941e809bc41474"
+    },
+    {
+      "path": "home/.omp/agent/ecosystem/spec-kit-preset/templates/tasks-append.md",
+      "bytes": 407,
+      "sha256": "319e28793e879404608912036c4aea600cb34a3c2bed486a2c93c084144b43db",
+      "sourceSha256": "319e28793e879404608912036c4aea600cb34a3c2bed486a2c93c084144b43db"
+    },
+    {
       "path": "home/.omp/agent/ecosystem/taste-pack/README.md",
       "bytes": 1509,
       "sha256": "600737c7860c2642eec63e9495b850d8bd9f681c8690c6aab8dc7b08101d70cc",
@@ -81374,7 +81410,7 @@
     "terraform": "1.17.3",
     "terraform-ls": "0.39.1."
   },
-  "updatedAt": "2026-12-10T12:26:16.768Z",
+  "updatedAt": "2026-12-12T04:21:18.248Z",
   "credentialScan": {
     "status": "Historical screening retained; latest screening covers only the changed text payload and README.",
     "rules": [
@@ -81413,9 +81449,9 @@
     ],
     "limit": "Pattern-based check, not proof of absence of secrets or personal data",
     "latestScoped": {
-      "date": "2026-12-10",
+      "date": "2026-12-12",
       "scope": "All selected text files by scripts/snapshot.mjs before writing; run fails on any unreviewed match. No raw values printed.",
-      "filesScanned": 13553,
+      "filesScanned": 13559,
       "rules": [
         "github-token",
         "provider-key",
@@ -83078,9 +83114,9 @@
     "ponytail": "5.3.2"
   },
   "snapshotUpdate": {
-    "date": "2026-12-10",
-    "added": 268,
-    "updated": 5,
+    "date": "2026-12-12",
+    "added": 6,
+    "updated": 3,
     "removed": 0,
     "generator": "scripts/snapshot.mjs",
     "hostVersions": {
@@ -83125,7 +83161,7 @@
     },
     "credentialsCaptured": false,
     "credentialScan": {
-      "filesScanned": 13553,
+      "filesScanned": 13559,
       "rules": [
         "github-token",
         "provider-key",
@@ -83609,6 +83645,73 @@
       "credentialsCaptured": false,
       "credentialScan": {
         "filesScanned": 13553,
+        "rules": [
+          "github-token",
+          "provider-key",
+          "aws-access-key",
+          "private-key",
+          "jwt",
+          "url-credential",
+          "bearer-token"
+        ],
+        "unclassifiedMatches": 0,
+        "reviewedFalsePositives": 9
+      },
+      "verification": {
+        "snapshot": "node scripts/verify-snapshot.mjs --self-test && node scripts/verify-snapshot.mjs",
+        "idempotent": "node scripts/snapshot.mjs --dry-run reports 0 changes",
+        "cleanMachineRestore": "not-tested"
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "added": 6,
+      "updated": 3,
+      "removed": 0,
+      "generator": "scripts/snapshot.mjs",
+      "hostVersions": {
+        "omp": "19.4.1",
+        "node": "24.23.0",
+        "bun": "1.4.5",
+        "git": "2.56.1.windows.1",
+        "gh": "2.106.0",
+        "python": "3.14.10",
+        "rea-agents": "7.0.0",
+        "context7": "4.9.2",
+        "semgrep": "1.187.0",
+        "rtk": "1.3.0",
+        "ponytail": "5.3.3",
+        "supermemory-sdk": "5.1.2",
+        "hyperframes": "0.10.7",
+        "last30days": "4.8.1",
+        "graphify": "0.9.124",
+        "spec-kit": "1.4.6",
+        "modern-web-guidance": "1.0.3",
+        "ars": "3.24.5",
+        "impeccable-skill": "4.13.0",
+        "humanizer-id-skill": "2.6.0",
+        "humanizer-skill": "4.0.0",
+        "stack-diagram-skill": "0.8.0",
+        "antislop-skill": "4.0.1",
+        "seo-skills": "2.7.1",
+        "marketing-skills": "2.14.25",
+        "e2e": "0.26.0",
+        "e2e-web": "0.17.1",
+        "figcraft": "0.18.1",
+        "chrome-devtools-mcp": "1.15.0",
+        "shadcn": "4.23.1",
+        "terraform-mcp-server": "1.4.1",
+        "mcp-grafana": "2.4.0",
+        "publish-or-perish": "1.0.0",
+        "trivy": "0.77.0",
+        "osv-scanner": "2.7.1",
+        "gitleaks": "8.30.1",
+        "terraform": "1.17.3",
+        "terraform-ls": "0.39.1."
+      },
+      "credentialsCaptured": false,
+      "credentialScan": {
+        "filesScanned": 13559,
         "rules": [
           "github-token",
           "provider-key",

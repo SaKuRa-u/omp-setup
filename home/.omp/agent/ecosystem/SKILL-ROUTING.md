@@ -19,6 +19,34 @@ Disetujui pengguna (ACC 2 Desember, riset [REPORT.md](https://github.com/SaKuRa-
 
 Aturan tambahan: prototipe HTML/CSS/JS terpisah tidak dipakai lagi (prototipe di route terisolasi stack nyata). Review UI berbasis kode saja tidak cukup; temuan visual wajib dari render. Agen **menawarkan** library di fase 3 tanpa menunggu pengguna menyarankan, tetapi instalasi dependency proyek tetap dinyatakan di plan sebelum dijalankan.
 
+### Spec Kit (global CLI, per-proyek scaffold)
+
+`specify` ada di PATH (`runtime/bin/specify.cmd`, pin 1.4.6). Spec Kit bersifat per-proyek: inisialisasi sekali di fase 0 dengan
+`specify init . --here --integration omp --script ps --preset <ecosystem>/spec-kit-preset` (tambahkan `--ignore-agent-tools --non-interactive` untuk agen). Hasil: `.specify/` (templates, scripts, `memory/constitution.md`) dan `.omp/commands/speckit.*.md` di proyek. Jangan menyalin command ke `~/.omp/agent/commands/`: command memanggil `.specify/scripts` proyek dan akan drift dari versi template.
+
+Preset `omp-pipeline` (strategi `append`, tidak mengganti isi bawaan) menambah ke template inti: constitution → Stack and Security Rules; spec → Abuse Cases, E2E Acceptance Stubs, Sign-off; plan → Security and Threat Model, API Contract, Design System and Libraries, Visual Gates; tasks → Task Rules (2–5 menit, file + check).
+
+| Fase | Perintah Spec Kit | Keluaran (di `specs/NNN-fitur/` kecuali dicatat) |
+|---|---|---|
+| 0 | `/speckit.constitution` | `.specify/memory/constitution.md` |
+| 1 | `/speckit.specify` (lalu `clarify` bila ada `[NEEDS CLARIFICATION]`) | `spec.md`; sign-off pengguna sebelum lanjut |
+| 4 | `/speckit.plan` | `plan.md`, `research.md`, `data-model.md`, `quickstart.md`, `contracts/` |
+| 5 | `/speckit.tasks`; opsional `/speckit.analyze` dan `/speckit.checklist` sebelum implement | `tasks.md` |
+| 6–8 | `/speckit.implement`, lalu `/speckit.converge` diulang sampai `Converged` | kode + tugas sisa ditambahkan ke `tasks.md` |
+
+**Otomatis (agen yang menjalankan, bukan pengguna).** Pengguna cukup memberi deskripsi proyek/fitur; jangan meminta pengguna mengetik `/speckit.*`.
+
+1. Pemicu: permintaan membangun app, fitur, atau full stack. Bug kecil, refactor, dan tugas non-app tidak memicu.
+2. Tanpa `.specify/` di proyek: jalankan `specify init . --here --force --non-interactive --ignore-agent-tools --integration omp --script ps --preset C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/spec-kit-preset`. Folder berisi kode dan git kotor: commit/stash dahulu atau tanya sekali, karena `--force` menggabung file.
+3. Tiap tahap: baca `.omp/commands/speckit.<nama>.md` proyek, ganti `$ARGUMENTS` dengan deskripsi pengguna (atau hasil tahap sebelumnya), lalu ikuti isinya sendiri, termasuk skrip di `.specify/scripts/powershell`. Urutan: constitution → specify (+ clarify bila ada `[NEEDS CLARIFICATION]`) → plan → tasks → analyze → implement → converge sampai `Converged`. Perintah slash tidak dibutuhkan.
+4. Lead/support skill per fase tetap dibaca menurut tabel pipeline (mis. `brainstorming`/`grilling` sebelum specify, `pick-ui-library` sebelum plan UI).
+5. Berhenti dan tanya pengguna hanya di: sign-off `spec.md` (fase 1), pertanyaan clarify yang tidak bisa dijawab dari konteks, instalasi dependency baru yang belum tertulis di plan, dan gate permission biasa. Selebihnya lanjut otomatis; laporkan ringkas di tiap batas fase.
+6. Gate gagal (analyze menemukan konflik, converge belum `Converged`, check task merah) → perbaiki dan ulangi, jangan lanjut atau melaporkan selesai.
+7. Proyek yang sudah punya `.specify/` dipakai apa adanya; fitur baru cukup mulai dari `specify`.
+8. Skrip PowerShell butuh Python ber-PyYAML: env User `SPECKIT_PYTHON_EXECUTABLE` menunjuk ke `runtime/spec-kit/1.4.6/venv/Scripts/python.exe` (tanpa itu `python3` jatuh ke stub Microsoft Store, exit 9009). Sesi OMP yang dibuka sebelum env ini diset perlu restart atau set variabel di perintah.
+
+Batas: fase 2–3 (Figma, tokens, library) dan 9 tidak punya command Spec Kit; hasilnya ditulis ke bagian plan dan taste-pack. Ekstensi `bug`/`assess` (`specify extension add`) dan katalog komunitas tidak dipasang; tinjau kode sumbernya sebelum memasang. Penomoran `NNN-` di `specs/` menggantikan `specs/<fitur>/` pada tabel di atas.
+
 ### Pointer tambahan 3 Desember (otomatis menurut scope)
 
 - **Taste pack** `ecosystem/taste-pack/`: sebelum membangun UI baru baca `principles.md` + `anti-patterns.md` dan isi brief di `refs/`; sebelum menyatakan UI selesai jalankan `gates.md`. Jangan menyalin kode/copy/logo/font/aset berbayar dari sumber di `sources.md`.

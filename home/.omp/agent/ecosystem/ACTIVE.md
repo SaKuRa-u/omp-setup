@@ -24,7 +24,7 @@ OMP 19.4.1 (auto-update on) · Node 24.23.0 · Bun 1.4.5 · Git 2.56.1.windows.1
 | HyperFrames | 0.10.7 | `runtime/hyperframes/0.10.7/hyperframes.cmd` |
 | last30days | 4.8.1 | `runtime/last30days/4.8.1` launcher terisolasi |
 | Graphify | 0.9.124 | `runtime/graphify/0.9.124/venv` |
-| Spec Kit | 1.4.6 | `runtime/spec-kit/1.4.6/venv` |
+| Spec Kit | 1.4.6 (1.5.0 rilis 9 Des, belum dipakai: hanya deprecation PS 5.1) | `runtime/spec-kit/1.4.6/venv`; shim PATH `runtime/bin/specify.cmd`; preset lokal `ecosystem/spec-kit-preset` (`omp-pipeline`); env User `SPECKIT_PYTHON_EXECUTABLE` = venv python |
 | Supermemory SDK | 5.1.2 | `runtime/memory.ts` (registry `memory-ids.json`) |
 | skills CLI / ctx7 | 1.9.1 / 0.13.1 | `runtime/package.json` |
 | Setup E2E proyek | e2e 0.26.0, @e2e-dev/web 0.17.1 | project-local saja |

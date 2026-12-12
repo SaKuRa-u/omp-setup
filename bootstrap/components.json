@@ -4,7 +4,8 @@
   "basedOn": "C:/Users/Indrimeilla-PC/.omp/agent/ecosystem/ACTIVE.md (2026-12-03)",
   "telemetry": {
     "userEnv": {
-      "CHECKPOINT_DISABLE": "1"
+      "CHECKPOINT_DISABLE": "1",
+      "SPECKIT_PYTHON_EXECUTABLE": "{runtime}/spec-kit/1.4.6/venv/Scripts/python.exe"
     }
   },
   "userPath": [

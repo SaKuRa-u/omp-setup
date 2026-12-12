@@ -22,6 +22,7 @@ const ROOTS = [
   { dir: `${A}/agents` }, { dir: `${A}/commands` }, { dir: `${A}/rules` }, { dir: `${A}/extensions` },
   { dir: E, only: /\.(?:md|json)$/, shallow: true },
   { dir: `${E}/taste-pack` },
+  { dir: `${E}/spec-kit-preset` },
   { dir: `${R}/bin` },
   // MCP server sources (node_modules/vendor/state are excluded by the shared rules).
   { dir: `${R}/publish-or-perish/1.0.0`, only: /^[^/]+\.(?:mjs|json)$/, shallow: true },

@@ -1,0 +1,40 @@
+schema_version: "1.0"
+
+preset:
+  id: "omp-pipeline"
+  name: "OMP Pipeline Additions"
+  version: "1.0.0"
+  description: "Appends OMP pipeline gates to Spec Kit templates: abuse cases, e2e stubs, threat model, OpenAPI contract, design tokens, library shortlist, task checks."
+  author: "local"
+  license: "MIT"
+
+requires:
+  speckit_version: ">=1.4.6"
+
+provides:
+  templates:
+    - type: "template"
+      name: "constitution-template"
+      file: "templates/constitution-append.md"
+      description: "Stack and security rules section"
+      strategy: "append"
+    - type: "template"
+      name: "spec-template"
+      file: "templates/spec-append.md"
+      description: "Abuse cases, e2e stubs, sign-off"
+      strategy: "append"
+    - type: "template"
+      name: "plan-template"
+      file: "templates/plan-append.md"
+      description: "Threat model, API contract, design system, library shortlist, visual gates"
+      strategy: "append"
+    - type: "template"
+      name: "tasks-template"
+      file: "templates/tasks-append.md"
+      description: "Task size and check rules"
+      strategy: "append"
+
+tags:
+  - "omp"
+  - "security"
+  - "ui"
